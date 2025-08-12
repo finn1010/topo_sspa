@@ -1,0 +1,1048 @@
+<?xml version='1.0' encoding='utf-8' standalone='no'?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
+  <notes>
+    <annotation>
+      <p xmlns="http://www.w3.org/1999/xhtml">SBML generated from Reactome version 92 on 3/25/25, 4:48 PM using JSBML version 1.5.</p>
+    </annotation>
+  </notes>
+  <model id="pathway_167161" metaid="metaid_0" name="HIV Transcription Initiation">
+    <notes>
+      <p xmlns="http://www.w3.org/1999/xhtml">Formation of the open complex exposes the template strand to the catalytic center of the RNA polymerase II enzyme. This facilitates formation of the first phosphodiester bond, which marks transcription initiation. As a result of this, the TFIIB basal transcription factor dissociates from the initiation complex.The open transcription initiation complex is unstable and can revert to the closed state. Initiation at this stage requires continued (d)ATP-hydrolysis by TFIIH. Dinucleotide transcripts are not stably associated with the transcription complex. Upon dissociation they form abortive products. The transcription complex is also sensitive to inhibition by small oligo-nucleotides. Dinucleotides complementary to position -1 and +1 in the template can also direct first phosphodiester bond formation. This reaction is independent on the basal transcription factors TFIIE and TFIIH and does not involve open complex formation. This reaction is sensitive to inhibition by single-stranded oligonucleotides.</p>
+    </notes>
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+        <rdf:Description rdf:about="#metaid_0">
+          <dc:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Matthews</vCard:Family>
+                  <vCard:Given>Lisa</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Rice</vCard:Family>
+                  <vCard:Given>Andrew P</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>Baylor College of Medicine</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Matthews</vCard:Family>
+                  <vCard:Given>Lisa</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Weiser</vCard:Family>
+                  <vCard:Given>Joel</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dc:creator>
+          <dcterms:created rdf:parseType="Resource">
+            <dcterms:W3CDTF>2005-10-11T00:40:35Z</dcterms:W3CDTF>
+          </dcterms:created>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2023-10-12T00:40:25Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2005-07-27T04:00:00Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <bqbiol:is>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-167161" />
+              <rdf:li rdf:resource="https://identifiers.org/GO:0006367" />
+            </rdf:Bag>
+          </bqbiol:is>
+        </rdf:Description>
+      </rdf:RDF>
+    </annotation>
+    <listOfCompartments>
+      <compartment constant="true" id="compartment_7660" metaid="metaid_2" name="nucleoplasm" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_2">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005654" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_71307" metaid="metaid_1" name="RNA Polymerase II (unphosphorylated):TFIIF complex [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (O15514, P62875, P35269, P53803, P19388, P19387, P24928, P30876, P52435, P62487, P13984, P61218, P36954, P52434). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_1">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-71307" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O15514" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P62875" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P35269" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P53803" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19388" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19387" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P24928" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P30876" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52435" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P62487" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13984" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P61218" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P36954" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52434" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-71307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-71307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-71307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-71307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-71307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-71307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-71307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-71307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-71307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-71307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-71307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-71307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-71307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-71307" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_65888" metaid="metaid_3" name="GTF2B [nucleoplasm]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_3">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q00403" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-65888" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-65888" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-65888" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-65888" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-65888" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-65888" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-65888" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-65888" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-65888" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-65888" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-65888" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-65888" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-65888" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-65888" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_109626" metaid="metaid_4" name="TFIID [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q92750, Q16514, Q92804, Q16594, P20226, Q12962, P49848, Q15543, P21675, Q15544, Q15542, Q5VWG9, Q15545, Q8IZX4, Q6P1X5, Q9HBM6, Q5H9L4, O00268). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_4">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9774672" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11438666" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:18087068" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15899866" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8663456" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9488465" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-109626" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92750" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16514" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92804" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16594" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P20226" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q12962" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P49848" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15543" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P21675" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15544" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15542" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q5VWG9" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15545" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q8IZX4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6P1X5" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9HBM6" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q5H9L4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O00268" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-109626" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-109626" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-109626" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-109626" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-109626" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-109626" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-109626" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-109626" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-109626" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-109626" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-109626" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-109626" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_167096" metaid="metaid_5" name="HIV-1 template DNA with first transcript dinucleotide, opened to +8 position [nucleoplasm]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome GenomeEncodedEntity. A peptide or polynucleotide whose sequence is unknown and thus cannot be linked to external sequence databases or used for orthology inference</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_5">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HIV-167096" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_9757634" metaid="metaid_6" name="NTP [nucleoplasm]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_6">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:61557" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-9757634" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_113541" metaid="metaid_7" name="PPi [nucleoplasm]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_7">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:33019" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-113541" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_167137" metaid="metaid_8" name="HIV-1 open pre-initiation complex [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q92804, Q16594, P20226, P35269, P49848, Q13888, Q15544, Q6ZYL4, Q15545, P29084, P19447, P50613, Q13889, Q5H9L4, P36954, P52434, O15514, Q92750, Q16514, P62875, Q92759, P29083, Q12962, P53803, Q00403, P18074, Q15543, P21675, P19388, Q15542, P19387, P24928, P51946, Q5VWG9, 2xP52655, P30876, P52435, Q8IZX4, Q6P1X5, P62487, P13984, P52657, Q9HBM6, P61218, P51948, P32780, O00268). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_8">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-167137" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92804" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16594" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P20226" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P35269" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P49848" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13888" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15544" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6ZYL4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15545" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29084" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19447" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P50613" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13889" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q5H9L4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P36954" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52434" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O15514" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92750" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16514" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P62875" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92759" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29083" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q12962" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P53803" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q00403" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P18074" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15543" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P21675" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19388" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15542" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19387" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P24928" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P51946" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q5VWG9" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52655" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P30876" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52435" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q8IZX4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6P1X5" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P62487" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13984" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52657" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9HBM6" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P61218" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P51948" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P32780" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O00268" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_167106" metaid="metaid_9" name="HIV-1 initiation complex with phosphodiester-PPi intermediate [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q92804, Q16594, P20226, P35269, P49848, Q13888, Q15544, Q6ZYL4, Q15545, P29084, P19447, P50613, Q13889, Q5H9L4, P36954, P52434, O15514, Q92750, Q16514, P62875, Q92759, P29083, Q12962, P53803, Q00403, P18074, Q15543, P21675, P19388, Q15542, P19387, P24928, P51946, Q5VWG9, 2xP52655, P30876, P52435, Q8IZX4, Q6P1X5, P62487, P13984, P52657, Q9HBM6, P61218, P51948, P32780, O00268). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_9">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-167106" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92804" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16594" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P20226" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P35269" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P49848" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13888" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15544" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6ZYL4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15545" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29084" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19447" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P50613" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13889" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q5H9L4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P36954" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52434" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O15514" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92750" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16514" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P62875" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92759" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29083" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q12962" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P53803" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q00403" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P18074" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15543" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P21675" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19388" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15542" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19387" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P24928" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P51946" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q5VWG9" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52655" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P30876" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52435" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q8IZX4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6P1X5" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P62487" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13984" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52657" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9HBM6" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P61218" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P51948" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P32780" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O00268" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_109629" metaid="metaid_10" name="TFIIA [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P52657, 2xP52655). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_10">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-109629" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52657" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52655" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-109629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-109629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-109629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-109629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-109629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-109629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-109629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-109629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-109629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-109629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-109629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-109629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-109629" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_109634" metaid="metaid_11" name="TFIIH [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q6ZYL4, P19447, P50613, Q92759, Q13889, P18074, Q13888, P51948, P32780, P51946). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_11">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11007478" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9130708" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15220921" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-109634" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6ZYL4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19447" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P50613" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92759" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13889" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P18074" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13888" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P51948" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P32780" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P51946" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-109634" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-109634" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-109634" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-109634" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-109634" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-109634" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-109634" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-109634" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-109634" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-109634" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-109634" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-109634" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-109634" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-109634" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_109633" metaid="metaid_12" name="TFIIE [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P29084, P29083). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_12">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-109633" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29084" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29083" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-109633" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-109633" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-109633" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-109633" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-109633" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-109633" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-109633" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-109633" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-109633" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-109633" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-109633" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-109633" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-109633" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-109633" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_167101" metaid="metaid_13" name="HIV-1 transcription complex [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q92804, Q16594, P20226, P35269, P49848, Q13888, Q15544, Q6ZYL4, Q15545, P29084, P19447, P50613, Q13889, Q5H9L4, P36954, P52434, Q92750, O15514, Q16514, P62875, Q92759, P29083, Q12962, Q00403, P53803, P18074, Q15543, P21675, Q15542, P19388, P51946, Q5VWG9, 2xP52655, P19387, P24928, P30876, Q8IZX4, P52435, Q6P1X5, P62487, P52657, P13984, Q9HBM6, P51948, P61218, P32780, O00268). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_13">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-167101" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92804" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16594" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P20226" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P35269" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P49848" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13888" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15544" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6ZYL4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15545" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29084" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19447" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P50613" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13889" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q5H9L4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P36954" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52434" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92750" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O15514" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16514" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P62875" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92759" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29083" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q12962" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q00403" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P53803" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P18074" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15543" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P21675" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15542" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19388" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P51946" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q5VWG9" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52655" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19387" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P24928" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P30876" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q8IZX4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52435" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6P1X5" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P62487" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52657" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13984" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9HBM6" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P51948" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P61218" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P32780" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O00268" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_7660" constant="false" hasOnlySubstanceUnits="false" id="species_167129" metaid="metaid_14" name="HIV-1 initiation complex [nucleoplasm]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q92804, Q16594, P20226, P35269, P49848, Q13888, Q15544, Q15545, Q6ZYL4, P29084, P19447, P50613, Q13889, Q5H9L4, P36954, P52434, Q92750, O15514, Q16514, P62875, P29083, Q92759, Q12962, Q00403, P53803, Q15543, P18074, P21675, Q15542, P19388, Q5VWG9, 2xP52655, P51946, P19387, P24928, P30876, Q8IZX4, P52435, Q6P1X5, P62487, P52657, P13984, Q9HBM6, P51948, P61218, 61557, P32780, O00268). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_14">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-167129" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92804" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16594" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P20226" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P35269" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P49848" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13888" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15544" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15545" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6ZYL4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29084" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19447" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P50613" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q13889" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q5H9L4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P36954" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52434" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92750" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O15514" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q16514" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P62875" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29083" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q92759" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q12962" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q00403" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P53803" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15543" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P18074" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P21675" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15542" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19388" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q5VWG9" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52655" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P51946" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P19387" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P24928" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P30876" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q8IZX4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52435" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6P1X5" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P62487" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P52657" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13984" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9HBM6" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P51948" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P61218" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:61557" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P32780" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O00268" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_167477" metaid="metaid_15" name="Abortive HIV-1 initiation after formation of the first phosphodiester bond" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">At the beginning of this reaction, 1 molecule of 'HIV-1 transcription complex' is present. At the end of this reaction, 1 molecule of 'TFIIA', 1 molecule of 'TFIIH', 1 molecule of 'TFIIE', 1 molecule of 'TFIID', 1 molecule of 'TFIIB', 1 molecule of 'RNA Polymerase II (unphosphorylated):TFIIF complex', and 1 molecule of 'HIV-1 template DNA with first transcript dinucleotide, opened to +8 position' are present. This reaction takes place in the 'nucleus'.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_15">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rice</vCard:Family>
+                      <vCard:Given>Andrew P</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Baylor College of Medicine</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2005-10-18T16:38:13Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T14:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2005-07-27T04:00:00Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-167477" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:1939271" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-167477" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/DOID:526" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_167477_input_167101" sboTerm="SBO:0000010" species="species_167101" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_167477_output_65888" sboTerm="SBO:0000011" species="species_65888" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_167477_output_109629" sboTerm="SBO:0000011" species="species_109629" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_167477_output_71307" sboTerm="SBO:0000011" species="species_71307" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_167477_output_109634" sboTerm="SBO:0000011" species="species_109634" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_167477_output_109626" sboTerm="SBO:0000011" species="species_109626" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_167477_output_167096" sboTerm="SBO:0000011" species="species_167096" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_167477_output_109633" sboTerm="SBO:0000011" species="species_109633" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_167134" metaid="metaid_16" name="Newly formed phosphodiester bond stabilized and PPi released" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">At the beginning of this reaction, 1 molecule of 'HIV-1 initiation complex with phosphodiester-PPi intermediate' is present. At the end of this reaction, 1 molecule of 'HIV-1 transcription complex', and 1 molecule of 'pyrophosphate' are present. This reaction takes place in the 'nucleus'.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_16">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rice</vCard:Family>
+                      <vCard:Given>Andrew P</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Baylor College of Medicine</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2005-10-11T00:30:05Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T14:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2005-07-27T04:00:00Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-167134" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9405375" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-167134" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/DOID:526" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_167134_input_167106" sboTerm="SBO:0000010" species="species_167106" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_167134_output_113541" sboTerm="SBO:0000011" species="species_113541" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_167134_output_167101" sboTerm="SBO:0000011" species="species_167101" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_167130" metaid="metaid_17" name="Nucleophillic attack by 3'-hydroxyl oxygen of nascent HIV-1 transcript on the Alpha phosphate of NTP" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">At the beginning of this reaction, 1 molecule of 'HIV-1 initiation complex' is present. At the end of this reaction, 1 molecule of 'HIV-1 initiation complex with phosphodiester-PPi intermediate' is present. This reaction takes place in the 'nucleus'.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_17">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rice</vCard:Family>
+                      <vCard:Given>Andrew P</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Baylor College of Medicine</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2005-10-11T00:30:05Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T14:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2005-07-27T04:00:00Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-167130" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9405375" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-167130" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/DOID:526" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_167130_input_167129" sboTerm="SBO:0000010" species="species_167129" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_167130_output_167106" sboTerm="SBO:0000011" species="species_167106" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_7660" fast="false" id="reaction_167118" metaid="metaid_18" name="NTP binds active site of RNA Polymerase II in HIV-1 open pre-initiation complex" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">At the beginning of this reaction, 1 molecule of 'HIV-1 open pre-initiation complex', and 2 molecules of 'NTP' are present. At the end of this reaction, 1 molecule of 'HIV-1 initiation complex' is present. This reaction takes place in the 'nucleus'.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_18">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Rice</vCard:Family>
+                      <vCard:Given>Andrew P</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Baylor College of Medicine</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2005-10-11T00:30:05Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2023-03-08T14:40:28Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2005-07-27T04:00:00Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-167118" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9405375" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-167118" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:occursIn>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/DOID:526" />
+                </rdf:Bag>
+              </bqbiol:occursIn>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_167118_input_9757634" sboTerm="SBO:0000010" species="species_9757634" stoichiometry="2" />
+          <speciesReference constant="true" id="speciesreference_167118_input_167137" sboTerm="SBO:0000010" species="species_167137" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_167118_output_167129" sboTerm="SBO:0000011" species="species_167129" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

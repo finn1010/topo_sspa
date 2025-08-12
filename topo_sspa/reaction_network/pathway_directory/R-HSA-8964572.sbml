@@ -1,0 +1,1091 @@
+<?xml version='1.0' encoding='utf-8' standalone='no'?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" layout:required="false" level="3" version="1" xmlns:layout="http://www.sbml.org/sbml/level3/version1/layout/version1">
+  <notes>
+    <annotation>
+      <p xmlns="http://www.w3.org/1999/xhtml">SBML generated from Reactome version 92 on 3/25/25, 4:52 PM using JSBML version 1.5.</p>
+    </annotation>
+  </notes>
+  <model id="pathway_8964572" metaid="metaid_0" name="Lipid particle organization">
+    <notes>
+      <p xmlns="http://www.w3.org/1999/xhtml">Lipid droplets (LDs) are cytosolic structures found in cells of all eukaryotes, comprising a monolayer of phospholipids surrounding a core of uncharged lipids such as triglyceride (TAG) and sterol esters. CIDEA, CIDEB and CIDEC were first studied for their roles in promotion of apoptosis but they are also known to play a role in energy metabolism. CIDEA and C bind to lipid droplets and regulate their enlargement, thereby restricting lipolysis and favouring storage (by promoting net neutral lipid transfer from smaller to larger lipid droplets) (Gao and Goodman 2015). LD formation involves the partitioning of neutral lipids from their site of synthesis at the endoplasmic reticulum (ER) to the cytosol. The fat storage-inducing transmembrane proteins 1 and 2 (FITM1 and FITM2), associated with the ER membrane, mediate binding and partitioning of TAGs into LDs. The short-chain dehydrogenases/reductases (SDR) family is a large family of NAD- or NADP-dependent oxidoreductase enzymes. 17-beta-hydroxysteroid dehydrogenase 13 (HSD17B13) is a recently-discovered enzyme of unknown physiological function that is associated with lipid droplets and significantly upregulated in patients with nonalcoholic fatty liver disease. Hypoxia-inducible lipid droplet-associated protein (HILPDA) is a lipid droplet protein and stimulates intracellular lipid accumulation.</p>
+    </notes>
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+        <rdf:Description rdf:about="#metaid_0">
+          <dc:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>D'Eustachio</vCard:Family>
+                  <vCard:Given>Peter</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Jassal</vCard:Family>
+                  <vCard:Given>Bijay</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Weiser</vCard:Family>
+                  <vCard:Given>Joel</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dc:creator>
+          <dcterms:created rdf:parseType="Resource">
+            <dcterms:W3CDTF>2017-02-17T21:42:20Z</dcterms:W3CDTF>
+          </dcterms:created>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2025-03-06T10:20:18Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2016-02-11T21:34:23Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <bqbiol:is>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8964572" />
+              <rdf:li rdf:resource="https://identifiers.org/GO:0034389" />
+            </rdf:Bag>
+          </bqbiol:is>
+          <bqbiol:isDescribedBy>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:26322308" />
+            </rdf:Bag>
+          </bqbiol:isDescribedBy>
+        </rdf:Description>
+      </rdf:RDF>
+    </annotation>
+    <layout:listOfLayouts xmlns:layout="http://www.sbml.org/sbml/level3/version1/layout/version1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <layout:layout>
+        <layout:listOfCompartmentGlyphs>
+          <layout:compartmentGlyph layout:compartment="compartment_70101" layout:id="layout_426">
+            <layout:boundingBox>
+              <layout:position layout:x="24" layout:y="10" />
+              <layout:dimensions layout:height="440" layout:width="851" />
+            </layout:boundingBox>
+          </layout:compartmentGlyph>
+          <layout:compartmentGlyph layout:compartment="compartment_13977" layout:id="layout_431">
+            <layout:boundingBox>
+              <layout:position layout:x="232" layout:y="80" />
+              <layout:dimensions layout:height="334" layout:width="280" />
+            </layout:boundingBox>
+          </layout:compartmentGlyph>
+          <layout:compartmentGlyph layout:compartment="compartment_12045" layout:id="layout_hidden_compartment_0">
+            <layout:boundingBox>
+              <layout:position layout:x="449" layout:y="450" />
+              <layout:dimensions layout:height="1" layout:width="1" />
+            </layout:boundingBox>
+          </layout:compartmentGlyph>
+        </layout:listOfCompartmentGlyphs>
+        <layout:listOfSpeciesGlyphs>
+          <layout:speciesGlyph layout:id="layout_4429" layout:species="species_8856629">
+            <layout:boundingBox>
+              <layout:position layout:x="137" layout:y="118" />
+              <layout:dimensions layout:height="31" layout:width="50" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_4431" layout:species="species_8856647">
+            <layout:boundingBox>
+              <layout:position layout:x="443" layout:y="114" />
+              <layout:dimensions layout:height="37" layout:width="96" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_4433" layout:species="species_8858285">
+            <layout:boundingBox>
+              <layout:position layout:x="139" layout:y="210" />
+              <layout:dimensions layout:height="24" layout:width="52" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_4434" layout:species="species_8858282">
+            <layout:boundingBox>
+              <layout:position layout:x="442" layout:y="205" />
+              <layout:dimensions layout:height="37" layout:width="95" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_4455" layout:species="species_8862029">
+            <layout:boundingBox>
+              <layout:position layout:x="130" layout:y="293" />
+              <layout:dimensions layout:height="23" layout:width="77" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_4456" layout:species="species_8862370">
+            <layout:boundingBox>
+              <layout:position layout:x="436" layout:y="286" />
+              <layout:dimensions layout:height="36" layout:width="108" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_4458" layout:species="species_8857666">
+            <layout:boundingBox>
+              <layout:position layout:x="581" layout:y="176" />
+              <layout:dimensions layout:height="25" layout:width="87" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_4460" layout:species="species_8857661">
+            <layout:boundingBox>
+              <layout:position layout:x="732" layout:y="131" />
+              <layout:dimensions layout:height="36" layout:width="100" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_4689" layout:species="species_8866926">
+            <layout:boundingBox>
+              <layout:position layout:x="190" layout:y="166" />
+              <layout:dimensions layout:height="32" layout:width="107" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_4690" layout:species="species_549167">
+            <layout:boundingBox>
+              <layout:position layout:x="599" layout:y="85" />
+              <layout:dimensions layout:height="30" layout:width="42" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+        </layout:listOfSpeciesGlyphs>
+        <layout:listOfReactionGlyphs>
+          <layout:reactionGlyph layout:id="layout_5964" layout:reaction="reaction_8856630">
+            <layout:boundingBox>
+              <layout:position layout:x="362" layout:y="126" />
+              <layout:dimensions layout:height="12" layout:width="12" />
+            </layout:boundingBox>
+            <layout:curve>
+              <layout:listOfCurveSegments>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="300" layout:y="132" />
+                  <layout:end layout:x="368" layout:y="132" />
+                </layout:curveSegment>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="368" layout:y="132" />
+                  <layout:end layout:x="404" layout:y="132" />
+                </layout:curveSegment>
+              </layout:listOfCurveSegments>
+            </layout:curve>
+            <layout:listOfSpeciesReferenceGlyphs>
+              <layout:speciesReferenceGlyph layout:id="layout_5964_substrate_0" layout:speciesGlyph="layout_4689">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="300" layout:y="132" />
+                      <layout:end layout:x="261" layout:y="163" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_5964_substrate_1" layout:speciesGlyph="layout_4429">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="300" layout:y="132" />
+                      <layout:end layout:x="190" layout:y="132" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_5964_product_0" layout:speciesGlyph="layout_4431">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="404" layout:y="132" />
+                      <layout:end layout:x="440" layout:y="132" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+            </layout:listOfSpeciesReferenceGlyphs>
+          </layout:reactionGlyph>
+          <layout:reactionGlyph layout:id="layout_5965" layout:reaction="reaction_8858270">
+            <layout:boundingBox>
+              <layout:position layout:x="360" layout:y="215" />
+              <layout:dimensions layout:height="12" layout:width="12" />
+            </layout:boundingBox>
+            <layout:curve>
+              <layout:listOfCurveSegments>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="302" layout:y="221" />
+                  <layout:end layout:x="366" layout:y="221" />
+                </layout:curveSegment>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="366" layout:y="221" />
+                  <layout:end layout:x="402" layout:y="221" />
+                </layout:curveSegment>
+              </layout:listOfCurveSegments>
+            </layout:curve>
+            <layout:listOfSpeciesReferenceGlyphs>
+              <layout:speciesReferenceGlyph layout:id="layout_5965_substrate_0" layout:speciesGlyph="layout_4689">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="302" layout:y="221" />
+                      <layout:end layout:x="267" layout:y="201" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_5965_substrate_1" layout:speciesGlyph="layout_4433">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="302" layout:y="221" />
+                      <layout:end layout:x="194" layout:y="221" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_5965_product_0" layout:speciesGlyph="layout_4434">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="402" layout:y="221" />
+                      <layout:end layout:x="439" layout:y="222" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+            </layout:listOfSpeciesReferenceGlyphs>
+          </layout:reactionGlyph>
+          <layout:reactionGlyph layout:id="layout_5966" layout:reaction="reaction_8862380">
+            <layout:boundingBox>
+              <layout:position layout:x="360" layout:y="297" />
+              <layout:dimensions layout:height="12" layout:width="12" />
+            </layout:boundingBox>
+            <layout:curve>
+              <layout:listOfCurveSegments>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="302" layout:y="303" />
+                  <layout:end layout:x="366" layout:y="303" />
+                </layout:curveSegment>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="366" layout:y="303" />
+                  <layout:end layout:x="399" layout:y="303" />
+                </layout:curveSegment>
+              </layout:listOfCurveSegments>
+            </layout:curve>
+            <layout:listOfSpeciesReferenceGlyphs>
+              <layout:speciesReferenceGlyph layout:id="layout_5966_substrate_0" layout:speciesGlyph="layout_4689">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="302" layout:y="303" />
+                      <layout:end layout:x="250" layout:y="201" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_5966_substrate_1" layout:speciesGlyph="layout_4455">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="302" layout:y="303" />
+                      <layout:end layout:x="210" layout:y="303" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_5966_product_0" layout:speciesGlyph="layout_4456">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="399" layout:y="303" />
+                      <layout:end layout:x="433" layout:y="303" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+            </layout:listOfSpeciesReferenceGlyphs>
+          </layout:reactionGlyph>
+          <layout:reactionGlyph layout:id="layout_5967" layout:reaction="reaction_8857686">
+            <layout:boundingBox>
+              <layout:position layout:x="696" layout:y="143" />
+              <layout:dimensions layout:height="12" layout:width="12" />
+            </layout:boundingBox>
+            <layout:curve>
+              <layout:listOfCurveSegments>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="650" layout:y="149" />
+                  <layout:end layout:x="702" layout:y="149" />
+                </layout:curveSegment>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="702" layout:y="149" />
+                  <layout:end layout:x="715" layout:y="149" />
+                </layout:curveSegment>
+              </layout:listOfCurveSegments>
+            </layout:curve>
+            <layout:listOfSpeciesReferenceGlyphs>
+              <layout:speciesReferenceGlyph layout:id="layout_5967_substrate_0" layout:speciesGlyph="layout_4690">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="650" layout:y="149" />
+                      <layout:end layout:x="629" layout:y="118" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_5967_substrate_1" layout:speciesGlyph="layout_4458">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="650" layout:y="149" />
+                      <layout:end layout:x="632" layout:y="170" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_5967_product_0" layout:speciesGlyph="layout_4460">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="715" layout:y="149" />
+                      <layout:end layout:x="729" layout:y="149" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+            </layout:listOfSpeciesReferenceGlyphs>
+          </layout:reactionGlyph>
+        </layout:listOfReactionGlyphs>
+        <layout:listOfTextGlyphs>
+          <layout:textGlyph layout:graphicalObject="layout_426" layout:id="text_layout_426" layout:text="cytosol">
+            <layout:boundingBox>
+              <layout:position layout:x="771" layout:y="341" />
+              <layout:dimensions layout:height="33" layout:width="64" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_431" layout:id="text_layout_431" layout:text="lipid droplet">
+            <layout:boundingBox>
+              <layout:position layout:x="392" layout:y="335" />
+              <layout:dimensions layout:height="33" layout:width="94" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_4429" layout:id="text_layout_4429" layout:text="CIDEA:CIDEC">
+            <layout:boundingBox>
+              <layout:position layout:x="138" layout:y="114" />
+              <layout:dimensions layout:height="35" layout:width="48" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_4431" layout:id="text_layout_4431" layout:text="CIDEA:CIDEC:lipid droplet">
+            <layout:boundingBox>
+              <layout:position layout:x="447" layout:y="116" />
+              <layout:dimensions layout:height="35" layout:width="88" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_4433" layout:id="text_layout_4433" layout:text="HILPDA">
+            <layout:boundingBox>
+              <layout:position layout:x="139" layout:y="211" />
+              <layout:dimensions layout:height="21" layout:width="51" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_4434" layout:id="text_layout_4434" layout:text="HILPDA:lipid droplet">
+            <layout:boundingBox>
+              <layout:position layout:x="447" layout:y="207" />
+              <layout:dimensions layout:height="35" layout:width="84" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_4455" layout:id="text_layout_4455" layout:text="HSD17B13">
+            <layout:boundingBox>
+              <layout:position layout:x="131" layout:y="294" />
+              <layout:dimensions layout:height="21" layout:width="74" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_4456" layout:id="text_layout_4456" layout:text="HSD17B13:lipid droplet">
+            <layout:boundingBox>
+              <layout:position layout:x="436" layout:y="287" />
+              <layout:dimensions layout:height="35" layout:width="107" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_4458" layout:id="text_layout_4458" layout:text="FITM1,FITM2">
+            <layout:boundingBox>
+              <layout:position layout:x="583" layout:y="178" />
+              <layout:dimensions layout:height="21" layout:width="82" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_4460" layout:id="text_layout_4460" layout:text="(FITM1,FITM2):TAGs">
+            <layout:boundingBox>
+              <layout:position layout:x="734" layout:y="132" />
+              <layout:dimensions layout:height="35" layout:width="96" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_4689" layout:id="text_layout_4689" layout:text="lipid droplet">
+            <layout:boundingBox>
+              <layout:position layout:x="202" layout:y="177" />
+              <layout:dimensions layout:height="21" layout:width="82" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_4690" layout:id="text_layout_4690" layout:text="TAG">
+            <layout:boundingBox>
+              <layout:position layout:x="604" layout:y="89" />
+              <layout:dimensions layout:height="21" layout:width="32" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+        </layout:listOfTextGlyphs>
+      </layout:layout>
+    </layout:listOfLayouts>
+    <listOfCompartments>
+      <compartment constant="true" id="compartment_12045" metaid="metaid_2" name="endoplasmic reticulum membrane" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_2">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005789" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_13977" metaid="metaid_4" name="lipid droplet" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_4">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005811" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_70101" metaid="metaid_6" name="cytosol" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_6">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005829" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species boundaryCondition="false" compartment="compartment_12045" constant="false" hasOnlySubstanceUnits="false" id="species_8857666" metaid="metaid_1" name="FITM1,FITM2 [endoplasmic reticulum membrane]" sboTerm="SBO:0000289">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_1">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8857666" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q8N6M3" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:A5D6W6" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-8857666" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-8857666" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-8857666" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-8857666" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-8857666" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-8857666" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-8857666" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-8857678" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-8857655" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-8857655" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-8857655" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-8857666" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_13977" constant="false" hasOnlySubstanceUnits="false" id="species_8866926" metaid="metaid_3" name="lipid droplet [lipid droplet]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (100x17855, 100x17002, 100x16247). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_3">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-8866926" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:17855" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:17002" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:16247" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_8856629" metaid="metaid_5" name="CIDEA:CIDEC [cytosol]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q96AQ7, O60543). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_5">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8856629" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96AQ7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O60543" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-8856629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-8856629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-8856629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-8856629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-8856629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-8856629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-8856629" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-8856629" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_8862029" metaid="metaid_7" name="HSD17B13 [cytosol]" sboTerm="SBO:0000252">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_7">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q7Z5P4" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8862029" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-8862029" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-8862029" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-8862029" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-8862029" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-8862029" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-5693370" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-8862029-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-8862029" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-5693370" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-8862029-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-5693370" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-8862029" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-8862029-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-5693370" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-5693370-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-5693370-3" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-5693370-4" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_549167" metaid="metaid_8" name="TAG [cytosol]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_8">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:17855" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-549167" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_13977" constant="false" hasOnlySubstanceUnits="false" id="species_8858282" metaid="metaid_9" name="HILPDA:lipid droplet [lipid droplet]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q9Y5L2, 100x17855, 100x17002, 100x16247). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_9">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8858282" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9Y5L2" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:17855" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:17002" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:16247" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-8858282" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-8858282" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-8858282" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_12045" constant="false" hasOnlySubstanceUnits="false" id="species_8857661" metaid="metaid_10" name="(FITM1,FITM2):TAGs [endoplasmic reticulum membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (17855, Q8N6M3, A5D6W6). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_10">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8857661" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:17855" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q8N6M3" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:A5D6W6" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-8857661" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-8857661" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-8857661" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-8857661" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-8857661" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-8857661" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-8857661" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-8857661" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-8857661" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-8857661" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-8857661" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-8857661" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_13977" constant="false" hasOnlySubstanceUnits="false" id="species_8862370" metaid="metaid_11" name="HSD17B13:lipid droplet [lipid droplet]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q7Z5P4, 100x17855, 100x17002, 100x16247). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_11">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8862370" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q7Z5P4" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:17855" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:17002" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:16247" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-8862370" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-8862370" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-8862370" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-8862370" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-8862370" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-8862370" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-8862370" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-8862370" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_8858285" metaid="metaid_12" name="HILPDA [cytosol]" sboTerm="SBO:0000252">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_12">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9Y5L2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8858285" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-8858285" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-8858285" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-8858285" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_13977" constant="false" hasOnlySubstanceUnits="false" id="species_8856647" metaid="metaid_13" name="CIDEA:CIDEC:lipid droplet [lipid droplet]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q96AQ7, 100x17855, O60543, 100x17002, 100x16247). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_13">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8856647" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96AQ7" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:17855" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O60543" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:17002" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:16247" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-8856647" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-8856647" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-8856647" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-8856647" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-8856647" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-8856647" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-8856647" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-8856647" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction compartment="compartment_12045" fast="false" id="reaction_8857686" metaid="metaid_14" name="FITM1, FITM2 bind TAGs" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Lipid droplets (LDs) are cytosolic structures found in cells of all eukaryotes, comprising a monolayer of phospholipids surrounding a core of uncharged lipids such as triglyceride (TAG) and sterol esters. They play an important role in both cellular physiology and disease. LD formation involves the partitioning of neutral lipids from their site of synthesis at the endoplasmic reticulum (ER) to the cytosol. The fat storage-inducing transmembrane proteins 1 and 2 (FITM1 and FITM2) belong to an evolutionarily-conserved gene family which mediates LD formation (Kadereit et al. 2008, Gross et al. 2011). FITM1 and FITM2 are ER membrane associated proteins that mediate binding and partitioning of TAGs into LDs (Gross et al. 2011, Miranda et al. 2014). In mammals, FITM1 is expressed primarily in skeletal muscle whereas FITM2 is expressed primarily in adipose tissue, suggesting these proteins may have unique functions (Gross et al. 2011).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_14">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2016-02-16T18:30:10Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T10:20:18Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2016-02-16T18:30:10Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8857686" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:18160536" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22106267" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24519944" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8857686" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_8857686_input_8857666" sboTerm="SBO:0000010" species="species_8857666" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_8857686_input_549167" sboTerm="SBO:0000010" species="species_549167" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_8857686_output_8857661" sboTerm="SBO:0000011" species="species_8857661" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_8862380" metaid="metaid_15" name="HSD17B13 binds lipid droplets" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">The short-chain dehydrogenases/reductases (SDR) family is a large family of NAD- or NADP-dependent oxidoreductase enzymes. 17-beta-hydroxysteroid dehydrogenase 13 (HSD17B13) is a recently-discovered member of this family whose physiological function is unknown (Liu et al. 2007). It has, however, been found to associate with lipid droplets and is significantly upregulated in patients with nonalcoholic fatty liver disease (NAFLD) which is characterised by an accumulation of lipid droplets in the liver. In a murine model of fatty liver and diabetes, mice with fatty livers show upregulated expression of HSD17B13, suggesting a pathogenic role for HSD17B13 in NAFLD development (Su et al. 2014).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_15">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2016-02-26T16:42:04Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T10:20:18Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2016-02-26T16:42:04Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8862380" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25028495" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17311113" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8862380" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_8862380_input_8866926" sboTerm="SBO:0000010" species="species_8866926" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_8862380_input_8862029" sboTerm="SBO:0000010" species="species_8862029" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_8862380_output_8862370" sboTerm="SBO:0000011" species="species_8862370" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_13977" fast="false" id="reaction_8858270" metaid="metaid_16" name="HILPDA binds lipid droplets" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Hypoxia-inducible lipid droplet-associated protein (HILPDA aka HIG2) was first described as a novel gene inducible by hypoxia and glucose deprivation, but its function and mechanisms of regulation remain unknown. HILPDA is a novel lipid droplet (LD) protein and stimulates intracellular lipid accumulation, which may play an important functional role in diseases associated with pathological lipid accumulation (Gimm et al. 2010, Carr and Ahima 2016).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_16">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2016-02-18T16:39:59Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T02:27:11Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2016-02-18T16:39:59Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8858270" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:26515554" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:20624928" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8858270" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_8858270_input_8866926" sboTerm="SBO:0000010" species="species_8866926" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_8858270_input_8858285" sboTerm="SBO:0000010" species="species_8858285" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_8858270_output_8858282" sboTerm="SBO:0000011" species="species_8858282" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_13977" fast="false" id="reaction_8856630" metaid="metaid_17" name="CIDEA:CIDEC binds lipid droplets" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Humans possess three cell death-inducing DFFA-like effector (CIDE) proteins, CIDEA, CIDEB and CIDEC. Initially, their function was determined to be the promotion of apoptosis but they are also known to play a role in energy metabolism. CIDEA and C bind to lipid droplets and regulate their enlargement, thereby restricting lipolysis and favouring storage (by promoting net neutral lipid transfer from smaller to larger lipid droplets) (for review see Gao and Goodman 2015). CIDEA is bound to CIDEC to form a heterodimer (Liu et al. 2009). CIDEB has not been determined to bind lipid droplets.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_17">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2016-02-11T21:34:23Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T06:25:38Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2016-02-11T21:34:23Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8856630" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19843876" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:26322308" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8856630" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_8856630_input_8866926" sboTerm="SBO:0000010" species="species_8866926" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_8856630_input_8856629" sboTerm="SBO:0000010" species="species_8856629" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_8856630_output_8856647" sboTerm="SBO:0000011" species="species_8856647" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

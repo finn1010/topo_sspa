@@ -1,0 +1,4 @@
+2025-05-02 19:49:59,559 - INFO - Arguments: Namespace(dataset_name='ST000421', n_trials=10, k_cv=5, network_method='abundance', min_entity=5, dr_method='pca', save_path='/Users/finnkane/Desktop/topo_sspa_finn/data/cv_num_modes', save_name='ST000421_pca_abundance', base_seed=42)
+2025-05-02 19:50:00,675 - INFO - Starting trial 1/10
+2025-05-02 19:50:15,080 - WARNING - The main diagonal of the weight matrix is not 0!
+2025-05-02 19:50:15,086 - WARNING - The main diagonal of the weight matrix is not 0!

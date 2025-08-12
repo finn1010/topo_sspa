@@ -1,0 +1,406 @@
+<?xml version='1.0' encoding='utf-8' standalone='no'?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
+  <notes>
+    <annotation>
+      <p xmlns="http://www.w3.org/1999/xhtml">SBML generated from Reactome version 92 on 3/25/25, 4:56 PM using JSBML version 1.5.</p>
+    </annotation>
+  </notes>
+  <model id="pathway_163282" metaid="metaid_0" name="Mitochondrial transcription initiation">
+    <notes>
+      <p xmlns="http://www.w3.org/1999/xhtml">Human mtDNA is transcribed by a dedicated mitochondrial RNA polymerase (POLRMT), which displays significant sequence similarity to the monomeric RNA polymerases found in bacteriophages. In contrast to the phage T7 RNA polymerase, POLRMT cannot interact with promoter DNA and initiate transcription on its own, but requires the presence of the mitochondrial transcription factor A (TFAM), and either transcription factor B1 (TFB1M) or B2 (TFB2M). The 4 proteins of the basal mitochondrial transcription machinery have been purified in recombinant form and used to reconstitute transcription in vitro with a promoter containing DNA fragment (Falkenberg et al., 2002). Although both TFB1M and TFB2M can support in vitro transcription with POLRMT, TFB2M is at least two orders of magnitude more active than TFB1M and the physiological role of TFB1M in mitochondrial transcription has not yet been completely defined. The TFB1M and TFB2M display primary sequence similarity to a family of rRNA methyltransferases, which dimethylates two adjacent adenosine bases near the 3' end of the small subunit rRNA during ribosome biogenesis (Falkenberg et al., 2002; McCulloch et al., 2002). Human TFB1M is, in fact, a dual function protein, which not only support mitochondrial transcription in vitro, but also acts as a rRNA methyltransferase (Seidel-Rogol et al., 2003). The methyltransferase activity is not required for transcription, since point mutations in conserved methyltransferase motifs of TFB1M revealed that it stimulates transcription in vitro independently of S-adenosylmethionine binding and rRNA methyltransferase activity.</p>
+    </notes>
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+        <rdf:Description rdf:about="#metaid_0">
+          <dc:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Gustafsson</vCard:Family>
+                  <vCard:Given>Claes M</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>Karolinska Institute, Department of Laboratory Medicine</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Gustafsson</vCard:Family>
+                  <vCard:Given>Claes M</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>Karolinska Institute, Department of Laboratory Medicine</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Weiser</vCard:Family>
+                  <vCard:Given>Joel</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dc:creator>
+          <dcterms:created rdf:parseType="Resource">
+            <dcterms:W3CDTF>2005-04-26T02:00:00Z</dcterms:W3CDTF>
+          </dcterms:created>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2025-03-06T10:52:06Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2005-04-26T02:00:00Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <bqbiol:is>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163282" />
+              <rdf:li rdf:resource="https://identifiers.org/GO:0006391" />
+            </rdf:Bag>
+          </bqbiol:is>
+          <bqbiol:isDescribedBy>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:12525854" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:11041509" />
+            </rdf:Bag>
+          </bqbiol:isDescribedBy>
+        </rdf:Description>
+      </rdf:RDF>
+    </annotation>
+    <listOfCompartments>
+      <compartment constant="true" id="compartment_5460" metaid="metaid_2" name="mitochondrial matrix" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_2">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005759" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species boundaryCondition="false" compartment="compartment_5460" constant="false" hasOnlySubstanceUnits="false" id="species_163305" metaid="metaid_1" name="mitochondrial DNA promoter [mitochondrial matrix]" sboTerm="SBO:0000240">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome OtherEntity. Entities that we are unable or unwilling to describe in chemical detail and cannot be put in any other class. Can be used to represent complex structures in the cell that take part in a reaction but which we cannot or do not want to define molecularly, e.g. cell membrane, Holliday structure</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_1">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-163305" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_5460" constant="false" hasOnlySubstanceUnits="false" id="species_163306" metaid="metaid_3" name="POLRMT:TFB2M complex [mitochondrial matrix]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (O00411, Q9H5Q4). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_3">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163306" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O00411" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9H5Q4" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-163306" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_5460" constant="false" hasOnlySubstanceUnits="false" id="species_163298" metaid="metaid_4" name="TFAM:mitochondrial promoter complex [mitochondrial matrix]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q00059). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_4">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163298" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q00059" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-163298" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_5460" constant="false" hasOnlySubstanceUnits="false" id="species_163312" metaid="metaid_5" name="TFAM [mitochondrial matrix]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_5">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q00059" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163312" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-163312-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-163312-3" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-163312-4" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163312-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163312-3" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163312-4" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163312-5" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163312-6" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-163312" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_5460" constant="false" hasOnlySubstanceUnits="false" id="species_163307" metaid="metaid_6" name="POLRMT:TFB2M:TFAM:mitochondrial promoter complex [mitochondrial matrix]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (O00411, Q9H5Q4, Q00059). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_6">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163307" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O00411" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9H5Q4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q00059" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-163307" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction compartment="compartment_5460" fast="false" id="reaction_163310" metaid="metaid_7" name="TFAM binds to mitochondrial promoters" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Studies of human LSP have revealed that a minimal DNA fragment corresponding to position -28 to +16 relative to the transcription initiation site is able to support transcription initiation in a mitochondrial extract (Chang and Clayton, 1984). TFAM interacts directly with nucleotides between positions -35 and -17 (Fisher et al., 1987), and the exact distance between the TFAM-binding site and the transcription start site is essential for promoter activity (Dairaghi et al., 1995).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_7">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gustafsson</vCard:Family>
+                      <vCard:Given>Claes M</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Karolinska Institute, Department of Laboratory Medicine</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2005-04-27T00:46:39Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T10:52:06Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2005-04-26T02:00:00Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163310" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:3594571" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163310" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7599198" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:6697390" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_163310_input_163305" sboTerm="SBO:0000010" species="species_163305" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_163310_input_163312" sboTerm="SBO:0000010" species="species_163312" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_163310_output_163298" sboTerm="SBO:0000011" species="species_163298" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_5460" fast="false" id="reaction_163296" metaid="metaid_8" name="Association of TFAM:mt promoter complex with POLRMT:TFB2M" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">At the beginning of this reaction, 1 molecule of 'POLRMT:TFB2M complex', and 1 molecule of 'TFAM:mitochondrial promoter complex' are present. At the end of this reaction, 1 molecule of 'POLRMT:TFB2M:TFAM:mitochondrial promoter complex' is present. This reaction takes place in the 'mitochondrial matrix'.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_8">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gustafsson</vCard:Family>
+                      <vCard:Given>Claes M</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Karolinska Institute, Department of Laboratory Medicine</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2005-04-26T02:00:00Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T10:52:06Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163296" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12068295" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15526033" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163296" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_163296_input_163306" sboTerm="SBO:0000010" species="species_163306" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_163296_input_163298" sboTerm="SBO:0000010" species="species_163298" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_163296_output_163307" sboTerm="SBO:0000011" species="species_163307" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

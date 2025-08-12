@@ -1,0 +1,1 @@
+2025-07-07 23:09:31,918 - INFO - Arguments: Namespace(dataset_name='ST000450', n_trials=10, k_cv=5, network_method='reaction', min_entity=5, dr_method='pca', save_path='/Users/finnkane/Desktop/topo_sspa_finn/data/cv_num_modes/', save_name='ST000450_pca_reaction', base_seed=42, phenotype='gender')

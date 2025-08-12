@@ -1,0 +1,112 @@
+,local_sample_id,Gender,OSA,Sampling,PCOS,CPAP
+0,S00009918,Female,Negative,After SWS onset,No PCOS,No CPAP
+1,S00009919,Female,Negative,After SWS onset,No PCOS,No CPAP
+2,S00009920,Female,Negative,After SWS onset,No PCOS,No CPAP
+3,S00009921,Female,Negative,After SWS onset,No PCOS,No CPAP
+4,S00009922,Female,Negative,After SWS onset,No PCOS,No CPAP
+5,S00009923,Female,Negative,After SWS onset,No PCOS,No CPAP
+6,S00009924,Female,Negative,After SWS onset,No PCOS,No CPAP
+7,S00009925,Female,Negative,After SWS onset,No PCOS,No CPAP
+8,S00009926,Female,Negative,After SWS onset,No PCOS,No CPAP
+9,S00009935,Female,Negative,After SWS onset,PCOS,No CPAP
+10,S00009936,Female,Negative,After SWS onset,PCOS,No CPAP
+11,S00009937,Female,Negative,After SWS onset,PCOS,No CPAP
+12,S00009938,Female,Negative,After SWS onset,PCOS,No CPAP
+13,S00009939,Female,Negative,After SWS onset,PCOS,No CPAP
+14,S00009940,Female,Negative,After SWS onset,PCOS,No CPAP
+15,S00009941,Female,Negative,After SWS onset,PCOS,No CPAP
+16,S00009942,Female,Negative,After SWS onset,PCOS,No CPAP
+17,S00009943,Female,Negative,After SWS onset,PCOS,No CPAP
+18,S00009944,Female,Negative,After SWS onset,PCOS,No CPAP
+19,S00009945,Female,Negative,After SWS onset,PCOS,No CPAP
+20,S00009946,Female,Negative,After SWS onset,PCOS,No CPAP
+21,S00009947,Female,Negative,After SWS onset,PCOS,No CPAP
+22,S00009948,Female,Negative,After SWS onset,PCOS,No CPAP
+23,S00009949,Female,Negative,After SWS onset,PCOS,No CPAP
+24,S00009859,Female,Negative,Morning fasting,No PCOS,No CPAP
+25,S00009860,Female,Negative,Morning fasting,No PCOS,No CPAP
+26,S00009861,Female,Negative,Morning fasting,No PCOS,No CPAP
+27,S00009862,Female,Negative,Morning fasting,No PCOS,No CPAP
+28,S00009863,Female,Negative,Morning fasting,No PCOS,No CPAP
+29,S00009864,Female,Negative,Morning fasting,No PCOS,No CPAP
+30,S00009865,Female,Negative,Morning fasting,No PCOS,No CPAP
+31,S00009866,Female,Negative,Morning fasting,No PCOS,No CPAP
+32,S00009867,Female,Negative,Morning fasting,No PCOS,No CPAP
+33,S00009868,Female,Negative,Morning fasting,No PCOS,No CPAP
+34,S00009877,Female,Negative,Morning fasting,PCOS,No CPAP
+35,S00009878,Female,Negative,Morning fasting,PCOS,No CPAP
+36,S00009879,Female,Negative,Morning fasting,PCOS,No CPAP
+37,S00009880,Female,Negative,Morning fasting,PCOS,No CPAP
+38,S00009881,Female,Negative,Morning fasting,PCOS,No CPAP
+39,S00009882,Female,Negative,Morning fasting,PCOS,No CPAP
+40,S00009883,Female,Negative,Morning fasting,PCOS,No CPAP
+41,S00009884,Female,Negative,Morning fasting,PCOS,No CPAP
+42,S00009885,Female,Negative,Morning fasting,PCOS,No CPAP
+44,S00009887,Female,Negative,Morning fasting,PCOS,No CPAP
+45,S00009888,Female,Negative,Morning fasting,PCOS,No CPAP
+46,S00009889,Female,Negative,Morning fasting,PCOS,No CPAP
+47,S00009890,Female,Negative,Morning fasting,PCOS,No CPAP
+48,S00009891,Female,Negative,Morning fasting,PCOS,No CPAP
+49,S00009931,Female,Positive,After SWS onset,No PCOS,After CPAP
+50,S00009932,Female,Positive,After SWS onset,No PCOS,After CPAP
+51,S00009933,Female,Positive,After SWS onset,No PCOS,After CPAP
+52,S00009934,Female,Positive,After SWS onset,No PCOS,After CPAP
+53,S00009927,Female,Positive,After SWS onset,No PCOS,No CPAP
+54,S00009928,Female,Positive,After SWS onset,No PCOS,No CPAP
+55,S00009929,Female,Positive,After SWS onset,No PCOS,No CPAP
+56,S00009930,Female,Positive,After SWS onset,No PCOS,No CPAP
+57,S00009954,Female,Positive,After SWS onset,PCOS,After CPAP
+58,S00009950,Female,Positive,After SWS onset,PCOS,No CPAP
+59,S00009951,Female,Positive,After SWS onset,PCOS,No CPAP
+60,S00009952,Female,Positive,After SWS onset,PCOS,No CPAP
+61,S00009953,Female,Positive,After SWS onset,PCOS,No CPAP
+62,S00009873,Female,Positive,Morning fasting,No PCOS,After CPAP
+63,S00009874,Female,Positive,Morning fasting,No PCOS,After CPAP
+64,S00009875,Female,Positive,Morning fasting,No PCOS,After CPAP
+65,S00009876,Female,Positive,Morning fasting,No PCOS,After CPAP
+66,S00009869,Female,Positive,Morning fasting,No PCOS,No CPAP
+67,S00009870,Female,Positive,Morning fasting,No PCOS,No CPAP
+68,S00009871,Female,Positive,Morning fasting,No PCOS,No CPAP
+69,S00009872,Female,Positive,Morning fasting,No PCOS,No CPAP
+70,S00009896,Female,Positive,Morning fasting,PCOS,After CPAP
+71,S00009892,Female,Positive,Morning fasting,PCOS,No CPAP
+72,S00009893,Female,Positive,Morning fasting,PCOS,No CPAP
+73,S00009894,Female,Positive,Morning fasting,PCOS,No CPAP
+74,S00009895,Female,Positive,Morning fasting,PCOS,No CPAP
+75,S00009955,Male,Negative,After SWS onset,No PCOS,No CPAP
+76,S00009956,Male,Negative,After SWS onset,No PCOS,No CPAP
+77,S00009957,Male,Negative,After SWS onset,No PCOS,No CPAP
+78,S00009958,Male,Negative,After SWS onset,No PCOS,No CPAP
+79,S00009897,Male,Negative,Morning fasting,No PCOS,No CPAP
+80,S00009898,Male,Negative,Morning fasting,No PCOS,No CPAP
+81,S00009899,Male,Negative,Morning fasting,No PCOS,No CPAP
+82,S00009900,Male,Negative,Morning fasting,No PCOS,No CPAP
+83,S00009967,Male,Positive,After SWS onset,No PCOS,After CPAP
+84,S00009968,Male,Positive,After SWS onset,No PCOS,After CPAP
+85,S00009969,Male,Positive,After SWS onset,No PCOS,After CPAP
+86,S00009970,Male,Positive,After SWS onset,No PCOS,After CPAP
+87,S00009959,Male,Positive,After SWS onset,No PCOS,No CPAP
+88,S00009960,Male,Positive,After SWS onset,No PCOS,No CPAP
+89,S00009961,Male,Positive,After SWS onset,No PCOS,No CPAP
+90,S00009962,Male,Positive,After SWS onset,No PCOS,No CPAP
+91,S00009963,Male,Positive,After SWS onset,No PCOS,No CPAP
+92,S00009964,Male,Positive,After SWS onset,No PCOS,No CPAP
+93,S00009965,Male,Positive,After SWS onset,No PCOS,No CPAP
+94,S00009966,Male,Positive,After SWS onset,No PCOS,No CPAP
+95,S00009911,Male,Positive,Morning fasting,No PCOS,After CPAP
+96,S00009912,Male,Positive,Morning fasting,No PCOS,After CPAP
+97,S00009913,Male,Positive,Morning fasting,No PCOS,After CPAP
+98,S00009914,Male,Positive,Morning fasting,No PCOS,After CPAP
+99,S00009915,Male,Positive,Morning fasting,No PCOS,After CPAP
+100,S00009916,Male,Positive,Morning fasting,No PCOS,After CPAP
+101,S00009917,Male,Positive,Morning fasting,No PCOS,After CPAP
+102,S00009901,Male,Positive,Morning fasting,No PCOS,No CPAP
+103,S00009902,Male,Positive,Morning fasting,No PCOS,No CPAP
+104,S00009903,Male,Positive,Morning fasting,No PCOS,No CPAP
+105,S00009904,Male,Positive,Morning fasting,No PCOS,No CPAP
+106,S00009905,Male,Positive,Morning fasting,No PCOS,No CPAP
+107,S00009906,Male,Positive,Morning fasting,No PCOS,No CPAP
+108,S00009907,Male,Positive,Morning fasting,No PCOS,No CPAP
+109,S00009908,Male,Positive,Morning fasting,No PCOS,No CPAP
+110,S00009909,Male,Positive,Morning fasting,No PCOS,No CPAP
+111,S00009910,Male,Positive,Morning fasting,No PCOS,No CPAP

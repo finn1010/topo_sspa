@@ -1,0 +1,983 @@
+{
+  "ST000041": {
+    "Group": {
+      "sub_types": [
+        "Control",
+        "NAFLD"
+      ],
+      "top_features": [
+        "PC3",
+        "PC5",
+        "PC6",
+        "PC4"
+      ],
+      "best_C": 1,
+      "accuracy": 1.0,
+      "ARI": 0.45709281961471104,
+      "f1_macro": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "roc_auc_ovr": 1.0
+    }
+  },
+  "ST000105": {
+    "Gender": {
+      "sub_types": [
+        "Male",
+        "Female"
+      ],
+      "top_features": [
+        "PC2",
+        "PC5",
+        "PC4",
+        "PC1"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.7383399209486166,
+      "ARI": 0.026944918787975062,
+      "f1_macro": 0.6910822376548185,
+      "precision_macro": 0.7474019607843136,
+      "recall_macro": 0.7058333333333333,
+      "roc_auc_ovr": 0.7895238095238096
+    },
+    "OSA": {
+      "sub_types": [
+        "Negative",
+        "Positive"
+      ],
+      "top_features": [
+        "PC2",
+        "PC1",
+        "PC6",
+        "PC3"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.8031620553359684,
+      "ARI": 0.04210370982498598,
+      "f1_macro": 0.7789665963327291,
+      "precision_macro": 0.8699510138983824,
+      "recall_macro": 0.8,
+      "roc_auc_ovr": 0.8294765840220386
+    },
+    "Sampling": {
+      "sub_types": [
+        "Morning fasting",
+        "After SWS onset"
+      ],
+      "top_features": [
+        "PC5",
+        "PC4",
+        "PC2",
+        "PC7"
+      ],
+      "best_C": 0.1,
+      "accuracy": 0.5225296442687746,
+      "ARI": 0.020439986464068444,
+      "f1_macro": 0.4556415262297615,
+      "precision_macro": 0.6130772005772005,
+      "recall_macro": 0.5125757575757575,
+      "roc_auc_ovr": 0.6269146005509642
+    },
+    "PCOS": {
+      "sub_types": [
+        "No PCOS",
+        "PCOS"
+      ],
+      "top_features": [
+        "PC2",
+        "PC1",
+        "PC3",
+        "PC7"
+      ],
+      "best_C": 0.1,
+      "accuracy": 0.6494071146245058,
+      "ARI": 0.004371384758193689,
+      "f1_macro": 0.5488600776309341,
+      "precision_macro": 0.6225766064001359,
+      "recall_macro": 0.5852380952380953,
+      "roc_auc_ovr": 0.6361904761904761
+    },
+    "CPAP": {
+      "sub_types": [
+        "After CPAP",
+        "No CPAP"
+      ],
+      "top_features": [
+        "PC2",
+        "PC1",
+        "PC4",
+        "PC7"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.7928853754940712,
+      "ARI": 0.041797774521328844,
+      "f1_macro": 0.5196449987124305,
+      "precision_macro": 0.5475790513833992,
+      "recall_macro": 0.5472222222222223,
+      "roc_auc_ovr": 0.7488888888888889
+    }
+  },
+  "ST000106": {
+    "Constitution": {
+      "sub_types": [
+        "Obese",
+        "Lean"
+      ],
+      "top_features": [
+        "PC3",
+        "PC6",
+        "PC2",
+        "PC5"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.923076923076923,
+      "ARI": -0.02517913346280051,
+      "f1_macro": 0.7456521739130435,
+      "precision_macro": 0.7608974358974359,
+      "recall_macro": 0.75,
+      "roc_auc_ovr": 0.8
+    },
+    "Visit": {
+      "sub_types": [
+        "2",
+        "1"
+      ],
+      "top_features": [
+        "PC6",
+        "PC3",
+        "PC7",
+        "PC2"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.5256410256410257,
+      "ARI": -0.007934175727299441,
+      "f1_macro": 0.4506714922504396,
+      "precision_macro": 0.4261904761904762,
+      "recall_macro": 0.4946428571428571,
+      "roc_auc_ovr": 0.5861904761904762
+    },
+    "Sampling time": {
+      "sub_types": [
+        "60 min",
+        "0 min"
+      ],
+      "top_features": [
+        "PC7",
+        "PC5",
+        "PC4",
+        "PC3"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.6102564102564102,
+      "ARI": 0.057622268470343393,
+      "f1_macro": 0.5925426697485522,
+      "precision_macro": 0.6042857142857143,
+      "recall_macro": 0.6023809523809524,
+      "roc_auc_ovr": 0.5888888888888889
+    }
+  },
+  "ST000421": {
+    "treatment": {
+      "sub_types": [
+        "T1D poor glycemic control",
+        "ND"
+      ],
+      "top_features": [
+        "PC2",
+        "PC3",
+        "PC4",
+        "PC6"
+      ],
+      "best_C": 10,
+      "accuracy": 0.7303030303030302,
+      "ARI": -0.016043411584286894,
+      "f1_macro": 0.7197924297924299,
+      "precision_macro": 0.7643650793650794,
+      "recall_macro": 0.7333333333333333,
+      "roc_auc_ovr": 0.78
+    }
+  },
+  "ST000422": {
+    "treatment": {
+      "sub_types": [
+        "T1D good glycemic control",
+        "ND"
+      ],
+      "top_features": [
+        "PC3",
+        "PC5",
+        "PC2",
+        "PC7"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.9833333333333332,
+      "ARI": 0.3095251776513628,
+      "f1_macro": 0.9832167832167832,
+      "precision_macro": 0.9857142857142858,
+      "recall_macro": 0.9833333333333334,
+      "roc_auc_ovr": 1.0
+    }
+  },
+  "ST000450": {
+    "Disease": {
+      "sub_types": [
+        "Normal",
+        "CFS"
+      ],
+      "top_features": [
+        "PC4",
+        "PC2",
+        "PC3",
+        "PC6"
+      ],
+      "best_C": 0.1,
+      "accuracy": 0.7499999999999999,
+      "ARI": 0.15380802434576196,
+      "f1_macro": 0.7451006191950464,
+      "precision_macro": 0.7598556998556998,
+      "recall_macro": 0.7474206349206349,
+      "roc_auc_ovr": 0.7924603174603174
+    },
+    "gender": {
+      "sub_types": [
+        "Male",
+        "Female"
+      ],
+      "top_features": [
+        "PC1",
+        "PC2",
+        "PC7",
+        "PC6"
+      ],
+      "best_C": 0.01,
+      "accuracy": 1.0,
+      "ARI": 1.0,
+      "f1_macro": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "roc_auc_ovr": 1.0
+    }
+  },
+  "ST000552": {
+    "VTE": {
+      "sub_types": [
+        "no",
+        "yes"
+      ],
+      "top_features": [
+        "PC1",
+        "PC6",
+        "PC3",
+        "PC5"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.75,
+      "ARI": 0.23529411764705882,
+      "f1_macro": 0.7133333333333334,
+      "precision_macro": 0.7166666666666666,
+      "recall_macro": 0.75,
+      "roc_auc_ovr": 0.6375
+    }
+  },
+  "ST000608": {
+    "Sample_Type": {
+      "sub_types": [
+        "serum",
+        "blotter"
+      ],
+      "top_features": [
+        "PC1",
+        "PC2",
+        "PC5",
+        "PC3"
+      ],
+      "best_C": 0.01,
+      "accuracy": 1.0,
+      "ARI": 1.0,
+      "f1_macro": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "roc_auc_ovr": 1.0
+    },
+    "Factor": {
+      "sub_types": [
+        "case",
+        "control"
+      ],
+      "top_features": [
+        "PC5",
+        "PC3",
+        "PC6",
+        "PC4"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.7333333333333334,
+      "ARI": 0.03904380945089858,
+      "f1_macro": 0.7257142857142858,
+      "precision_macro": 0.775,
+      "recall_macro": 0.7333333333333333,
+      "roc_auc_ovr": 0.8944444444444445
+    }
+  },
+  "ST000695": {
+    "CASE_CONTROL": {
+      "sub_types": [
+        "Control",
+        "Case"
+      ],
+      "top_features": [
+        "PC5",
+        "PC3",
+        "PC7",
+        "PC1"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.9399999999999998,
+      "ARI": 0.1067541593722072,
+      "f1_macro": 0.9395458342826764,
+      "precision_macro": 0.9484848484848486,
+      "recall_macro": 0.9399999999999998,
+      "roc_auc_ovr": 0.968
+    },
+    "Chemotherapy": {
+      "sub_types": [
+        "Y",
+        "N"
+      ],
+      "top_features": [
+        "PC5",
+        "PC8",
+        "PC7",
+        "PC1"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.6300000000000001,
+      "ARI": -0.006381844064987857,
+      "f1_macro": 0.6026989019316386,
+      "precision_macro": 0.6443223443223444,
+      "recall_macro": 0.613030303030303,
+      "roc_auc_ovr": 0.7001818181818182
+    },
+    "Drug": {
+      "sub_types": [
+        "Letrozole",
+        "Exemestane"
+      ],
+      "top_features": [
+        "PC7",
+        "PC3",
+        "PC2",
+        "PC1"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.5700000000000001,
+      "ARI": -0.00924949321873738,
+      "f1_macro": 0.4134948384948386,
+      "precision_macro": 0.379249164578112,
+      "recall_macro": 0.4756410256410256,
+      "roc_auc_ovr": 0.5069139194139194
+    },
+    "Race": {
+      "sub_types": [
+        "White",
+        "Black"
+      ],
+      "top_features": [
+        "PC1",
+        "PC5",
+        "PC8",
+        "PC2"
+      ],
+      "best_C": 0.1,
+      "accuracy": 0.9099999999999999,
+      "ARI": -0.007768982703019642,
+      "f1_macro": 0.5761024182076814,
+      "precision_macro": 0.5594736842105263,
+      "recall_macro": 0.5944444444444444,
+      "roc_auc_ovr": 0.85
+    },
+    "TIMEPOINT": {
+      "sub_types": [
+        "3 Month",
+        "Baseline"
+      ],
+      "top_features": [
+        "PC8",
+        "PC5",
+        "PC1",
+        "PC2"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.53,
+      "ARI": -0.008521892447840141,
+      "f1_macro": 0.5098555116306496,
+      "precision_macro": 0.5401844887139005,
+      "recall_macro": 0.53,
+      "roc_auc_ovr": 0.576
+    },
+    "Tamoxyfen": {
+      "sub_types": [
+        "Y",
+        "N"
+      ],
+      "top_features": [
+        "PC2",
+        "PC6",
+        "PC7",
+        "PC8"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.54,
+      "ARI": -0.006530372353668641,
+      "f1_macro": 0.5327782026755644,
+      "precision_macro": 0.5421253746253747,
+      "recall_macro": 0.54,
+      "roc_auc_ovr": 0.538
+    },
+    "Taxane": {
+      "sub_types": [
+        "Y",
+        "N"
+      ],
+      "top_features": [
+        "PC7",
+        "PC5",
+        "PC3",
+        "PC2"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.71,
+      "ARI": 0.13000822143052893,
+      "f1_macro": 0.5389814039007588,
+      "precision_macro": 0.695734434124527,
+      "recall_macro": 0.5547619047619048,
+      "roc_auc_ovr": 0.5642857142857143
+    }
+  },
+  "ST000763": {
+    "Exercise": {
+      "sub_types": [
+        "No",
+        "Yes"
+      ],
+      "top_features": [
+        "PC4",
+        "PC1",
+        "PC8",
+        "PC6"
+      ],
+      "best_C": 0.1,
+      "accuracy": 0.6141649048625794,
+      "ARI": 0.014238153842955958,
+      "f1_macro": 0.6087376431053517,
+      "precision_macro": 0.618944451567585,
+      "recall_macro": 0.6151515151515152,
+      "roc_auc_ovr": 0.6205627705627705
+    },
+    "Sex": {
+      "sub_types": [
+        "Male",
+        "Female"
+      ],
+      "top_features": [
+        "PC5",
+        "PC4",
+        "PC2",
+        "PC1"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.8671247357293869,
+      "ARI": -0.000659692292676123,
+      "f1_macro": 0.4643781993375489,
+      "precision_macro": 0.43957515352864185,
+      "recall_macro": 0.49230769230769234,
+      "roc_auc_ovr": 0.630472334682861
+    },
+    "Type": {
+      "sub_types": [
+        "Cath",
+        "Non-invasive"
+      ],
+      "top_features": [
+        "PC2",
+        "PC1",
+        "PC4",
+        "PC6"
+      ],
+      "best_C": 0.1,
+      "accuracy": 0.5919661733615222,
+      "ARI": 0.05703820498353277,
+      "f1_macro": 0.5727253236446577,
+      "precision_macro": 0.5978174603174603,
+      "recall_macro": 0.5859782608695652,
+      "roc_auc_ovr": 0.6330434782608696
+    }
+  },
+  "ST000775": {
+    "Timepoint": {
+      "sub_types": [
+        "T2",
+        "T0"
+      ],
+      "top_features": [
+        "PC6",
+        "PC2",
+        "PC5",
+        "PC4"
+      ],
+      "best_C": 0.1,
+      "accuracy": 0.7142857142857142,
+      "ARI": 0.008125952260030472,
+      "f1_macro": 0.7048412698412698,
+      "precision_macro": 0.7216666666666667,
+      "recall_macro": 0.7083333333333333,
+      "roc_auc_ovr": 0.7333333333333334
+    },
+    "Treatment response": {
+      "sub_types": [
+        "No",
+        "Yes"
+      ],
+      "top_features": [
+        "PC7",
+        "PC5",
+        "PC4",
+        "PC6"
+      ],
+      "best_C": 0.1,
+      "accuracy": 0.6619047619047619,
+      "ARI": 0.003124593151933342,
+      "f1_macro": 0.6373809523809524,
+      "precision_macro": 0.6883333333333334,
+      "recall_macro": 0.6499999999999999,
+      "roc_auc_ovr": 0.6833333333333333
+    }
+  },
+  "ST000842": {
+    "Sample type": {
+      "sub_types": [
+        "Plasma",
+        "Muscles"
+      ],
+      "top_features": [
+        "PC2",
+        "PC3",
+        "PC6",
+        "PC7"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.6,
+      "ARI": -0.012022360058197411,
+      "f1_macro": 0.5531217312099665,
+      "precision_macro": 0.5975974025974026,
+      "recall_macro": 0.5999999999999999,
+      "roc_auc_ovr": 0.6444444444444445
+    }
+  },
+  "ST000992": {
+    "Gender": {
+      "sub_types": [
+        "Male",
+        "Female"
+      ],
+      "top_features": [
+        "PC6",
+        "PC8",
+        "PC2",
+        "PC7"
+      ],
+      "best_C": 0.1,
+      "accuracy": 0.8241666666666667,
+      "ARI": 0.027338790068720194,
+      "f1_macro": 0.7148856757277811,
+      "precision_macro": 0.8386568986568987,
+      "recall_macro": 0.7083333333333333,
+      "roc_auc_ovr": 0.8678418803418804
+    },
+    "Metabolic syndrome": {
+      "sub_types": [
+        "No",
+        "Yes"
+      ],
+      "top_features": [
+        "PC3",
+        "PC5",
+        "PC1",
+        "PC4"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.8991666666666667,
+      "ARI": -0.08171116319126653,
+      "f1_macro": 0.47332591768631815,
+      "precision_macro": 0.4554166666666667,
+      "recall_macro": 0.49333333333333335,
+      "roc_auc_ovr": 0.917142857142857
+    },
+    "Smoker": {
+      "sub_types": [
+        "No",
+        "Yes"
+      ],
+      "top_features": [
+        "PC6",
+        "PC8",
+        "PC4",
+        "PC7"
+      ],
+      "best_C": 0.1,
+      "accuracy": 0.8983333333333334,
+      "ARI": -0.04421663330319251,
+      "f1_macro": 0.738038398383226,
+      "precision_macro": 0.808974358974359,
+      "recall_macro": 0.7184981684981685,
+      "roc_auc_ovr": 0.9181318681318681
+    }
+  },
+  "ST001400": {
+    "INFECTION": {
+      "sub_types": [
+        "Non-infected",
+        "Infected"
+      ],
+      "top_features": [
+        "PC7",
+        "PC5",
+        "PC8",
+        "PC3"
+      ],
+      "best_C": 0.1,
+      "accuracy": 0.5970512820512821,
+      "ARI": -0.002004897459442914,
+      "f1_macro": 0.5945555317570214,
+      "precision_macro": 0.6060352310776325,
+      "recall_macro": 0.5971052631578948,
+      "roc_auc_ovr": 0.610421052631579
+    }
+  },
+  "ST001516": {
+    "INFECTION": {
+      "sub_types": [
+        "Non-infected",
+        "Infected"
+      ],
+      "top_features": [
+        "PC7",
+        "PC5",
+        "PC8",
+        "PC3"
+      ],
+      "best_C": 0.1,
+      "accuracy": 0.5970512820512821,
+      "ARI": -0.0038322620140801957,
+      "f1_macro": 0.5945555317570214,
+      "precision_macro": 0.6060352310776325,
+      "recall_macro": 0.5971052631578948,
+      "roc_auc_ovr": 0.610421052631579
+    }
+  },
+  "ST001517": {
+    "Infection": {
+      "sub_types": [
+        "Non-infected",
+        "Infected"
+      ],
+      "top_features": [
+        "PC4",
+        "PC3",
+        "PC5",
+        "PC2"
+      ],
+      "best_C": 1,
+      "accuracy": 0.7458874458874458,
+      "ARI": 0.034086242299794664,
+      "f1_macro": 0.7379457318280848,
+      "precision_macro": 0.7623268398268399,
+      "recall_macro": 0.7427272727272727,
+      "roc_auc_ovr": 0.8107438016528926
+    }
+  },
+  "ST001749": {
+    "Treatment": {
+      "sub_types": [
+        "Enhanced Physical Activity",
+        "Usual Physical Activity"
+      ],
+      "top_features": [
+        "PC5",
+        "PC4",
+        "PC7",
+        "PC6"
+      ],
+      "best_C": 1,
+      "accuracy": 0.6533333333333332,
+      "ARI": -0.009249714428997297,
+      "f1_macro": 0.6301265401265401,
+      "precision_macro": 0.713452380952381,
+      "recall_macro": 0.655,
+      "roc_auc_ovr": 0.7220000000000001
+    },
+    "Timepoint": {
+      "sub_types": [
+        "Post",
+        "Pre"
+      ],
+      "top_features": [
+        "PC4",
+        "PC7",
+        "PC1",
+        "PC3"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.8466666666666667,
+      "ARI": 0.17234726688102894,
+      "f1_macro": 0.8391991341991343,
+      "precision_macro": 0.8847619047619049,
+      "recall_macro": 0.845,
+      "roc_auc_ovr": 0.9400000000000001
+    }
+  },
+  "ST001849": {
+    "SARS-CoV-2 Positive": {
+      "sub_types": [
+        "No",
+        "Yes"
+      ],
+      "top_features": [
+        "PC8",
+        "PC3",
+        "PC2",
+        "PC7"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.8928571428571429,
+      "ARI": 2.2195080875824203e-05,
+      "f1_macro": 0.4716981132075472,
+      "precision_macro": 0.44642857142857145,
+      "recall_macro": 0.5,
+      "roc_auc_ovr": 0.6693333333333334
+    },
+    "REMDESIVIR on": {
+      "sub_types": [
+        "-",
+        "1"
+      ],
+      "top_features": [
+        "PC6",
+        "PC1",
+        "PC5",
+        "PC3"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.9285714285714286,
+      "ARI": -0.0031618162855448603,
+      "f1_macro": 0.4814814814814815,
+      "precision_macro": 0.4642857142857143,
+      "recall_macro": 0.5,
+      "roc_auc_ovr": 0.5603076923076923
+    },
+    "DEXAMETHOSONE on": {
+      "sub_types": [
+        "-",
+        "1"
+      ],
+      "top_features": [
+        "PC8",
+        "PC6",
+        "PC4",
+        "PC7"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.8914285714285715,
+      "ARI": 0.001182145503570001,
+      "f1_macro": 0.4712978845054317,
+      "precision_macro": 0.44571428571428573,
+      "recall_macro": 0.5,
+      "roc_auc_ovr": 0.5519561827956989
+    }
+  },
+  "ST002088": {
+    "GENDER": {
+      "sub_types": [
+        "Male",
+        "Female"
+      ],
+      "top_features": [
+        "PC8",
+        "PC3",
+        "PC7",
+        "PC2"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.5789385807990459,
+      "ARI": 0.004903631482297817,
+      "f1_macro": 0.5553000198708389,
+      "precision_macro": 0.5997536588275477,
+      "recall_macro": 0.5682903463522476,
+      "roc_auc_ovr": 0.6029046800247979
+    }
+  },
+  "ST002459": {
+    "SampleType": {
+      "sub_types": [
+        "PooledQC",
+        "sample"
+      ],
+      "top_features": [
+        "PC8",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.8896396396396395,
+      "ARI": 0.037659907501541585,
+      "f1_macro": 0.47075873827791986,
+      "precision_macro": 0.44722222222222224,
+      "recall_macro": 0.49696969696969695,
+      "roc_auc_ovr": 0.7996843434343435
+    }
+  },
+  "ST002498": {
+    "Diagnosis": {
+      "sub_types": [
+        "0",
+        "1"
+      ],
+      "top_features": [
+        "PC8",
+        "PC3",
+        "PC6",
+        "PC7"
+      ],
+      "best_C": 0.1,
+      "accuracy": 0.49827586206896557,
+      "ARI": -0.0003741037479560867,
+      "f1_macro": 0.43648925762140517,
+      "precision_macro": 0.4743254289858999,
+      "recall_macro": 0.4754807150424923,
+      "roc_auc_ovr": 0.4636416479082334
+    }
+  },
+  "ST002500": {
+    "Treatment": {
+      "sub_types": [
+        "Control",
+        "TBI"
+      ],
+      "top_features": [
+        "PC5",
+        "PC2",
+        "PC7",
+        "PC3"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.8885714285714286,
+      "ARI": 0.29879634936731186,
+      "f1_macro": 0.8859552538964305,
+      "precision_macro": 0.9119444444444443,
+      "recall_macro": 0.8857142857142858,
+      "roc_auc_ovr": 0.971938775510204
+    }
+  },
+  "ST002829": {
+    "Sex": {
+      "sub_types": [
+        "Male",
+        "Female"
+      ],
+      "top_features": [
+        "PC5",
+        "PC4",
+        "PC2",
+        "PC8"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.6437745562931853,
+      "ARI": 0.012055495171835151,
+      "f1_macro": 0.5385188277025891,
+      "precision_macro": 0.6032040601501162,
+      "recall_macro": 0.5635650388691433,
+      "roc_auc_ovr": 0.6430706460879303
+    },
+    "Ethnicity": {
+      "sub_types": [
+        "Hispanic",
+        "Non-Hispanic"
+      ],
+      "top_features": [
+        "PC3",
+        "PC7",
+        "PC6",
+        "PC5"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.8308765749898388,
+      "ARI": -0.008977407884197519,
+      "f1_macro": 0.4538112984861863,
+      "precision_macro": 0.4154382874949194,
+      "recall_macro": 0.5,
+      "roc_auc_ovr": 0.581983803422359
+    },
+    "hasSmokingBeforeCOVID-19": {
+      "sub_types": [
+        "0",
+        "1"
+      ],
+      "top_features": [
+        "PC8",
+        "PC4",
+        "PC1",
+        "PC2"
+      ],
+      "best_C": 0.01,
+      "accuracy": 0.5928058528654654,
+      "ARI": -0.008376472188151962,
+      "f1_macro": 0.4428425015436794,
+      "precision_macro": 0.509019804218911,
+      "recall_macro": 0.5066086634579785,
+      "roc_auc_ovr": 0.536191842527459
+    }
+  },
+  "ST002903": {
+    "Group": {
+      "sub_types": [
+        "Septic Shock",
+        "Control"
+      ],
+      "top_features": [
+        "PC1",
+        "PC4",
+        "PC6",
+        "PC7"
+      ],
+      "best_C": 0.1,
+      "accuracy": 0.763888888888889,
+      "ARI": 0.2199546485260771,
+      "f1_macro": 0.7573809523809524,
+      "precision_macro": 0.7864285714285714,
+      "recall_macro": 0.76,
+      "roc_auc_ovr": 0.795
+    }
+  },
+  "ST003390": {
+    "Phenotype": {
+      "sub_types": [
+        "Healthy Control",
+        "T2DM"
+      ],
+      "top_features": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "best_C": 1,
+      "accuracy": 0.7166666666666666,
+      "ARI": 0.08874185110663983,
+      "f1_macro": 0.6786713248799794,
+      "precision_macro": 0.7608378351340537,
+      "recall_macro": 0.695,
+      "roc_auc_ovr": 0.836
+    }
+  }
+}

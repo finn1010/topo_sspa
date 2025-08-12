@@ -1,0 +1,8 @@
+2025-07-07 18:13:27,008 - INFO - Arguments: Namespace(dataset_name='ST000041', n_trials=10, k_cv=5, network_method='reaction', min_entity=5, dr_method='pca', save_path='/Users/finnkane/Desktop/topo_sspa_finn/data/cv_num_modes', save_name='ST000041_pca_reaction', base_seed=42)
+2025-07-07 18:13:28,107 - INFO - Starting trial 1/10
+2025-07-07 18:18:45,763 - INFO - Starting trial 2/10
+2025-07-07 18:23:49,548 - INFO - Starting trial 3/10
+2025-07-07 18:31:41,016 - INFO - Starting trial 4/10
+2025-07-07 18:40:43,098 - INFO - Starting trial 5/10
+2025-07-07 18:48:24,140 - INFO - Starting trial 6/10
+2025-07-07 18:56:29,298 - INFO - Starting trial 7/10

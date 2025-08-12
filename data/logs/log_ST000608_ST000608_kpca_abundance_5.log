@@ -1,0 +1,11 @@
+2025-05-02 23:29:03,481 - INFO - Arguments: Namespace(dataset_name='ST000608', n_trials=10, k_cv=5, network_method='abundance', min_entity=5, dr_method='kpca', save_path='/Users/finnkane/Desktop/topo_sspa_finn/data/cv_num_modes', save_name='ST000608_kpca_abundance', base_seed=42)
+2025-05-02 23:29:04,325 - INFO - Starting trial 1/10
+2025-05-02 23:29:40,914 - INFO - Starting trial 2/10
+2025-05-02 23:30:17,439 - INFO - Starting trial 3/10
+2025-05-02 23:30:53,774 - INFO - Starting trial 4/10
+2025-05-02 23:31:30,209 - INFO - Starting trial 5/10
+2025-05-02 23:32:06,426 - INFO - Starting trial 6/10
+2025-05-02 23:32:42,807 - INFO - Starting trial 7/10
+2025-05-02 23:33:19,313 - INFO - Starting trial 8/10
+2025-05-02 23:33:55,728 - INFO - Starting trial 9/10
+2025-05-02 23:34:31,984 - INFO - Starting trial 10/10

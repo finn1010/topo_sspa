@@ -1,0 +1,1493 @@
+<?xml version='1.0' encoding='utf-8' standalone='no'?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" layout:required="false" level="3" version="1" xmlns:layout="http://www.sbml.org/sbml/level3/version1/layout/version1">
+  <notes>
+    <annotation>
+      <p xmlns="http://www.w3.org/1999/xhtml">SBML generated from Reactome version 92 on 3/25/25, 4:37 PM using JSBML version 1.5.</p>
+    </annotation>
+  </notes>
+  <model id="pathway_389948" metaid="metaid_0" name="Co-inhibition by PD-1">
+    <notes>
+      <p xmlns="http://www.w3.org/1999/xhtml">Programmed cell death protein 1 (PD-1) is a crucial inhibitory receptor that regulates T cell receptor (TCR) signaling and plays a vital role in maintaining immune homeostasis. PD-1 exerts its suppressive effects both directly, by inhibiting early activation events that are otherwise enhanced by co-stimulatory signals like CD28, and indirectly, by reducing interleukin-2 (IL-2) production, which is essential for T cell proliferation and survival. Upon ligation, PD-1 inhibits the expression of key survival and differentiation factors, such as Bcl-xL, and downregulates transcription factors that are central to effector T cell function, including GATA-3, T-bet, and Eomes. Mechanistically, PD-1 recruits the tyrosine phosphatases SHP-1 and SHP-2 to the immune synapse, leading to the dephosphorylation of critical signaling molecules like the CD3-zeta chain, PI3K, and AKT, thereby attenuating TCR signaling and inhibiting T cell activation and function (Keir et al. 2008).</p>
+    </notes>
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+        <rdf:Description rdf:about="#metaid_0">
+          <dc:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Garapati</vCard:Family>
+                  <vCard:Given>Phani Vijay</vCard:Given>
+                </vCard:N>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Garapati</vCard:Family>
+                  <vCard:Given>Phani Vijay</vCard:Given>
+                </vCard:N>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Garapati</vCard:Family>
+                  <vCard:Given>Phani Vijay</vCard:Given>
+                </vCard:N>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Weiser</vCard:Family>
+                  <vCard:Given>Joel</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dc:creator>
+          <dcterms:created rdf:parseType="Resource">
+            <dcterms:W3CDTF>2009-01-21T14:57:53Z</dcterms:W3CDTF>
+          </dcterms:created>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2025-03-06T05:13:35Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2008-12-16T16:12:19Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2024-11-07T04:14:33Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <bqbiol:is>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-389948" />
+            </rdf:Bag>
+          </bqbiol:is>
+          <bqbiol:isDescribedBy>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:18759926" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:18173375" />
+            </rdf:Bag>
+          </bqbiol:isDescribedBy>
+        </rdf:Description>
+      </rdf:RDF>
+    </annotation>
+    <layout:listOfLayouts xmlns:layout="http://www.sbml.org/sbml/level3/version1/layout/version1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <layout:layout>
+        <layout:listOfCompartmentGlyphs>
+          <layout:compartmentGlyph layout:compartment="compartment_70101" layout:id="layout_257">
+            <layout:boundingBox>
+              <layout:position layout:x="135" layout:y="40" />
+              <layout:dimensions layout:height="109" layout:width="286" />
+            </layout:boundingBox>
+          </layout:compartmentGlyph>
+          <layout:compartmentGlyph layout:compartment="compartment_70101" layout:id="layout_259">
+            <layout:boundingBox>
+              <layout:position layout:x="160" layout:y="206" />
+              <layout:dimensions layout:height="320" layout:width="942" />
+            </layout:boundingBox>
+          </layout:compartmentGlyph>
+          <layout:compartmentGlyph layout:compartment="compartment_984" layout:id="layout_hidden_compartment_0">
+            <layout:boundingBox>
+              <layout:position layout:x="606" layout:y="548" />
+              <layout:dimensions layout:height="1" layout:width="1" />
+            </layout:boundingBox>
+          </layout:compartmentGlyph>
+          <layout:compartmentGlyph layout:compartment="compartment_876" layout:id="layout_hidden_compartment_1">
+            <layout:boundingBox>
+              <layout:position layout:x="606" layout:y="548" />
+              <layout:dimensions layout:height="1" layout:width="1" />
+            </layout:boundingBox>
+          </layout:compartmentGlyph>
+        </layout:listOfCompartmentGlyphs>
+        <layout:listOfSpeciesGlyphs>
+          <layout:speciesGlyph layout:id="layout_104" layout:species="species_388774">
+            <layout:boundingBox>
+              <layout:position layout:x="238" layout:y="119" />
+              <layout:dimensions layout:height="38" layout:width="95" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_105" layout:species="species_197604">
+            <layout:boundingBox>
+              <layout:position layout:x="222" layout:y="202" />
+              <layout:dimensions layout:height="22" layout:width="51" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_106" layout:species="species_388800">
+            <layout:boundingBox>
+              <layout:position layout:x="425" layout:y="194" />
+              <layout:dimensions layout:height="39" layout:width="83" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_108" layout:species="species_389743">
+            <layout:boundingBox>
+              <layout:position layout:x="478" layout:y="313" />
+              <layout:dimensions layout:height="20" layout:width="74" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_109" layout:species="species_113592">
+            <layout:boundingBox>
+              <layout:position layout:x="426" layout:y="283" />
+              <layout:dimensions layout:height="30" layout:width="39" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_110" layout:species="species_389746">
+            <layout:boundingBox>
+              <layout:position layout:x="705" layout:y="193" />
+              <layout:dimensions layout:height="40" layout:width="145" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_111" layout:species="species_29370">
+            <layout:boundingBox>
+              <layout:position layout:x="660" layout:y="250" />
+              <layout:dimensions layout:height="30" layout:width="40" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_113" layout:species="species_389744">
+            <layout:boundingBox>
+              <layout:position layout:x="761" layout:y="274" />
+              <layout:dimensions layout:height="33" layout:width="102" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_114" layout:species="species_389749">
+            <layout:boundingBox>
+              <layout:position layout:x="986" layout:y="183" />
+              <layout:dimensions layout:height="53" layout:width="133" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_116" layout:species="species_203494">
+            <layout:boundingBox>
+              <layout:position layout:x="1009" layout:y="478" />
+              <layout:dimensions layout:height="70" layout:width="148" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_117" layout:species="species_111294">
+            <layout:boundingBox>
+              <layout:position layout:x="858" layout:y="417" />
+              <layout:dimensions layout:height="27" layout:width="45" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_118" layout:species="species_390339">
+            <layout:boundingBox>
+              <layout:position layout:x="705" layout:y="479" />
+              <layout:dimensions layout:height="66" layout:width="165" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_740" layout:species="species_9679406">
+            <layout:boundingBox>
+              <layout:position layout:x="56" layout:y="191" />
+              <layout:dimensions layout:height="35" layout:width="82" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_741" layout:species="species_9679420">
+            <layout:boundingBox>
+              <layout:position layout:x="108" layout:y="362" />
+              <layout:dimensions layout:height="34" layout:width="104" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+        </layout:listOfSpeciesGlyphs>
+        <layout:listOfReactionGlyphs>
+          <layout:reactionGlyph layout:id="layout_103" layout:reaction="reaction_388828">
+            <layout:boundingBox>
+              <layout:position layout:x="367" layout:y="206" />
+              <layout:dimensions layout:height="12" layout:width="12" />
+            </layout:boundingBox>
+            <layout:curve>
+              <layout:listOfCurveSegments>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="327" layout:y="212" />
+                  <layout:end layout:x="373" layout:y="212" />
+                </layout:curveSegment>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="373" layout:y="212" />
+                  <layout:end layout:x="397" layout:y="212" />
+                </layout:curveSegment>
+              </layout:listOfCurveSegments>
+            </layout:curve>
+            <layout:listOfSpeciesReferenceGlyphs>
+              <layout:speciesReferenceGlyph layout:id="layout_103_substrate_0" layout:speciesGlyph="layout_104">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="327" layout:y="212" />
+                      <layout:end layout:x="295" layout:y="163" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_103_substrate_1" layout:speciesGlyph="layout_105">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="327" layout:y="212" />
+                      <layout:end layout:x="276" layout:y="212" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_103_product_0" layout:speciesGlyph="layout_106">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="397" layout:y="212" />
+                      <layout:end layout:x="422" layout:y="212" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_103_inhibitor_0" layout:speciesGlyph="layout_741">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="181" layout:y="359" />
+                      <layout:end layout:x="373" layout:y="212" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+            </layout:listOfSpeciesReferenceGlyphs>
+          </layout:reactionGlyph>
+          <layout:reactionGlyph layout:id="layout_107" layout:reaction="reaction_389762">
+            <layout:boundingBox>
+              <layout:position layout:x="598" layout:y="206" />
+              <layout:dimensions layout:height="12" layout:width="12" />
+            </layout:boundingBox>
+            <layout:curve>
+              <layout:listOfCurveSegments>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="562" layout:y="212" />
+                  <layout:end layout:x="604" layout:y="212" />
+                </layout:curveSegment>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="604" layout:y="212" />
+                  <layout:end layout:x="653" layout:y="212" />
+                </layout:curveSegment>
+              </layout:listOfCurveSegments>
+            </layout:curve>
+            <layout:listOfSpeciesReferenceGlyphs>
+              <layout:speciesReferenceGlyph layout:id="layout_107_substrate_0" layout:speciesGlyph="layout_108">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="562" layout:y="212" />
+                      <layout:end layout:x="519" layout:y="307" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_107_substrate_1" layout:speciesGlyph="layout_109">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="562" layout:y="212" />
+                      <layout:end layout:x="468" layout:y="283" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_107_substrate_2" layout:speciesGlyph="layout_106">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="562" layout:y="212" />
+                      <layout:end layout:x="511" layout:y="212" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_107_product_0" layout:speciesGlyph="layout_110">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="653" layout:y="212" />
+                      <layout:end layout:x="702" layout:y="212" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_107_product_1" layout:speciesGlyph="layout_111">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="653" layout:y="212" />
+                      <layout:end layout:x="672" layout:y="247" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_107_modifier_0" layout:speciesGlyph="layout_108">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="531" layout:y="307" />
+                      <layout:end layout:x="604" layout:y="269" />
+                    </layout:curveSegment>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="604" layout:y="269" />
+                      <layout:end layout:x="604" layout:y="212" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+            </layout:listOfSpeciesReferenceGlyphs>
+          </layout:reactionGlyph>
+          <layout:reactionGlyph layout:id="layout_112" layout:reaction="reaction_389759">
+            <layout:boundingBox>
+              <layout:position layout:x="931" layout:y="205" />
+              <layout:dimensions layout:height="12" layout:width="12" />
+            </layout:boundingBox>
+            <layout:curve>
+              <layout:listOfCurveSegments>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="895" layout:y="210" />
+                  <layout:end layout:x="937" layout:y="211" />
+                </layout:curveSegment>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="937" layout:y="211" />
+                  <layout:end layout:x="960" layout:y="210" />
+                </layout:curveSegment>
+              </layout:listOfCurveSegments>
+            </layout:curve>
+            <layout:listOfSpeciesReferenceGlyphs>
+              <layout:speciesReferenceGlyph layout:id="layout_112_substrate_0" layout:speciesGlyph="layout_113">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="895" layout:y="210" />
+                      <layout:end layout:x="829" layout:y="268" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_112_substrate_1" layout:speciesGlyph="layout_110">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="895" layout:y="210" />
+                      <layout:end layout:x="853" layout:y="211" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_112_product_0" layout:speciesGlyph="layout_114">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="960" layout:y="210" />
+                      <layout:end layout:x="983" layout:y="210" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+            </layout:listOfSpeciesReferenceGlyphs>
+          </layout:reactionGlyph>
+          <layout:reactionGlyph layout:id="layout_115" layout:reaction="reaction_389758">
+            <layout:boundingBox>
+              <layout:position layout:x="964" layout:y="506" />
+              <layout:dimensions layout:height="12" layout:width="12" />
+            </layout:boundingBox>
+            <layout:curve>
+              <layout:listOfCurveSegments>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="988" layout:y="512" />
+                  <layout:end layout:x="970" layout:y="512" />
+                </layout:curveSegment>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="970" layout:y="512" />
+                  <layout:end layout:x="924" layout:y="512" />
+                </layout:curveSegment>
+              </layout:listOfCurveSegments>
+            </layout:curve>
+            <layout:listOfSpeciesReferenceGlyphs>
+              <layout:speciesReferenceGlyph layout:id="layout_115_substrate_0" layout:speciesGlyph="layout_116">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="988" layout:y="512" />
+                      <layout:end layout:x="1006" layout:y="512" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_115_product_0" layout:speciesGlyph="layout_117">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="924" layout:y="512" />
+                      <layout:end layout:x="887" layout:y="447" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_115_product_1" layout:speciesGlyph="layout_118">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="924" layout:y="512" />
+                      <layout:end layout:x="873" layout:y="512" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_115_modifier_0" layout:speciesGlyph="layout_114">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="1044" layout:y="239" />
+                      <layout:end layout:x="970" layout:y="512" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+            </layout:listOfSpeciesReferenceGlyphs>
+          </layout:reactionGlyph>
+          <layout:reactionGlyph layout:id="layout_739" layout:reaction="reaction_9679421">
+            <layout:boundingBox>
+              <layout:position layout:x="153" layout:y="301" />
+              <layout:dimensions layout:height="12" layout:width="12" />
+            </layout:boundingBox>
+            <layout:curve>
+              <layout:listOfCurveSegments>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="159" layout:y="263" />
+                  <layout:end layout:x="159" layout:y="307" />
+                </layout:curveSegment>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="159" layout:y="307" />
+                  <layout:end layout:x="159" layout:y="333" />
+                </layout:curveSegment>
+              </layout:listOfCurveSegments>
+            </layout:curve>
+            <layout:listOfSpeciesReferenceGlyphs>
+              <layout:speciesReferenceGlyph layout:id="layout_739_substrate_0" layout:speciesGlyph="layout_105">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="159" layout:y="263" />
+                      <layout:end layout:x="227" layout:y="227" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_739_substrate_1" layout:speciesGlyph="layout_740">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="159" layout:y="263" />
+                      <layout:end layout:x="116" layout:y="232" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_739_product_0" layout:speciesGlyph="layout_741">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="159" layout:y="333" />
+                      <layout:end layout:x="159" layout:y="359" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+            </layout:listOfSpeciesReferenceGlyphs>
+          </layout:reactionGlyph>
+        </layout:listOfReactionGlyphs>
+        <layout:listOfTextGlyphs>
+          <layout:textGlyph layout:graphicalObject="layout_257" layout:id="text_layout_257" layout:text="cytosol">
+            <layout:boundingBox>
+              <layout:position layout:x="149" layout:y="102" />
+              <layout:dimensions layout:height="33" layout:width="64" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_259" layout:id="text_layout_259" layout:text="cytosol">
+            <layout:boundingBox>
+              <layout:position layout:x="273" layout:y="423" />
+              <layout:dimensions layout:height="33" layout:width="64" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_104" layout:id="text_layout_104" layout:text="B7-DC,B7-H1">
+            <layout:boundingBox>
+              <layout:position layout:x="242" layout:y="127" />
+              <layout:dimensions layout:height="21" layout:width="86" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_105" layout:id="text_layout_105" layout:text="PDCD1">
+            <layout:boundingBox>
+              <layout:position layout:x="222" layout:y="202" />
+              <layout:dimensions layout:height="21" layout:width="50" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_106" layout:id="text_layout_106" layout:text="PDCD1:B7-DC,B7-H1">
+            <layout:boundingBox>
+              <layout:position layout:x="429" layout:y="198" />
+              <layout:dimensions layout:height="35" layout:width="74" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_108" layout:id="text_layout_108" layout:text="LCK, CSK">
+            <layout:boundingBox>
+              <layout:position layout:x="485" layout:y="313" />
+              <layout:dimensions layout:height="21" layout:width="60" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_109" layout:id="text_layout_109" layout:text="ATP">
+            <layout:boundingBox>
+              <layout:position layout:x="430" layout:y="287" />
+              <layout:dimensions layout:height="21" layout:width="31" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_110" layout:id="text_layout_110" layout:text="p-Y223,248-PDCD1:B7-DC,B7-H1">
+            <layout:boundingBox>
+              <layout:position layout:x="713" layout:y="198" />
+              <layout:dimensions layout:height="35" layout:width="129" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_111" layout:id="text_layout_111" layout:text="ADP">
+            <layout:boundingBox>
+              <layout:position layout:x="663" layout:y="254" />
+              <layout:dimensions layout:height="21" layout:width="33" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_113" layout:id="text_layout_113" layout:text="PTPN6,PTPN11">
+            <layout:boundingBox>
+              <layout:position layout:x="762" layout:y="280" />
+              <layout:dimensions layout:height="21" layout:width="100" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_114" layout:id="text_layout_114" layout:text="PTPN6,PTPN11:p-Y223,248-PDCD1:B7-DC,B7-H1">
+            <layout:boundingBox>
+              <layout:position layout:x="994" layout:y="187" />
+              <layout:dimensions layout:height="49" layout:width="117" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_116" layout:id="text_layout_116" layout:text="Antigen-bearing MHC Class II: TCR with phosphorylated ITAMs:CD4">
+            <layout:boundingBox>
+              <layout:position layout:x="1011" layout:y="485" />
+              <layout:dimensions layout:height="63" layout:width="143" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_117" layout:id="text_layout_117" layout:text="PPi">
+            <layout:boundingBox>
+              <layout:position layout:x="867" layout:y="420" />
+              <layout:dimensions layout:height="21" layout:width="27" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_118" layout:id="text_layout_118" layout:text="Antigen-bearing MHC Class II: TCR with dephosphorylated CD3 zeta chain:CD4">
+            <layout:boundingBox>
+              <layout:position layout:x="710" layout:y="482" />
+              <layout:dimensions layout:height="63" layout:width="155" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_740" layout:id="text_layout_740" layout:text="PDCD1 inhibitors">
+            <layout:boundingBox>
+              <layout:position layout:x="64" layout:y="191" />
+              <layout:dimensions layout:height="35" layout:width="66" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_741" layout:id="text_layout_741" layout:text="PDCD1:PDCD1 inhibitors">
+            <layout:boundingBox>
+              <layout:position layout:x="110" layout:y="361" />
+              <layout:dimensions layout:height="35" layout:width="100" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+        </layout:listOfTextGlyphs>
+      </layout:layout>
+    </layout:listOfLayouts>
+    <listOfCompartments>
+      <compartment constant="true" id="compartment_984" metaid="metaid_2" name="extracellular region" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_2">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005576" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_876" metaid="metaid_4" name="plasma membrane" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_4">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005886" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_70101" metaid="metaid_7" name="cytosol" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_7">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005829" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_9679406" metaid="metaid_1" name="PDCD1 inhibitors [extracellular region]" sboTerm="SBO:0000298">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_1">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-9679406" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:9758" />
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:7335" />
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:10090" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_389746" metaid="metaid_3" name="p-Y223,248-PDCD1:B7-DC,B7-H1 [plasma membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q9NZQ7, P41240, Q9BQ51, Q15116, P06239). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_3">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-389746" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9NZQ7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P41240" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9BQ51" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15116" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P06239" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-389746" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-389746" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-389746" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-389746" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-389746" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-389746" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_388800" metaid="metaid_5" name="PDCD1:B7-DC,B7-H1 [plasma membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q9NZQ7, Q9BQ51, Q15116). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_5">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-388800" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9NZQ7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9BQ51" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15116" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-388800" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-388800" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-388800" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-388800" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-388800" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-388800" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_113592" metaid="metaid_6" name="ATP [cytosol]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_6">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:30616" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-113592" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_203494" metaid="metaid_8" name="Antigen-bearing MHC Class II: TCR with phosphorylated ITAMs:CD4 [plasma membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P04435, P09693, P01848, P01730, P01911, P04440, A0A0A6YYK7, P01906, P79483, P13762, 2xP20963, P01733, P01903, P20036, P01909, P04234, P01850, 2xP07766, Q30154, P05538, P04437, P06239, P01920, P01737). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_8">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-203494" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P04435" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P09693" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01848" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01730" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01911" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P04440" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:A0A0A6YYK7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01906" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P79483" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13762" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P20963" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01733" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01903" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P20036" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01909" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P04234" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01850" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07766" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q30154" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P05538" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P04437" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P06239" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01920" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01737" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-203494" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-203494" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-203494" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-203494" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-203494" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-203494" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_388774" metaid="metaid_9" name="B7-DC,B7-H1 [plasma membrane]" sboTerm="SBO:0000289">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_9">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-388774" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9NZQ7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9BQ51" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-388774" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-388774" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-388774" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-388774" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-388774" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-388774" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_111294" metaid="metaid_10" name="PPi [cytosol]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_10">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:33019" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-111294" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_389743" metaid="metaid_11" name="LCK, CSK [cytosol]" sboTerm="SBO:0000289">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_11">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-389743" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P41240" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P06239" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-389743" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-389743" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-389743" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-389743" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-389743" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-389743" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_29370" metaid="metaid_12" name="ADP [cytosol]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_12">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:456216" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-29370" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_390339" metaid="metaid_13" name="Antigen-bearing MHC Class II: TCR with dephosphorylated CD3 zeta chain:CD4 [plasma membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P04435, P09693, P01848, P01730, P01911, P04440, A0A0A6YYK7, P01906, P79483, P13762, 2xP20963, P01733, P01903, P20036, P01909, P04234, P01850, 2xP07766, Q30154, P05538, P04437, P06239, P01920, P01737). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_13">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-390339" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P04435" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P09693" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01848" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01730" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01911" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P04440" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:A0A0A6YYK7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01906" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P79483" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13762" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P20963" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01733" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01903" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P20036" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01909" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P04234" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01850" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07766" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q30154" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P05538" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P04437" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P06239" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01920" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P01737" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-390339" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-390339" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-390339" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-390339" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-390339" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-390339" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_9679420" metaid="metaid_14" name="PDCD1:PDCD1 inhibitors [plasma membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (9758, 7335, 10090, Q15116). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_14">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9679420" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:9758" />
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:7335" />
+                  <rdf:li rdf:resource="https://identifiers.org/iuphar.ligand:10090" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15116" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-9679420" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-9679420" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-9679420" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-9679420" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-9679420" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-9679420" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_389749" metaid="metaid_15" name="PTPN6,PTPN11:p-Y223,248-PDCD1:B7-DC,B7-H1 [plasma membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q06124, Q9NZQ7, P41240, Q9BQ51, Q15116, P06239, P29350). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_15">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-389749" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q06124" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9NZQ7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P41240" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9BQ51" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15116" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P06239" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29350" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-389749" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-389749" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-389749" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-389749" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-389749" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-389749" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_389744" metaid="metaid_16" name="PTPN6,PTPN11 [cytosol]" sboTerm="SBO:0000289">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_16">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-389744" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q06124" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P29350" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-389744" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-389744" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-389744" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-389744" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-389744" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-162563" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-389744" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-197938" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-197938" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_197604" metaid="metaid_17" name="PDCD1 [plasma membrane]" sboTerm="SBO:0000252">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_17">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q15116" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-197604" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-197604" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-197604" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-197604" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-197604" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-197604" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-197604" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction compartment="compartment_876" fast="false" id="reaction_9679421" metaid="metaid_18" name="PDCD1 binds PDCD1 inhibitors" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Programmed cell death protein 1 (PDCD1, PD-1) is an immune checkpoint protein that guards against autoimmunity. It is a cell-surface protein expressed on T cells and pro-B cells. PDCD1 inhibitors are a group of checkpoint inhibitor drugs that block the activity of PDCD1 present on the surface of these cells. They are mainly used in the treatment of various cancers.Cemiplimab (Libtayo, REGN-2810) is the first FDA approval of a drug specifically for the treatment of advanced cutaneous squamous cell carcinoma (CSCC) (Burova et al. 2017, Migden et al. 2018). Nivolumab (Opdivo) is a fully human IgG4 antibody targeting the immune checkpoint programmed death receptor 1 (PD1) (Tan et al. 2017) indicated for many cancers (Yaghoubi et al. 2019). Camrelizumab (SHR-1210) is a fully human anti-programmed cell death 1 (PD1) monoclonal antibody being developed as an immuno-oncology therapeutic (Markham and Keam 2019).Clinical efficacy of camrelizumab plus thymosin in patients with COVID-19 is evaluated in clinical trial NCT04268537.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_18">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2020-03-24T15:56:08Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T05:13:35Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2020-03-24T15:56:08Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9679421" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:31313098" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:28265006" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:29863979" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23302904" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21154117" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:30522017" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:28165004" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-9679421" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_9679421_input_9679406" sboTerm="SBO:0000010" species="species_9679406" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_9679421_input_197604" sboTerm="SBO:0000010" species="species_197604" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_9679421_output_9679420" sboTerm="SBO:0000011" species="species_9679420" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_876" fast="false" id="reaction_389758" metaid="metaid_19" name="Dephosphorylation of CD3-zeta by PD-1 bound phosphatases" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">PD-1 delivers inhibitory signals and downregulates antigen receptor signaling through the direct dephosphorylation of signaling intermediates. The phosphatases SHP-1 and SHP-2 play key roles in this process by dephosphorylating CD3ζ, which is a crucial component of the T cell receptor complex. This dephosphorylation inhibits the phosphorylation of downstream signaling molecules, including ZAP-70 and PKCθ, leading to impaired T cell activation and function. By regulating these signaling pathways, PD-1 helps maintain immune tolerance and modulate the immune response (Chemnitz 1 et al. 2004).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_19">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Garapati</vCard:Family>
+                      <vCard:Given>Phani Vijay</vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Garapati</vCard:Family>
+                      <vCard:Given>Phani Vijay</vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2009-01-13T05:49:23Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T05:13:35Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2008-12-16T16:12:19Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-389758" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:18759926" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12947224" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:18173375" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15358536" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-389758" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0004725" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.1.3.48" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15240681" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_389758_input_203494" sboTerm="SBO:0000010" species="species_203494" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_389758_output_111294" sboTerm="SBO:0000011" species="species_111294" stoichiometry="12" />
+          <speciesReference constant="true" id="speciesreference_389758_output_390339" sboTerm="SBO:0000011" species="species_390339" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_389758_catalyst_389749" sboTerm="SBO:0000013" species="species_389749" />
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_876" fast="false" id="reaction_388828" metaid="metaid_20" name="PD-1 binds B7DC and B7H1" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Programmed cell death protein 1 (PD-1, also known as PDCD1) binds to its ligands, PD-L1 (B7-H1, also known as CD274) and PD-L2 (B7-DC, also known as PDCD1LG2 or CD273), to exert its inhibitory effects on T cell activation and immune response. PD-1 displays different affinities for these ligands, with the PD-1:PD-L2 interaction exhibiting a 2- to 6-fold higher affinity compared to the PD-1:PD-L1 interaction, along with distinct association and dissociation kinetics. This binding primarily occurs at the immune synapse, where PD-1 engagement with its ligands leads to the recruitment of phosphatases SHP-1 (PTPN6) and SHP-2 (PTPN11). These phosphatases dephosphorylate key signaling molecules in the T cell receptor (TCR) pathway, resulting in reduced T cell proliferation, cytokine production, and overall immune response. The interaction of PD-1 with its ligands is crucial for maintaining immune tolerance and preventing autoimmunity, as well as contributing to immune evasion in cancer (Youngnak et al. 2003, Pentcheva-Hoang et al. 2007).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_20">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Garapati</vCard:Family>
+                      <vCard:Given>Phani Vijay</vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Garapati</vCard:Family>
+                      <vCard:Given>Phani Vijay</vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2008-12-16T16:22:06Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T05:13:35Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2008-12-16T16:12:19Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-388828" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12893276" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-388828" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:17968013" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_388828_input_197604" sboTerm="SBO:0000010" species="species_197604" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_388828_input_388774" sboTerm="SBO:0000010" species="species_388774" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_388828_output_388800" sboTerm="SBO:0000011" species="species_388800" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_388828_negativeregulator_9679420" sboTerm="SBO:0000020" species="species_9679420">
+            <notes>
+              <p xmlns="http://www.w3.org/1999/xhtml">This describes an Event/CatalystActivity that is negatively regulated by the Regulator (e.g., allosteric inhibition, competitive inhibition</p>
+            </notes>
+          </modifierSpeciesReference>
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_389762" metaid="metaid_21" name="Phosphorylation of PD-1" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">The cytoplasmic domain of PD-1 features two critical tyrosine-based motifs: the Immunoreceptor Tyrosine-based Inhibitory Motif (ITIM) and the Immunoreceptor Tyrosine-based Switch Motif (ITSM). Upon engagement with its ligands, PD-L1 (B7-H1) and PD-L2 (B7-DC), PD-1 becomes phosphorylated at tyrosine residues 223 and 248 within these motifs. This phosphorylation is catalyzed by kinases such as Lck and Csk, which bind to these motifs and are likely involved in initiating and regulating the phosphorylation of PD-1. These phosphorylation events are crucial for recruiting downstream signaling molecules that mediate PD-1’s inhibitory effects on T cell activation and immune response (Sheppard et al. 2004).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_21">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Garapati</vCard:Family>
+                      <vCard:Given>Phani Vijay</vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Garapati</vCard:Family>
+                      <vCard:Given>Phani Vijay</vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2009-01-13T05:49:23Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T05:13:35Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2008-12-16T16:12:19Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-389762" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:18759926" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12947224" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:18173375" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-389762" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0004713" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:2.7.10.2" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15358536" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_389762_input_389743" sboTerm="SBO:0000010" species="species_389743" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_389762_input_113592" sboTerm="SBO:0000010" species="species_113592" stoichiometry="2" />
+          <speciesReference constant="true" id="speciesreference_389762_input_388800" sboTerm="SBO:0000010" species="species_388800" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_389762_output_389746" sboTerm="SBO:0000011" species="species_389746" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_389762_output_29370" sboTerm="SBO:0000011" species="species_29370" stoichiometry="2" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_389762_catalyst_389743" sboTerm="SBO:0000013" species="species_389743" />
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_389759" metaid="metaid_22" name="Interaction of SHP-1 or SHP-2 with phospho PD-1" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Once phosphorylated, SH2-domain-containing tyrosine phosphatases SHP-1 and SHP-2 bind to the Immunoreceptor Tyrosine-based Inhibitory Motif (ITIM) and the Immunoreceptor Tyrosine-based Switch Motif (ITSM) of PD-1. This interaction is crucial for PD-1's inhibitory signaling pathway. Both phosphatases play significant roles in modulating T cell responses by dephosphorylating key signaling molecules involved in T cell activation. SHP-2, in particular, contributes to the attenuation of T cell receptor (TCR) signaling by dephosphorylating molecules such as CD3-zeta and PI3K, leading to reduced activation and proliferation of T cells (Chemnitz 1 et al. 2004).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_22">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Garapati</vCard:Family>
+                      <vCard:Given>Phani Vijay</vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Garapati</vCard:Family>
+                      <vCard:Given>Phani Vijay</vCard:Given>
+                    </vCard:N>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2009-01-13T05:49:23Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T05:13:35Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2008-12-16T16:12:19Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-389759" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:18759926" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:18173375" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-389759" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15240681" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_389759_input_389746" sboTerm="SBO:0000010" species="species_389746" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_389759_input_389744" sboTerm="SBO:0000010" species="species_389744" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_389759_output_389749" sboTerm="SBO:0000011" species="species_389749" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

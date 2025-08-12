@@ -1,0 +1,1519 @@
+<?xml version='1.0' encoding='utf-8' standalone='no'?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
+  <notes>
+    <annotation>
+      <p xmlns="http://www.w3.org/1999/xhtml">SBML generated from Reactome version 92 on 3/25/25, 4:44 PM using JSBML version 1.5.</p>
+    </annotation>
+  </notes>
+  <model id="pathway_140834" metaid="metaid_0" name="Extrinsic Pathway of Fibrin Clot Formation">
+    <notes>
+      <p xmlns="http://www.w3.org/1999/xhtml">Factor VII, the protease that initiates the normal blood clotting cascade, circulates in the blood in both its proenzyme (factor VII) and its activated (factor VIIa) forms. No clotting occurs, however, because neither form of the protein has any catalytic activity when free in solution. Blood clotting is normally initiated when tissue factor (TF), an intrinsic plasma membrane protein, is exposed to the blood by injury to the wall of a blood vessel. TF is then able to bind factor VIIa from plasma, and possibly also factor VII, to form complexes capable of catalyzing the conversion of factor X, from plasma, into its activated form, factor Xa. Factor Xa catalyzes the conversion of additional factor VII molecules to their activated form, increasing the amount of tissue factor:factor VIIa complex available at the site of injury, accelerating the generation of factor Xa, and allowing the activation of factor IXa as well. This process is self-limiting because as levels of factor Xa increase, tissue factor:factor VIIa complexes become trapped in the form of catalytically inactive heterotetramers with factor Xa and the protein TFPI (tissue pathway factor inhibitor). At this point the intinsic pathway, as an independent source of activated factor X, is thought to become critical for the continuation of clot formation (Broze 1995; Mann et al. 2003).The nature of the initial tissue factor:factor VII complexes formed is controversial. One model, building on the observation that the complex of factor VII and TF has low but measurable proteolytic activity on factor X, suggests that this complex begins the activation of factor X, and that as factor VIIa accumulates, tissue factor:factor VIIa complexes also form, accelerating the process (Nemerson 1988). A second model, building on the observation that normal plasma contains low levels of activated factor VII constitutively, suggests that complexes with factor VIIa form immediately at the onset of clotting (Rapaport and Rao 1995). The two models are not mutually exclusive, and in any event, the central roles of tissue factor and factor VIIa in generating an initial supply of factors IXa and Xa, and the self-limiting nature of the process due to the action of TFPI, are all well-established.</p>
+    </notes>
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+        <rdf:Description rdf:about="#metaid_0">
+          <dc:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>D'Eustachio</vCard:Family>
+                  <vCard:Given>Peter</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>D'Eustachio</vCard:Family>
+                  <vCard:Given>Peter</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Weiser</vCard:Family>
+                  <vCard:Given>Joel</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dc:creator>
+          <dcterms:created rdf:parseType="Resource">
+            <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+          </dcterms:created>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2025-03-06T05:13:35Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <bqbiol:is>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140834" />
+              <rdf:li rdf:resource="https://identifiers.org/GO:0007598" />
+            </rdf:Bag>
+          </bqbiol:is>
+          <bqbiol:isDescribedBy>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:7598447" />
+            </rdf:Bag>
+          </bqbiol:isDescribedBy>
+        </rdf:Description>
+      </rdf:RDF>
+    </annotation>
+    <listOfCompartments>
+      <compartment constant="true" id="compartment_876" metaid="metaid_2" name="plasma membrane" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_2">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005886" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_984" metaid="metaid_4" name="extracellular region" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_4">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005576" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_140762" metaid="metaid_1" name="sequestered tissue factor [plasma membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_1">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13726" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140762" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-140762" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-140762" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-140762" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-140762" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-140762" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-140762" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-140762" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_140785" metaid="metaid_3" name="factor X activation peptide [extracellular region]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_3">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:921929" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P00742" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140785" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-140785" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-140785" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-140785" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-140785" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-140785" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-140785" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-140785" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-140785" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_140734" metaid="metaid_5" name="TF:FVIIa [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P13726, 2xP08709, 29108). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_5">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140734" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13726" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P08709" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:29108" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-140734" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-140734" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-140734" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-140734" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-140734" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-140734" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-140734" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_140775" metaid="metaid_6" name="TF:F7 [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P13726, P08709, 29108). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_6">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140775" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13726" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P08709" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:29108" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-140775" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-140775" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-140775" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-140775" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-140775" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-140775" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-140775" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_140689" metaid="metaid_7" name="factor Xa [extracellular region]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (2xP00742, 20x29108). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_7">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:6587384" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:3052293" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140689" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P00742" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:29108" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-140689" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-140689" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-140689" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-140689" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-140689" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-140689" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-140689" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-140689" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_74112" metaid="metaid_8" name="Ca2+ [extracellular region]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_8">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:29108" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-74112" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_140886" metaid="metaid_9" name="12xCbxE-3D-F9(47-461) [extracellular region]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_9">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:2994716" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:6688526" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P00740" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140886" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasVersion>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols/ontologies/mod/terms?obo_id=MOD:00041" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols/ontologies/mod/terms?obo_id=MOD:00036" />
+                </rdf:Bag>
+              </bqbiol:hasVersion>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-140886" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-140886" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-140886" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-140886" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-140886" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-140886" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-140886" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-140886" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_140833" metaid="metaid_10" name="TFPI:TF:F7a:factor Xa [plasma membrane]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P10646, 2xP00742, P13726, 2xP08709, 21x29108). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_10">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140833" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P10646" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P00742" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13726" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P08709" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:29108" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-140833" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-140833" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-140833" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-140833" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-140833" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-140833" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_140896" metaid="metaid_11" name="factor IXa [extracellular region]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (2xP00740). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_11">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:2994716" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140896" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P00740" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-140896" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-140896" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-140896" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-140896" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-140896" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-140896" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-140896" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-140896" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_8959612" metaid="metaid_12" name="Factor VII:Ca2+ [extracellular region]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P08709, 29108). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_12">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8959612" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P08709" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:29108" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-8959612" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-8959612" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-8959612" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-8959612" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-8959612" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-8959612" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-8959612" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-8959612" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_140897" metaid="metaid_13" name="factor IX activation peptide [extracellular region]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_13">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:2994716" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P00740" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140897" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-140897" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-140897" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-140897" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-140897" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-140897" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-140897" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-140897" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-140897" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_140751" metaid="metaid_14" name="factor VIIa:Ca2+ [extracellular region]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (2xP08709, 29108). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_14">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:3486420" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:3264725" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140751" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P08709" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:29108" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-140751" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-140751" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-140751" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-140751" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-140751" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-140751" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-140751" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-140751" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_140704" metaid="metaid_15" name="PalmC, 2HC-F3 [plasma membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_15">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13726" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140704" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasVersion>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols/ontologies/mod/terms?obo_id=MOD:00115" />
+                  <rdf:li rdf:resource="https://www.ebi.ac.uk/ols/ontologies/mod/terms?obo_id=MOD:00034" />
+                </rdf:Bag>
+              </bqbiol:hasVersion>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-140704" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-140704" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-140704" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-140704" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-140704" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-140704" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-140704" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_140739" metaid="metaid_16" name="factor X [extracellular region]" sboTerm="SBO:0000253">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (2xP00742). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_16">
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:6587384" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140739" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P00742" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-140739" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-140739" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-140739" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-140739" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-140739" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-140739" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-140739" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-140739" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_140827" metaid="metaid_17" name="TFPI [extracellular region]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_17">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P10646" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140827" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-140827" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-140827" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-140827" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-140827" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-140827" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-140827" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-140827" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-140827-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-140827-3" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-140827-4" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-140827" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction compartment="compartment_984" fast="false" id="reaction_140825" metaid="metaid_18" name="TFPI + TF:F7a + factor Xa -&gt; TFPI:TF:F7a:factor Xa" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">TFPI binds to the factor VIIa:TF complex and to factor Xa at the endothelial surface, forming a stable heterotetrameric complex in which factor VIIa is catalytically inactive.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_18">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>D'Eustachio</vCard:Family>
+                      <vCard:Given>Peter</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>D'Eustachio</vCard:Family>
+                      <vCard:Given>Peter</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T05:13:35Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140825" />
+                  <rdf:li rdf:resource="https://identifiers.org/GO:2000264" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:2271516" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140825" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:2000264" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_140825_input_140734" sboTerm="SBO:0000010" species="species_140734" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_140825_input_140689" sboTerm="SBO:0000010" species="species_140689" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_140825_input_140827" sboTerm="SBO:0000010" species="species_140827" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_140825_output_140833" sboTerm="SBO:0000011" species="species_140833" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_984" fast="false" id="reaction_140783" metaid="metaid_19" name="tissue factor (TF) + factor VII (F7) -&gt; TF:F7 complex" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">This Reactome event describes binding of the cell surface-bound tissue factor (TF) to the circulating factor VII (FVII) zymogen. FVII circulates in plasma mostly in the zymogen form; about 1% of plasma FVII is found in the active serine protease form FVIIa (FVIIa) (Morrissey JH et al. 1993). Upon tissue injury or inflammation, the coagulation process is initiated by exposure of the cell surface–anchored TF at an injury site to circulating blood (Langer F and Ruf W 2014; Ansari SA et al. 2019). The extracellular part of TF binds both FVII and FVIIa with very high affinity and specificity in a Ca²⁺-dependent manner (Ruf W et al. 1991; Kelley RF et al. 2004; Vadivel K and Bajaj SP 2012; Prasad R and Sen P 2018). The complex formed between TF and plasma FVII or FVIIa initiates the coagulation protease cascade by converting the zymogens FIX and FX to the active proteases FIXa and FXa, which are involved in the generation of thrombin. The allosteric binding of TF to FVIIa greatly increases the enzymatic activity of FVIIa, as revealed by a 20- to 100-fold increase in the rate of amidolysis of small, chromogenic peptidyl substrates (Broze GJ Jr and Majerus PW.1980; Butenas S et al. 1994; Higashi S et al. 1996). The TF:FVII zymogen complex has low but measurable proteolytic activity on factor X, suggesting that this complex initiates TF-dependent clotting through a minimal generation of factor Xa, which in turn catalyzes the activation of FVII from plasma. (Rao LV et al. 1986). As factor VIIa accumulates, TF:FVIIa complexes also form, accelerating the process (Nemerson Y 1988). A second model, building on the observation that normal plasma contains low levels of activated FVIIa constitutively, suggests that complexes with FVIIa form immediately at the onset of clotting (Rapaport SI and Rao LV 1995). The two models are not mutually exclusive, and in any event, the central roles of TF and FVIIa in generating an initial supply of factors IXa and Xa, and the self-limiting nature of the process due to the action of TFPI, are all well-established.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_19">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>D'Eustachio</vCard:Family>
+                      <vCard:Given>Peter</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>D'Eustachio</vCard:Family>
+                      <vCard:Given>Peter</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T05:13:35Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140783" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:3527261" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:1874730" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140783" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24452853" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:3488776" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:14756558" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:30861549" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7354023" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8578528" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22652793" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8427965" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8900128" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:3275472" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:28150568" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8136382" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_140783_input_8959612" sboTerm="SBO:0000010" species="species_8959612" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_140783_input_140704" sboTerm="SBO:0000010" species="species_140704" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_140783_output_140775" sboTerm="SBO:0000011" species="species_140775" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_140783_positiveregulator_74112" sboTerm="SBO:0000459" species="species_74112">
+            <notes>
+              <p xmlns="http://www.w3.org/1999/xhtml">This describes an Event/CatalystActivity that is positively regulated by the Regulator (e.g., allosteric activation)</p>
+            </notes>
+          </modifierSpeciesReference>
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_876" fast="false" id="reaction_140761" metaid="metaid_20" name="sequestered tissue factor -&gt; tissue factor" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Tissue factor (TF), also known as thromboplastin, factor III (FIII) or CD142, is an integral transmembrane glycoprotein, that functions as a co-factor for coagulation factor VII (FVII) and FVIIa (Broze GJ et al. 1985; Nemerson Y and Repke D 1985; Rao LV and Rapaport SI 1988). The TF:FVIIa complex initiates the coagulation protease cascade by converting the zymogens FIX and FX to the active proteases FIXa and FXa. TF is expressed on the surface of several cell types, such as smooth muscle cells, located in subendothelial structures throughout the vasculature, and it is normally not in contact with circulating blood, where other coagulation factors are present in their inactivated forms (Drake TA et al. 1989; Wilcox JN et al. 1989; Fleck RA et al. 1990). Upon vascular injury, through physical damage of the endothelial layer of the blood vessel, TF becomes exposed to circulating blood and the extracellular part of TF binds FVII with very high affinity and specificity to initiate the clotting cascade. Microbial infection and inflammatory response can also induce TF expression in circulating blood cells and vascular endothelial cells (van den Eijnden MM et al. 1997; Osterud B and Bjorklid E 2012). It is believed that the induced expression of TF by monocytes in response to infection may help to limit the dissemination of pathogens by trapping them inside clots (van der Poll T and Herwald H 2014).The vast majority of the TF expressed on the surfaces of resting cells is maintained in a cryptic, coagulant-inactive state (Schecter AD et al. 1997; Bach RR 2006; Kothari H et al. 2013; Grover SP and Mackman N 2018). This cryptic TF can bind to FVIIa, but the formed TF:FVIIa complex fails to activate FIX and FX (Rao LV and Pendurthi UR 2012). Upon tissue injury or inflammation TF is converted into its procoagulant isoform at the cell surface. Several mechanisms have been proposed for TF activation or decryption. These include Ca²⁺-dependent exposure of phosphatidylserine (PS) on the outer plasma membrane as a result of reduced lipid flippase activity, protein disulfide isomerase (PDI)-mediated thiol-disulfide exchange reaction that affects the allosteric disulfide bond in TF (Rao LV and Pendurthi UR 2012; Grover SP and Mackman N 2018; Ansari SA et al. 2019). In addition, the presence of sphingomyelin (SM) in the outer leaflet of the plasma membrane inhibits TF procoagulant activity on the cell surface of resting cells (Wang J et al. 2017). Acid-sphingomyelinase (ASM)-mediated hydrolysis of SM removes the inhibitory effect of SM on TF activity, thus leading to TF decryption (Wang J, et al. 2017; Ansari SA et al. 2019). It has been suggested that SM hydrolysis, PS externalization and thiol-disulphide exchange pathways synergistically contribute to the activation of TF (Langer F and Ruf W 2014; Ansari SA et al. 2019).The Reactome event describes exposure of TF sequestered in the wall of a blood vessel to flowing blood.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_20">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>D'Eustachio</vCard:Family>
+                      <vCard:Given>Peter</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>D'Eustachio</vCard:Family>
+                      <vCard:Given>Peter</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T05:13:35Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140761" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:2704749" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23006890" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:29437578" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:23621622" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140761" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:2237820" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24452853" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:2719077" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:4082113" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22201871" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:30861549" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:3261869" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9241745" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9410905" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:3928626" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:28758160" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:24696161" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16397140" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_140761_input_140762" sboTerm="SBO:0000010" species="species_140762" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_140761_output_140704" sboTerm="SBO:0000011" species="species_140704" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_984" fast="false" id="reaction_140769" metaid="metaid_21" name="factor VII -&gt; factor VIIa" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Coagulation factor VII (FVII) circulates in plasma mostly in the zymogen form (Morrissey JH et al. 1993). During the initiation stage of coagulation, activated factor Xa (FXa) catalyzes the proteolytic activation of FVII from plasma (Rao LV et al. 1986; reviewed by Nemerson Y 1988). As factor VIIa accumulates, the formed TF:FVIIa complex accelerates the process of FXa generation through a reciprocal activation of FXa and FVIIa toward each other. A frequent human FVII A354V variant affects both activation of FVII by FXa and activation of FX by FVIIa (Toso R et al., 2002; Fromovich-Amit Y et al., 2004).This Reactome event shows cleavage of plasma zymogen FVII by soluble FXa between R212 and I213 in the region connecting the EGF2 and protease domains. This cleavage produces a two-chain FVIIa molecule, comprising FVII light chain (61-212) and FVII heavy chain (213-466), linked by disulfide bonds.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_21">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>D'Eustachio</vCard:Family>
+                      <vCard:Given>Peter</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>D'Eustachio</vCard:Family>
+                      <vCard:Given>Peter</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T05:13:35Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140769" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8639673" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140769" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0004252" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.1" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.10" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.102" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.20" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.21" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.22" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.26" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.27" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.34" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.35" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.36" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.38" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.39" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.4" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.41" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.42" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.43" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.45" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.46" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.47" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.48" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.5" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.53" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.54" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.59" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.6" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.61" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.62" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.68" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.69" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.7" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.71" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.73" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.75" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.78" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.79" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.83" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.88" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.89" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.9" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.92" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.93" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.94" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:3488776" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11931672" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15456489" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8427965" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:3275472" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_140769_input_8959612" sboTerm="SBO:0000010" species="species_8959612" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_140769_output_140751" sboTerm="SBO:0000011" species="species_140751" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_140769_catalyst_140689" sboTerm="SBO:0000013" species="species_140689" />
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_984" fast="false" id="reaction_140748" metaid="metaid_22" name="tissue factor (TF) + activated factor VII (F7a) -&gt; TF:F7a complex" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Tissue factor exposed at the endothelial cell surface forms a Ca2+-dependent complex with factor VIIa (FVIIa, activated FVII) from the plasma (Butenas S et al. 1994; Sabharwal AK et al. 1995; Banner DW et al. 1996; Bajaj SP et al. 2006; Persson E and Olsen OH 2011; Madsen JJ et al. 2015). FVIIa is allosterically activated by TF, which increases the amidolytic activity of FVIIa by restructuring the active site region (Komiyama Y et al., 1990; Butenas S et al. 1994; Higashi S et al. 1996; Sorensen AB et al. 2019). FVIIa, bound to TF at the endothelial cell surface, catalyzes the formation of activated factor IXa (FIXa) and FXa with high efficiency leading to thrombin generation and fibrin formation (Vadivel K and Bajaj SP 2012).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_22">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>D'Eustachio</vCard:Family>
+                      <vCard:Given>Peter</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>D'Eustachio</vCard:Family>
+                      <vCard:Given>Peter</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T05:13:35Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140748" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8598903" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22652793" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:31003762" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140748" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25403348" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16757484" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:2248955" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8900128" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8136382" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7797546" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:21622226" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_140748_input_140751" sboTerm="SBO:0000010" species="species_140751" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_140748_input_140704" sboTerm="SBO:0000010" species="species_140704" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_140748_output_140734" sboTerm="SBO:0000011" species="species_140734" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_140748_positiveregulator_74112" sboTerm="SBO:0000459" species="species_74112">
+            <notes>
+              <p xmlns="http://www.w3.org/1999/xhtml">This describes an Event/CatalystActivity that is positively regulated by the Regulator (e.g., allosteric activation)</p>
+            </notes>
+          </modifierSpeciesReference>
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_984" fast="false" id="reaction_140777" metaid="metaid_23" name="factor X -&gt; factor Xa + factor X activation peptide (TF:F7 catalyst)" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Factor VII, bound to tissue factor at the endothelial cell surface, catalyzes the activation of factor X from plasma with moderate efficiency. The amino terminal part of the heavy chain of factor X, the factor X activation peptide, is released. (This peptide has no known function.)</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_23">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>D'Eustachio</vCard:Family>
+                      <vCard:Given>Peter</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>D'Eustachio</vCard:Family>
+                      <vCard:Given>Peter</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T05:13:35Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140777" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:6980899" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:3527261" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:3275472" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140777" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0004252" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.1" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.10" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.102" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.20" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.21" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.22" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.26" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.27" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.34" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.35" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.36" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.38" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.39" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.4" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.41" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.42" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.43" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.45" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.46" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.47" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.48" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.5" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.53" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.54" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.59" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.6" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.61" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.62" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.68" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.69" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.7" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.71" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.73" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.75" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.78" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.79" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.83" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.88" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.89" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.9" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.92" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.93" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.94" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_140777_input_140739" sboTerm="SBO:0000010" species="species_140739" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_140777_output_140785" sboTerm="SBO:0000011" species="species_140785" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_140777_output_140689" sboTerm="SBO:0000011" species="species_140689" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_140777_catalyst_140775" sboTerm="SBO:0000013" species="species_140775" />
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_984" fast="false" id="reaction_140823" metaid="metaid_24" name="factor IX -&gt; factor IXa + factor IX activation peptide (TF:F7a catalyst)" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Conversion of factor IX (FIX) to FIXa requires proteolytic cleavages after Arg191 and Arg226, releasing an activation peptide (Ala192-Arg226) (Geng Y et al. 2012; Vadivel K and Bajaj SP 2012). This calcium-dependent reaction is catalyzed by factor VIIa (FVIIa) in the presence of tissue factor (TF) and phosphatidylserine-rich phospholipid (Osterud B and Rapaport SI 1977; Komiyama Y et al., 1990; Banner DW et al. 1996; Bajaj SP et al. 2006). In this reaction, FVIIa and FIX anchor to the phospholipid bilayer through their Gla domains for optimal rates of FIXa formation (Vadivel K and Bajaj SP 2012). Further, the N-terminal Gla and epidermal growth factor-like (EGF1) domains of FIX represent the primary recognition determinants in binding to FVIIa and TF and formation of the ternary complex (Zhong D et al. 2002; Vadivel K and Bajaj SP 2012). In the formed ternary complex, the scissile peptide bond sequence in FIX (and structurally similar FX) then approaches the active site cleft in FVIIa and induces the formation of the oxyanion hole for efficient proteolysis (Vadivel K and Bajaj SP 2012). FVIIa, bound to TF at the endothelial cell surface, cleaves FIX first after Arg191, forming the inactive intermediate which is released from FVIIa. The intermediate form of FIX must rebind to the protease to be cleaved after Arg226 to form an activated FIXa. As the second cleavage is rate-limiting, the inactive intermediate accumulates during FIX activation by FVIIa. The proteolytic cleavage of FIX results in a two-chain protein consisting of a light chain (Gla-EGF1-EGF2 domains) and a heavy chain (protease domain with the catalytic center) held together by a single disulfide bond (Yoshitake S et al. 1985). The released activation peptide FIX (192-226) has no known function.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_24">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>D'Eustachio</vCard:Family>
+                      <vCard:Given>Peter</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>D'Eustachio</vCard:Family>
+                      <vCard:Given>Peter</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T05:13:35Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140823" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:2040636" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:2248955" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140823" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0004252" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.1" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.10" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.102" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.20" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.21" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.22" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.26" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.27" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.34" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.35" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.36" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.38" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.39" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.4" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.41" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.42" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.43" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.45" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.46" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.47" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.48" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.5" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.53" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.54" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.59" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.6" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.61" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.62" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.68" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.69" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.7" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.71" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.73" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.75" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.78" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.79" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.83" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.88" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.89" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.9" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.92" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.93" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.94" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22961984" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8598903" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16757484" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:2994716" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:22652793" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:271951" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11723140" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_140823_input_140886" sboTerm="SBO:0000010" species="species_140886" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_140823_output_140896" sboTerm="SBO:0000011" species="species_140896" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_140823_output_140897" sboTerm="SBO:0000011" species="species_140897" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_140823_catalyst_140734" sboTerm="SBO:0000013" species="species_140734" />
+          <modifierSpeciesReference id="modifierspeciesreference_140823_positiveregulator_74112" sboTerm="SBO:0000459" species="species_74112">
+            <notes>
+              <p xmlns="http://www.w3.org/1999/xhtml">This describes an Event/CatalystActivity that is positively regulated by the Regulator (e.g., allosteric activation)</p>
+            </notes>
+          </modifierSpeciesReference>
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_984" fast="false" id="reaction_140736" metaid="metaid_25" name="factor X -&gt; factor Xa + factor X activation peptide (TF:F7a catalyst)" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Factor VIIa, bound to tissue factor at the endothelial cell surface (the "extrinsic tenase complex"), catalyzes the formation of activated factor X with high efficiency. The amino terminal part of the heavy chain of factor X, the factor X activation peptide, is released. (This peptide has no known function.)</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_25">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>D'Eustachio</vCard:Family>
+                      <vCard:Given>Peter</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>D'Eustachio</vCard:Family>
+                      <vCard:Given>Peter</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T05:13:35Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2004-08-24T18:00:00Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140736" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:2248955" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:6980899" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:8578528" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-140736" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0004252" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.1" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.10" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.102" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.20" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.21" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.22" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.26" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.27" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.34" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.35" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.36" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.38" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.39" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.4" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.41" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.42" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.43" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.45" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.46" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.47" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.48" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.5" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.53" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.54" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.59" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.6" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.61" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.62" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.68" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.69" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.7" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.71" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.73" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.75" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.78" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.79" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.83" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.88" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.89" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.9" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.92" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.93" />
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:3.4.21.94" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_140736_input_74112" sboTerm="SBO:0000010" species="species_74112" stoichiometry="20" />
+          <speciesReference constant="true" id="speciesreference_140736_input_140739" sboTerm="SBO:0000010" species="species_140739" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_140736_output_140785" sboTerm="SBO:0000011" species="species_140785" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_140736_output_140689" sboTerm="SBO:0000011" species="species_140689" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_140736_catalyst_140734" sboTerm="SBO:0000013" species="species_140734" />
+        </listOfModifiers>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

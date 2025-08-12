@@ -1,0 +1,894 @@
+<?xml version='1.0' encoding='utf-8' standalone='no'?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
+  <notes>
+    <annotation>
+      <p xmlns="http://www.w3.org/1999/xhtml">SBML generated from Reactome version 92 on 3/25/25, 4:41 PM using JSBML version 1.5.</p>
+    </annotation>
+  </notes>
+  <model id="pathway_2022923" metaid="metaid_0" name="Dermatan sulfate biosynthesis">
+    <notes>
+      <p xmlns="http://www.w3.org/1999/xhtml">Dermatan sulfate (DS) consists of N-acetylgalactosamine (GalNAc) residues alternating in glycosidic linkages with glucuronic acid (GlcA) or iduronic acid (IdoA) residues. As with CS, GalNAc residues can be sulfated in CS chains but also the uronic acid residues may be substituted with sulfate at the 2- and 4- positions. The steps below outline the synthesis of a simple DS chain (Silbert and Sugumaran 2002).</p>
+    </notes>
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+        <rdf:Description rdf:about="#metaid_0">
+          <dc:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Jassal</vCard:Family>
+                  <vCard:Given>Bijay</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Jassal</vCard:Family>
+                  <vCard:Given>Bijay</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Weiser</vCard:Family>
+                  <vCard:Given>Joel</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dc:creator>
+          <dcterms:created rdf:parseType="Resource">
+            <dcterms:W3CDTF>2011-12-01T20:48:47Z</dcterms:W3CDTF>
+          </dcterms:created>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2025-03-06T06:25:38Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2011-12-01T20:48:47Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <bqbiol:is>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-2022923" />
+              <rdf:li rdf:resource="https://identifiers.org/GO:0030208" />
+            </rdf:Bag>
+          </bqbiol:is>
+          <bqbiol:isDescribedBy>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:12512856" />
+            </rdf:Bag>
+          </bqbiol:isDescribedBy>
+        </rdf:Description>
+      </rdf:RDF>
+    </annotation>
+    <listOfCompartments>
+      <compartment constant="true" id="compartment_17963" metaid="metaid_2" name="Golgi lumen" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_2">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005796" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_20699" metaid="metaid_6" name="Golgi membrane" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_6">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0000139" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_984" metaid="metaid_16" name="extracellular region" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_16">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005576" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species boundaryCondition="false" compartment="compartment_17963" constant="false" hasOnlySubstanceUnits="false" id="species_5607518" metaid="metaid_1" name="CHST14 substrates [Golgi lumen]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_1">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-5607518" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07585" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6UVK1" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O14594" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13611" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O95196" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96GW7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P21810" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-5607518" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-5607518" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-5607518" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-5607518" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-5607518" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-5607518" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-5607518" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-5607518" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-5607518" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17963" constant="false" hasOnlySubstanceUnits="false" id="species_2065135" metaid="metaid_3" name="D4S-PGs [Golgi lumen]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_3">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-2065135" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07585" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6UVK1" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O14594" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13611" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O95196" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96GW7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P21810" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-2065135" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-2065135" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-2065135" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-2065135" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-2065135" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-2065135" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-2065135" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-2065135" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2065135" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17963" constant="false" hasOnlySubstanceUnits="false" id="species_2065267" metaid="metaid_4" name="DSPGs [Golgi lumen]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_4">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-2065267" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07585" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6UVK1" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O14594" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13611" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O95196" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96GW7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P21810" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-2065267" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-2065267" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-2065267" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-2065267" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-2065267" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-2065267" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-2065267" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-2065267" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2065267" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_20699" constant="false" hasOnlySubstanceUnits="false" id="species_1971536" metaid="metaid_5" name="CHST14 [Golgi membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_5">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q8NCH0" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-1971536" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-1971536" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-1971536" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-1971536" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-1971536" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-1971536" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-1971536" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-1971536" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17963" constant="false" hasOnlySubstanceUnits="false" id="species_5607545" metaid="metaid_7" name="DSE,DSEL products [Golgi lumen]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_7">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-5607545" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07585" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6UVK1" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O14594" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13611" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O95196" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96GW7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P21810" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-5607545" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-5607545" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-5607545" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-5607545" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-5607545" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-5607545" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-5607545" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-5607545" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-5607545" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17963" constant="false" hasOnlySubstanceUnits="false" id="species_2065145" metaid="metaid_8" name="D2,4(S)2-PG [Golgi lumen]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_8">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-2065145" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07585" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6UVK1" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O14594" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13611" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O95196" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96GW7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P21810" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-2065145" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-2065145" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-2065145" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-2065145" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-2065145" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-2065145" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-2065145" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-2065145" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2065145" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17963" constant="false" hasOnlySubstanceUnits="false" id="species_742343" metaid="metaid_9" name="PAP [Golgi lumen]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_9">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:58343" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-742343" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17963" constant="false" hasOnlySubstanceUnits="false" id="species_741440" metaid="metaid_10" name="PAPS [Golgi lumen]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_10">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:58339" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-741440" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17963" constant="false" hasOnlySubstanceUnits="false" id="species_5607547" metaid="metaid_11" name="DSE,DSEL substrates [Golgi lumen]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_11">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-5607547" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07585" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6UVK1" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O14594" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13611" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O95196" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96GW7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P21810" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-5607547" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-5607547" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-5607547" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-5607547" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-5607547" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-5607547" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-5607547" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-5607547" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-5607547" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17963" constant="false" hasOnlySubstanceUnits="false" id="species_5607524" metaid="metaid_12" name="CHST14 products [Golgi lumen]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_12">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-5607524" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07585" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6UVK1" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O14594" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13611" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O95196" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96GW7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P21810" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-5607524" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-5607524" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-5607524" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-5607524" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-5607524" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-5607524" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-5607524" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-5607524" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-5607524" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_20699" constant="false" hasOnlySubstanceUnits="false" id="species_2022058" metaid="metaid_13" name="UST [Golgi membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_13">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9Y2C2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-2022058" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-2022058" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-2022058" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-2022058" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-2022058" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-2022058" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-2022058" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2022058" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_20699" constant="false" hasOnlySubstanceUnits="false" id="species_3734047" metaid="metaid_14" name="DSE,DSEL [Golgi membrane]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_14">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-3734047" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9UL01" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q8IZU8" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-3734047" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-3734047" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-3734047" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-3734047" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-3734047" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-2022047" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-3734047" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-3734047" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_984" constant="false" hasOnlySubstanceUnits="false" id="species_2065240" metaid="metaid_15" name="DSPGs [extracellular region]">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome DefinedSet. This is a list of alternative entities, any of which can perform the given function</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_15">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-2065240" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P07585" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q6UVK1" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O14594" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P13611" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O95196" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q96GW7" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P21810" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-2065240" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-2065240" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-2065240" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-2065240" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-2065240" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-2065240" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-2065240" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-2065240" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2065240" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction compartment="compartment_17963" fast="false" id="reaction_2022065" metaid="metaid_17" name="DSPGs are secreted" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Various forms of dermatan sulfate are excreted from the cell once formed. The mechanism of transport is unknown but most likely involves the trans-golgi network (Silbert and Sugumaran 2002).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_17">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2011-11-25T16:40:43Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T06:25:38Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2011-11-25T16:40:43Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-2022065" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12512856" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-2022065" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_2022065_input_2065267" sboTerm="SBO:0000010" species="species_2065267" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_2022065_output_2065240" sboTerm="SBO:0000011" species="species_2065240" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_20699" fast="false" id="reaction_2022052" metaid="metaid_18" name="Dermatan-sulfate epimerase (DSE) converts chondroitin sulfate (CS) to dermatan sulfate (DS)" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">The glucuronate (GlcA) moiety of chondroitin sulfate (CS) can undergo C-5 epimerization to change into an iduronic acid (IdoA) moiety, thus changing the polymer composition and creating dermatan sulfate (DS). The GlcA of unsulfated chondroitin chains can also undergo this C-5 epimerization to produce dermatan. Dermatan-sulfate epimerase (DSE) mediates these reactions (Tiedemann et al. 2001). More recently, a single homologue of DSE, dermatan sulfate epimerase-like (DSEL), has been determined to possess epimerase activity (Pacheco et al. 2009). DSEL is genetically associated with type II bipolar disorder (Goossens et al. 2003).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_18">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2011-11-24T21:22:22Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T05:13:35Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2011-11-24T21:22:22Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-2022052" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16505484" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11414686" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12556911" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19188366" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-2022052" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0047757" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:5.1.3.19" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_2022052_input_5607547" sboTerm="SBO:0000010" species="species_5607547" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_2022052_output_5607545" sboTerm="SBO:0000011" species="species_5607545" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_2022052_catalyst_3734047" sboTerm="SBO:0000013" species="species_3734047" />
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_20699" fast="false" id="reaction_2022061" metaid="metaid_19" name="Dermatan sulfate can be further sulfated on position 2 of iduronate" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Uronyl 2-sulfotransferase (UST) catalyzes the transfer of sulfate from PAPS to position 2 of iduronyl residues in dermatan sulfate (Kobayashi et al. 1999).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_19">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2011-11-25T16:40:43Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T06:25:38Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2011-11-25T16:40:43Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-2022061" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:10187838" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-2022061" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0008146" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:2.8.2" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_2022061_input_2065135" sboTerm="SBO:0000010" species="species_2065135" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_2022061_input_741440" sboTerm="SBO:0000010" species="species_741440" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_2022061_output_2065145" sboTerm="SBO:0000011" species="species_2065145" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_2022061_output_742343" sboTerm="SBO:0000011" species="species_742343" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_2022061_catalyst_2022058" sboTerm="SBO:0000013" species="species_2022058" />
+        </listOfModifiers>
+      </reaction>
+      <reaction compartment="compartment_20699" fast="false" id="reaction_2022063" metaid="metaid_20" name="CHST14 transfers SO4(2-) to GalNAc in dermatan or DS" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Important functional domains in dermatan or dermatan sulfate (DS) are generated by the action of an epimerase (which converts D-glucuronic acid into its epimer L-iduronic acid) together with 4-O-sulfation. These domains are named 4-O-sulfated iduronic acid blocks (Pachebo et al. 2009). Carbohydrate sulfotransferase 14 (CHST14) (Evers et al. 2001) mediates the transfer of sulfate to position 4 of another N-acetylgalactosamine (GalNAc) residue of D2,4(S)2-PG (sulfated on position 2 of IdoA and position 4 of GalNAc) to produce a further sulfated product D2,4,4(S)3-PG (sulfated on another GalNAc in addition to the ones above).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_20">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2011-11-25T16:40:43Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T05:13:35Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2011-11-25T16:40:43Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-2022063" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:19661164" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11470797" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-2022063" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0001537" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/ec-code:2.8.2.35" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_2022063_input_5607518" sboTerm="SBO:0000010" species="species_5607518" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_2022063_input_741440" sboTerm="SBO:0000010" species="species_741440" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_2022063_output_5607524" sboTerm="SBO:0000011" species="species_5607524" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_2022063_output_742343" sboTerm="SBO:0000011" species="species_742343" stoichiometry="1" />
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference id="modifierspeciesreference_2022063_catalyst_1971536" sboTerm="SBO:0000013" species="species_1971536" />
+        </listOfModifiers>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

@@ -1,0 +1,59 @@
+{
+  "null_graph": {
+    "z_sum": {
+      "pathway_percentiles": {
+        "R-HSA-1430728": 1.0,
+        "R-HSA-162582": 1.0,
+        "R-HSA-382551": 1.0
+      },
+      "ks_statistic": 1.0,
+      "ks_pvalue": 0.0,
+      "significant": true,
+      "num_extreme_pathways": 3,
+      "total_pathways": 3,
+      "cliffs_delta": {
+        "R-HSA-1430728": 0.1555555555555555,
+        "R-HSA-162582": 0.1844444444444444,
+        "R-HSA-382551": 0.12
+      }
+    }
+  },
+  "null_edge_weight": {
+    "z_sum": {
+      "pathway_percentiles": {
+        "R-HSA-1430728": 1.0,
+        "R-HSA-162582": 1.0,
+        "R-HSA-382551": 1.0
+      },
+      "ks_statistic": 1.0,
+      "ks_pvalue": 0.0,
+      "significant": true,
+      "num_extreme_pathways": 3,
+      "total_pathways": 3,
+      "cliffs_delta": {
+        "R-HSA-1430728": 0.1555555555555555,
+        "R-HSA-162582": 0.1844444444444444,
+        "R-HSA-382551": 0.12
+      }
+    }
+  },
+  "null_mapping": {
+    "z_sum": {
+      "pathway_percentiles": {
+        "R-HSA-1430728": 0.7856666666666666,
+        "R-HSA-162582": 0.7546666666666667,
+        "R-HSA-382551": 0.8170000000000001
+      },
+      "ks_statistic": 0.7546666666666667,
+      "ks_pvalue": 0.02953246340740739,
+      "significant": true,
+      "num_extreme_pathways": 0,
+      "total_pathways": 3,
+      "cliffs_delta": {
+        "R-HSA-1430728": 0.1555555555555555,
+        "R-HSA-162582": 0.1844444444444444,
+        "R-HSA-382551": 0.12
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+2025-07-10 20:39:29,117 - INFO - Arguments: Namespace(dataset_name='ST00041', n_trials=10, k_cv=5, network_method='partial_corr', min_entity=5, dr_method='pca', save_path='/Users/finnkane/Desktop/topo_sspa_finn/data/cv_num_modes/', save_name='ST00041_pca_partial_corr', base_seed=42, phenotype='Group')

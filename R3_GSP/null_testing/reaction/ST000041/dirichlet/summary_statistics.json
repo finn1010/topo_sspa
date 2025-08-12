@@ -1,0 +1,65 @@
+{
+  "null_graph": {
+    "dirichlet": {
+      "pathway_percentiles": {
+        "R-HSA-1430728": 0.5665625,
+        "R-HSA-162582": 0.40125,
+        "R-HSA-1643685": 0.3640625,
+        "R-HSA-196854": 0.17875
+      },
+      "ks_statistic": 0.43343750000000003,
+      "ks_pvalue": 0.3371523778440856,
+      "significant": false,
+      "num_extreme_pathways": 0,
+      "total_pathways": 4,
+      "cliffs_delta": {
+        "R-HSA-1430728": -0.1666666666666666,
+        "R-HSA-162582": -0.1587301587301587,
+        "R-HSA-1643685": -0.2777777777777778,
+        "R-HSA-196854": -0.0317460317460317
+      }
+    }
+  },
+  "null_edge_weight": {
+    "dirichlet": {
+      "pathway_percentiles": {
+        "R-HSA-1430728": 0.386875,
+        "R-HSA-162582": 0.3278125,
+        "R-HSA-1643685": 0.2578125,
+        "R-HSA-196854": 0.2796875
+      },
+      "ks_statistic": 0.6131249999999999,
+      "ks_pvalue": 0.057381568919982966,
+      "significant": false,
+      "num_extreme_pathways": 0,
+      "total_pathways": 4,
+      "cliffs_delta": {
+        "R-HSA-1430728": -0.1666666666666666,
+        "R-HSA-162582": -0.1587301587301587,
+        "R-HSA-1643685": -0.2777777777777778,
+        "R-HSA-196854": -0.0317460317460317
+      }
+    }
+  },
+  "null_mapping": {
+    "dirichlet": {
+      "pathway_percentiles": {
+        "R-HSA-1430728": 0.4184375,
+        "R-HSA-162582": 0.35,
+        "R-HSA-1643685": 0.2984375,
+        "R-HSA-196854": 0.270625
+      },
+      "ks_statistic": 0.5815625,
+      "ks_pvalue": 0.08354621446374895,
+      "significant": false,
+      "num_extreme_pathways": 0,
+      "total_pathways": 4,
+      "cliffs_delta": {
+        "R-HSA-1430728": -0.1666666666666666,
+        "R-HSA-162582": -0.1587301587301587,
+        "R-HSA-1643685": -0.2777777777777778,
+        "R-HSA-196854": -0.0317460317460317
+      }
+    }
+  }
+}

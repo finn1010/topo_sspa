@@ -1,0 +1,578 @@
+<?xml version='1.0' encoding='utf-8' standalone='no'?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" layout:required="false" level="3" version="1" xmlns:layout="http://www.sbml.org/sbml/level3/version1/layout/version1">
+  <notes>
+    <annotation>
+      <p xmlns="http://www.w3.org/1999/xhtml">SBML generated from Reactome version 92 on 3/25/25, 5:11 PM using JSBML version 1.5.</p>
+    </annotation>
+  </notes>
+  <model id="pathway_8877627" metaid="metaid_0" name="Vitamin E transport">
+    <notes>
+      <p xmlns="http://www.w3.org/1999/xhtml">Vitamins A, D, E and K are lipophilic compounds, the so-called fat-soluble vitamins. Because of their lipophilicity, fat-soluble vitamins are solubilised and transported by intracellular carrier proteins to exert their actions. Alpha-tocopherol, the main form of vitamin E found in the body, is transported by alpha-tocopherol transfer protein (TTPA) in hepatic cells (Kono and Arai 2015, Schmolz et al. 2016).</p>
+    </notes>
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+        <rdf:Description rdf:about="#metaid_0">
+          <dc:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Jassal</vCard:Family>
+                  <vCard:Given>Bijay</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Jassal</vCard:Family>
+                  <vCard:Given>Bijay</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Weiser</vCard:Family>
+                  <vCard:Given>Joel</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dc:creator>
+          <dcterms:created rdf:parseType="Resource">
+            <dcterms:W3CDTF>2016-06-27T19:50:59Z</dcterms:W3CDTF>
+          </dcterms:created>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2025-03-06T08:54:44Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2016-06-27T19:50:59Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <bqbiol:is>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8877627" />
+              <rdf:li rdf:resource="https://identifiers.org/GO:0042360" />
+            </rdf:Bag>
+          </bqbiol:is>
+          <bqbiol:isDescribedBy>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:26981194" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:25262571" />
+            </rdf:Bag>
+          </bqbiol:isDescribedBy>
+        </rdf:Description>
+      </rdf:RDF>
+    </annotation>
+    <layout:listOfLayouts xmlns:layout="http://www.sbml.org/sbml/level3/version1/layout/version1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <layout:layout>
+        <layout:listOfCompartmentGlyphs>
+          <layout:compartmentGlyph layout:compartment="compartment_70101" layout:id="layout_167">
+            <layout:boundingBox>
+              <layout:position layout:x="125" layout:y="40" />
+              <layout:dimensions layout:height="449" layout:width="545" />
+            </layout:boundingBox>
+          </layout:compartmentGlyph>
+          <layout:compartmentGlyph layout:compartment="compartment_17938" layout:id="layout_hidden_compartment_0">
+            <layout:boundingBox>
+              <layout:position layout:x="418" layout:y="489" />
+              <layout:dimensions layout:height="1" layout:width="1" />
+            </layout:boundingBox>
+          </layout:compartmentGlyph>
+          <layout:compartmentGlyph layout:compartment="compartment_876" layout:id="layout_hidden_compartment_1">
+            <layout:boundingBox>
+              <layout:position layout:x="418" layout:y="489" />
+              <layout:dimensions layout:height="1" layout:width="1" />
+            </layout:boundingBox>
+          </layout:compartmentGlyph>
+        </layout:listOfCompartmentGlyphs>
+        <layout:listOfSpeciesGlyphs>
+          <layout:speciesGlyph layout:id="layout_160" layout:species="species_8874714">
+            <layout:boundingBox>
+              <layout:position layout:x="330" layout:y="278" />
+              <layout:dimensions layout:height="22" layout:width="109" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_161" layout:species="species_8874722">
+            <layout:boundingBox>
+              <layout:position layout:x="603" layout:y="277" />
+              <layout:dimensions layout:height="22" layout:width="109" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_162" layout:species="species_2980979">
+            <layout:boundingBox>
+              <layout:position layout:x="364" layout:y="103" />
+              <layout:dimensions layout:height="22" layout:width="40" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_164" layout:species="species_8874708">
+            <layout:boundingBox>
+              <layout:position layout:x="271" layout:y="154" />
+              <layout:dimensions layout:height="30" layout:width="82" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+        </layout:listOfSpeciesGlyphs>
+        <layout:listOfReactionGlyphs>
+          <layout:reactionGlyph layout:id="layout_163" layout:reaction="reaction_8874705">
+            <layout:boundingBox>
+              <layout:position layout:x="486" layout:y="282" />
+              <layout:dimensions layout:height="12" layout:width="12" />
+            </layout:boundingBox>
+            <layout:curve>
+              <layout:listOfCurveSegments>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="467" layout:y="288" />
+                  <layout:end layout:x="492" layout:y="288" />
+                </layout:curveSegment>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="492" layout:y="288" />
+                  <layout:end layout:x="546" layout:y="288" />
+                </layout:curveSegment>
+              </layout:listOfCurveSegments>
+            </layout:curve>
+            <layout:listOfSpeciesReferenceGlyphs>
+              <layout:speciesReferenceGlyph layout:id="layout_163_substrate_0" layout:speciesGlyph="layout_160">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="467" layout:y="288" />
+                      <layout:end layout:x="442" layout:y="288" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_163_product_0" layout:speciesGlyph="layout_161">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="546" layout:y="288" />
+                      <layout:end layout:x="600" layout:y="288" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+            </layout:listOfSpeciesReferenceGlyphs>
+          </layout:reactionGlyph>
+          <layout:reactionGlyph layout:id="layout_165" layout:reaction="reaction_8874718">
+            <layout:boundingBox>
+              <layout:position layout:x="378" layout:y="180" />
+              <layout:dimensions layout:height="12" layout:width="12" />
+            </layout:boundingBox>
+            <layout:curve>
+              <layout:listOfCurveSegments>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="384" layout:y="185" />
+                  <layout:end layout:x="384" layout:y="186" />
+                </layout:curveSegment>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="384" layout:y="186" />
+                  <layout:end layout:x="384" layout:y="230" />
+                </layout:curveSegment>
+              </layout:listOfCurveSegments>
+            </layout:curve>
+            <layout:listOfSpeciesReferenceGlyphs>
+              <layout:speciesReferenceGlyph layout:id="layout_165_substrate_0" layout:speciesGlyph="layout_162">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="384" layout:y="185" />
+                      <layout:end layout:x="384" layout:y="128" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_165_substrate_1" layout:speciesGlyph="layout_164">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="384" layout:y="185" />
+                      <layout:end layout:x="356" layout:y="178" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_165_product_0" layout:speciesGlyph="layout_160">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="384" layout:y="230" />
+                      <layout:end layout:x="384" layout:y="275" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+            </layout:listOfSpeciesReferenceGlyphs>
+          </layout:reactionGlyph>
+        </layout:listOfReactionGlyphs>
+        <layout:listOfTextGlyphs>
+          <layout:textGlyph layout:graphicalObject="layout_167" layout:id="text_layout_167" layout:text="cytosol">
+            <layout:boundingBox>
+              <layout:position layout:x="537" layout:y="151" />
+              <layout:dimensions layout:height="33" layout:width="64" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_160" layout:id="text_layout_160" layout:text="TTPA:alpha-TOH">
+            <layout:boundingBox>
+              <layout:position layout:x="331" layout:y="279" />
+              <layout:dimensions layout:height="21" layout:width="106" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_161" layout:id="text_layout_161" layout:text="TTPA:alpha-TOH">
+            <layout:boundingBox>
+              <layout:position layout:x="604" layout:y="278" />
+              <layout:dimensions layout:height="21" layout:width="106" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_162" layout:id="text_layout_162" layout:text="TTPA">
+            <layout:boundingBox>
+              <layout:position layout:x="365" layout:y="103" />
+              <layout:dimensions layout:height="21" layout:width="38" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_164" layout:id="text_layout_164" layout:text="alpha-TOH">
+            <layout:boundingBox>
+              <layout:position layout:x="276" layout:y="158" />
+              <layout:dimensions layout:height="21" layout:width="72" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+        </layout:listOfTextGlyphs>
+      </layout:layout>
+    </layout:listOfLayouts>
+    <listOfCompartments>
+      <compartment constant="true" id="compartment_17938" metaid="metaid_2" name="lysosomal membrane" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_2">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005765" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_70101" metaid="metaid_4" name="cytosol" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_4">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005829" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+      <compartment constant="true" id="compartment_876" metaid="metaid_7" name="plasma membrane" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_7">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005886" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species boundaryCondition="false" compartment="compartment_17938" constant="false" hasOnlySubstanceUnits="false" id="species_8874714" metaid="metaid_1" name="TTPA:alpha-TOH [lysosomal membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P49638, 18145). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_1">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8874714" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P49638" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:18145" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-8874714" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-8874714" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-8874714" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-8874714" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-8874714" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-8874714" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-8874714" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-8874714" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_70101" constant="false" hasOnlySubstanceUnits="false" id="species_2980979" metaid="metaid_3" name="TTPA [cytosol]" sboTerm="SBO:0000252">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_3">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P49638" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-2980979" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-2980979" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-2980979" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-2980979" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-2980979" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-2980979" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-2980979" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-3" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-4" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-5" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-6" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-7" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-8" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-9" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-10" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-11" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-12" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-13" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-14" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-15" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-16" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-17" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-18" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-19" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-20" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-2980979-21" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-2980979" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_17938" constant="false" hasOnlySubstanceUnits="false" id="species_8874708" metaid="metaid_5" name="alpha-TOH [lysosomal membrane]" sboTerm="SBO:0000247">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome SimpleEntity. This is a small compound</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_5">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:18145" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-8874708" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_876" constant="false" hasOnlySubstanceUnits="false" id="species_8874722" metaid="metaid_6" name="TTPA:alpha-TOH [plasma membrane]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (P49638, 18145). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_6">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8874722" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:P49638" />
+                  <rdf:li rdf:resource="https://identifiers.org/CHEBI:18145" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-8874722" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-8874722" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-8874722" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-8874722" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-8874722" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-8874722" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-8874722" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-8874722" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_8874718" metaid="metaid_8" name="TTPA binds alpha-TOH" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Alpha-tocopherol (alpha-TOH) belongs to the fat-soluble vitamin E family and is the major form used by humans as an important antioxidant of plasma lipoproteins and cell membranes. It is secreted from the liver into the blood stream but as it is a lipophilic compound, it requires intracellular binding proteins to bind and transport it to exert its actions. One such protein is alpha-tocopherol transfer protein (TTPA, TPP1), a cytosolic protein highly expressed in liver and placenta (Arita et al. 1995, Kostner et al. 1995). The main function of TTPA is to maintain normal alpha-TOH concentrations in the plasma and extrahepatic tissues by binding to, and facilitating the transport of, alpha-TOH from lysosomes to the plasma membrane (Qian et al. 2005; reviews Kono and Arai 2015, Schmolz et al. 2016).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_8">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2016-05-26T13:58:53Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T08:54:44Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2016-05-26T13:58:53Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8874718" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7887897" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7832785" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16024914" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25262571" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:26981194" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8874718" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_8874718_input_2980979" sboTerm="SBO:0000010" species="species_2980979" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_8874718_input_8874708" sboTerm="SBO:0000010" species="species_8874708" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_8874718_output_8874714" sboTerm="SBO:0000011" species="species_8874714" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_70101" fast="false" id="reaction_8874705" metaid="metaid_9" name="TTPA transports alpha-TOH from lysosomal membrane to plasma membrane" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Alpha-tocopherol (alpha-TOH) belongs to the fat-soluble vitamin E family and is the major form used by humans as an important antioxidant of plasma lipoproteins and cell membranes. It is secreted from the liver into the blood stream but as it is a lipophilic compound, it requires intracellular binding proteins to bind and transport it to exert its actions. One such protein is alpha-tocopherol transfer protein (TTPA, TPP1), a cytosolic protein highly expressed in liver and placenta (Arita et al. 1995, Kostner et al. 1995). The main function of TTPA is to maintain normal alpha-TOH concentrations in the plasma and extrahepatic tissues by binding to, and facilitating the transport of, alpha-TOH from lysosomes to the plasma membrane followed by the continuous export of alpha-TOH from the liver to the plasma (Traber et al. 1994, Qian et al. 2005; reviews Kono and Arai 2015, Schmolz et al. 2016).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_9">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Jassal</vCard:Family>
+                      <vCard:Given>Bijay</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2016-05-26T13:58:53Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T08:54:44Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2016-05-26T13:58:53Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8874705" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7887897" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7832785" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:16024914" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:25262571" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:26981194" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7937827" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-8874705" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_8874705_input_8874714" sboTerm="SBO:0000010" species="species_8874714" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_8874705_output_8874722" sboTerm="SBO:0000011" species="species_8874722" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

@@ -1,0 +1,1 @@
+2025-07-08 08:55:55,080 - INFO - Arguments: Namespace(dataset_name='ST000695', n_trials=10, k_cv=5, network_method='reaction', min_entity=5, dr_method='kpca', save_path='/Users/finnkane/Desktop/topo_sspa_finn/data/cv_num_modes/', save_name='ST000695_kpca_reaction', base_seed=42, phenotype='CASE_CONTROL')

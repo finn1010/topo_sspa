@@ -1,0 +1,405 @@
+{
+  "per_study_results": {
+    "structure_ST002500": {
+      "network_type": "structure",
+      "significant_features": [
+        "largest_laplacian_eigval",
+        "laplacian_spread",
+        "assortativity"
+      ],
+      "total_significant": 3,
+      "total_features_tested": 25
+    },
+    "structure_ST000105": {
+      "network_type": "structure",
+      "significant_features": [
+        "avg_degree",
+        "degree_skew",
+        "avg_clustering",
+        "degree_centralization",
+        "betweenness_centralization",
+        "largest_laplacian_eigval",
+        "assortativity",
+        "num_triangles"
+      ],
+      "total_significant": 8,
+      "total_features_tested": 25
+    },
+    "structure_ST000041": {
+      "network_type": "structure",
+      "significant_features": [],
+      "total_significant": 0,
+      "total_features_tested": 25
+    },
+    "structure_ST000450": {
+      "network_type": "structure",
+      "significant_features": [
+        "modularity",
+        "largest_community_fraction"
+      ],
+      "total_significant": 2,
+      "total_features_tested": 25
+    },
+    "structure_ST000695": {
+      "network_type": "structure",
+      "significant_features": [
+        "avg_clustering",
+        "betweenness_centralization"
+      ],
+      "total_significant": 2,
+      "total_features_tested": 25
+    },
+    "structure_ST000552": {
+      "network_type": "structure",
+      "significant_features": [],
+      "total_significant": 0,
+      "total_features_tested": 25
+    },
+    "abundance_ST002500": {
+      "network_type": "abundance",
+      "significant_features": [
+        "n_nodes",
+        "density",
+        "degree_std",
+        "degree_skew",
+        "avg_clustering",
+        "degree_centralization",
+        "betweenness_centralization",
+        "largest_laplacian_eigval",
+        "laplacian_spread",
+        "modularity"
+      ],
+      "total_significant": 10,
+      "total_features_tested": 24
+    },
+    "abundance_ST000105": {
+      "network_type": "abundance",
+      "significant_features": [
+        "density",
+        "min_degree",
+        "avg_path_len",
+        "diameter",
+        "modularity"
+      ],
+      "total_significant": 5,
+      "total_features_tested": 25
+    },
+    "abundance_ST000041": {
+      "network_type": "abundance",
+      "significant_features": [
+        "avg_clustering",
+        "transitivity"
+      ],
+      "total_significant": 2,
+      "total_features_tested": 25
+    },
+    "abundance_ST000450": {
+      "network_type": "abundance",
+      "significant_features": [
+        "n_nodes",
+        "avg_degree",
+        "degree_std",
+        "max_degree",
+        "min_degree",
+        "largest_laplacian_eigval",
+        "laplacian_spread",
+        "num_triangles",
+        "n_communities",
+        "community_entropy"
+      ],
+      "total_significant": 10,
+      "total_features_tested": 25
+    },
+    "abundance_ST000695": {
+      "network_type": "abundance",
+      "significant_features": [
+        "degree_centralization",
+        "assortativity",
+        "avg_path_len",
+        "diameter",
+        "modularity"
+      ],
+      "total_significant": 5,
+      "total_features_tested": 25
+    },
+    "abundance_ST000552": {
+      "network_type": "abundance",
+      "significant_features": [],
+      "total_significant": 0,
+      "total_features_tested": 25
+    },
+    "partial_correlation_knn_ST002500": {
+      "network_type": "partial_correlation_knn",
+      "significant_features": [
+        "n_nodes",
+        "density",
+        "min_degree",
+        "laplacian_spread",
+        "assortativity",
+        "avg_path_len",
+        "diameter",
+        "modularity"
+      ],
+      "total_significant": 8,
+      "total_features_tested": 25
+    },
+    "partial_correlation_knn_ST000105": {
+      "network_type": "partial_correlation_knn",
+      "significant_features": [
+        "n_nodes",
+        "avg_degree",
+        "max_degree",
+        "min_degree",
+        "n_components",
+        "lcc_ratio",
+        "largest_laplacian_eigval",
+        "laplacian_spread",
+        "algebraic_connectivity",
+        "assortativity",
+        "num_triangles",
+        "modularity"
+      ],
+      "total_significant": 12,
+      "total_features_tested": 25
+    },
+    "partial_correlation_knn_ST000041": {
+      "network_type": "partial_correlation_knn",
+      "significant_features": [],
+      "total_significant": 0,
+      "total_features_tested": 23
+    },
+    "partial_correlation_knn_ST000450": {
+      "network_type": "partial_correlation_knn",
+      "significant_features": [],
+      "total_significant": 0,
+      "total_features_tested": 24
+    },
+    "partial_correlation_knn_ST000695": {
+      "network_type": "partial_correlation_knn",
+      "significant_features": [
+        "n_nodes",
+        "density",
+        "betweenness_centralization",
+        "laplacian_spread"
+      ],
+      "total_significant": 4,
+      "total_features_tested": 25
+    },
+    "partial_correlation_knn_ST000552": {
+      "network_type": "partial_correlation_knn",
+      "significant_features": [],
+      "total_significant": 0,
+      "total_features_tested": 25
+    },
+    "reaction_ST002500": {
+      "network_type": "reaction",
+      "significant_features": [
+        "n_nodes",
+        "density",
+        "avg_degree",
+        "degree_std",
+        "max_degree",
+        "degree_skew",
+        "transitivity",
+        "degree_centralization",
+        "largest_laplacian_eigval",
+        "laplacian_spread",
+        "avg_path_len",
+        "num_triangles"
+      ],
+      "total_significant": 12,
+      "total_features_tested": 24
+    },
+    "reaction_ST000105": {
+      "network_type": "reaction",
+      "significant_features": [],
+      "total_significant": 0,
+      "total_features_tested": 24
+    },
+    "reaction_ST000041": {
+      "network_type": "reaction",
+      "significant_features": [],
+      "total_significant": 0,
+      "total_features_tested": 24
+    },
+    "reaction_ST000450": {
+      "network_type": "reaction",
+      "significant_features": [
+        "n_nodes",
+        "density",
+        "avg_degree",
+        "degree_std",
+        "max_degree",
+        "min_degree",
+        "degree_skew",
+        "avg_path_len",
+        "diameter",
+        "num_triangles",
+        "modularity"
+      ],
+      "total_significant": 11,
+      "total_features_tested": 24
+    },
+    "reaction_ST000695": {
+      "network_type": "reaction",
+      "significant_features": [
+        "avg_clustering",
+        "modularity"
+      ],
+      "total_significant": 2,
+      "total_features_tested": 24
+    },
+    "reaction_ST000552": {
+      "network_type": "reaction",
+      "significant_features": [],
+      "total_significant": 0,
+      "total_features_tested": 25
+    }
+  },
+  "overall_significant_feature_counts_per_network": {
+    "largest_laplacian_eigval": {
+      "structure": 2,
+      "abundance": 2,
+      "partial_correlation_knn": 1,
+      "reaction": 1
+    },
+    "laplacian_spread": {
+      "structure": 1,
+      "abundance": 2,
+      "partial_correlation_knn": 3,
+      "reaction": 1
+    },
+    "assortativity": {
+      "structure": 2,
+      "abundance": 1,
+      "partial_correlation_knn": 2,
+      "reaction": 0
+    },
+    "avg_degree": {
+      "structure": 1,
+      "abundance": 1,
+      "partial_correlation_knn": 1,
+      "reaction": 2
+    },
+    "degree_skew": {
+      "structure": 1,
+      "abundance": 1,
+      "partial_correlation_knn": 0,
+      "reaction": 2
+    },
+    "avg_clustering": {
+      "structure": 2,
+      "abundance": 2,
+      "partial_correlation_knn": 0,
+      "reaction": 1
+    },
+    "degree_centralization": {
+      "structure": 1,
+      "abundance": 2,
+      "partial_correlation_knn": 0,
+      "reaction": 1
+    },
+    "betweenness_centralization": {
+      "structure": 2,
+      "abundance": 1,
+      "partial_correlation_knn": 1,
+      "reaction": 0
+    },
+    "num_triangles": {
+      "structure": 1,
+      "abundance": 1,
+      "partial_correlation_knn": 1,
+      "reaction": 2
+    },
+    "modularity": {
+      "structure": 1,
+      "abundance": 3,
+      "partial_correlation_knn": 2,
+      "reaction": 2
+    },
+    "largest_community_fraction": {
+      "structure": 1,
+      "abundance": 0,
+      "partial_correlation_knn": 0,
+      "reaction": 0
+    },
+    "n_nodes": {
+      "structure": 0,
+      "abundance": 2,
+      "partial_correlation_knn": 3,
+      "reaction": 2
+    },
+    "density": {
+      "structure": 0,
+      "abundance": 2,
+      "partial_correlation_knn": 2,
+      "reaction": 2
+    },
+    "degree_std": {
+      "structure": 0,
+      "abundance": 2,
+      "partial_correlation_knn": 0,
+      "reaction": 2
+    },
+    "min_degree": {
+      "structure": 0,
+      "abundance": 2,
+      "partial_correlation_knn": 2,
+      "reaction": 1
+    },
+    "avg_path_len": {
+      "structure": 0,
+      "abundance": 2,
+      "partial_correlation_knn": 1,
+      "reaction": 2
+    },
+    "diameter": {
+      "structure": 0,
+      "abundance": 2,
+      "partial_correlation_knn": 1,
+      "reaction": 1
+    },
+    "transitivity": {
+      "structure": 0,
+      "abundance": 1,
+      "partial_correlation_knn": 0,
+      "reaction": 1
+    },
+    "max_degree": {
+      "structure": 0,
+      "abundance": 1,
+      "partial_correlation_knn": 1,
+      "reaction": 2
+    },
+    "n_communities": {
+      "structure": 0,
+      "abundance": 1,
+      "partial_correlation_knn": 0,
+      "reaction": 0
+    },
+    "community_entropy": {
+      "structure": 0,
+      "abundance": 1,
+      "partial_correlation_knn": 0,
+      "reaction": 0
+    },
+    "n_components": {
+      "structure": 0,
+      "abundance": 0,
+      "partial_correlation_knn": 1,
+      "reaction": 0
+    },
+    "lcc_ratio": {
+      "structure": 0,
+      "abundance": 0,
+      "partial_correlation_knn": 1,
+      "reaction": 0
+    },
+    "algebraic_connectivity": {
+      "structure": 0,
+      "abundance": 0,
+      "partial_correlation_knn": 1,
+      "reaction": 0
+    }
+  }
+}

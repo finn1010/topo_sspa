@@ -1,0 +1,101 @@
+,local_sample_id,CASE_CONTROL,Chemotherapy,Drug,Race,TIMEPOINT,Tamoxyfen,Taxane
+0,S00016272,Case,N,Exemestane,Black,3 Month,N,N
+1,S00016271,Case,N,Exemestane,Black,Baseline,N,N
+2,S00016304,Case,N,Exemestane,White,3 Month,N,N
+3,S00016330,Case,N,Exemestane,White,3 Month,N,N
+4,S00016334,Case,N,Exemestane,White,3 Month,N,N
+5,S00016280,Case,N,Exemestane,White,3 Month,Y,N
+6,S00016286,Case,N,Exemestane,White,3 Month,Y,N
+7,S00016300,Case,N,Exemestane,White,3 Month,Y,N
+8,S00016303,Case,N,Exemestane,White,Baseline,N,N
+9,S00016329,Case,N,Exemestane,White,Baseline,N,N
+10,S00016333,Case,N,Exemestane,White,Baseline,N,N
+11,S00016279,Case,N,Exemestane,White,Baseline,Y,N
+12,S00016285,Case,N,Exemestane,White,Baseline,Y,N
+13,S00016299,Case,N,Exemestane,White,Baseline,Y,N
+14,S00016284,Case,N,Letrozole,Black,3 Month,N,N
+15,S00016283,Case,N,Letrozole,Black,Baseline,N,N
+16,S00016278,Case,N,Letrozole,White,3 Month,N,N
+17,S00016308,Case,N,Letrozole,White,3 Month,N,N
+18,S00016244,Case,N,Letrozole,White,3 Month,Y,N
+19,S00016250,Case,N,Letrozole,White,3 Month,Y,N
+20,S00016338,Case,N,Letrozole,White,3 Month,Y,N
+21,S00016277,Case,N,Letrozole,White,Baseline,N,N
+22,S00016307,Case,N,Letrozole,White,Baseline,N,N
+23,S00016243,Case,N,Letrozole,White,Baseline,Y,N
+24,S00016249,Case,N,Letrozole,White,Baseline,Y,N
+25,S00016337,Case,N,Letrozole,White,Baseline,Y,N
+26,S00016310,Case,Y,Exemestane,Black,3 Month,N,Y
+27,S00016309,Case,Y,Exemestane,Black,Baseline,N,Y
+28,S00016274,Case,Y,Exemestane,White,3 Month,N,Y
+29,S00016298,Case,Y,Exemestane,White,3 Month,N,Y
+30,S00016316,Case,Y,Exemestane,White,3 Month,N,Y
+31,S00016320,Case,Y,Exemestane,White,3 Month,N,Y
+32,S00016282,Case,Y,Exemestane,White,3 Month,Y,N
+33,S00016336,Case,Y,Exemestane,White,3 Month,Y,N
+34,S00016260,Case,Y,Exemestane,White,3 Month,Y,Y
+35,S00016328,Case,Y,Exemestane,White,3 Month,Y,Y
+36,S00016273,Case,Y,Exemestane,White,Baseline,N,Y
+37,S00016297,Case,Y,Exemestane,White,Baseline,N,Y
+38,S00016315,Case,Y,Exemestane,White,Baseline,N,Y
+39,S00016319,Case,Y,Exemestane,White,Baseline,N,Y
+40,S00016281,Case,Y,Exemestane,White,Baseline,Y,N
+41,S00016335,Case,Y,Exemestane,White,Baseline,Y,N
+42,S00016259,Case,Y,Exemestane,White,Baseline,Y,Y
+43,S00016327,Case,Y,Exemestane,White,Baseline,Y,Y
+44,S00016270,Case,Y,Letrozole,White,3 Month,Y,Y
+45,S00016294,Case,Y,Letrozole,White,3 Month,Y,Y
+46,S00016312,Case,Y,Letrozole,White,3 Month,Y,Y
+47,S00016269,Case,Y,Letrozole,White,Baseline,Y,Y
+48,S00016293,Case,Y,Letrozole,White,Baseline,Y,Y
+49,S00016311,Case,Y,Letrozole,White,Baseline,Y,Y
+50,S00016292,Control,N,Exemestane,Black,3 Month,Y,N
+51,S00016291,Control,N,Exemestane,Black,Baseline,Y,N
+52,S00016248,Control,N,Exemestane,White,3 Month,N,N
+53,S00016262,Control,N,Exemestane,White,3 Month,N,N
+54,S00016268,Control,N,Exemestane,White,3 Month,N,N
+55,S00016296,Control,N,Exemestane,White,3 Month,N,N
+56,S00016326,Control,N,Exemestane,White,3 Month,N,N
+57,S00016332,Control,N,Exemestane,White,3 Month,Y,N
+58,S00016247,Control,N,Exemestane,White,Baseline,N,N
+59,S00016261,Control,N,Exemestane,White,Baseline,N,N
+60,S00016267,Control,N,Exemestane,White,Baseline,N,N
+61,S00016295,Control,N,Exemestane,White,Baseline,N,N
+62,S00016325,Control,N,Exemestane,White,Baseline,N,N
+63,S00016331,Control,N,Exemestane,White,Baseline,Y,N
+64,S00016302,Control,N,Letrozole,Black,3 Month,N,N
+65,S00016301,Control,N,Letrozole,Black,Baseline,N,N
+66,S00016242,Control,N,Letrozole,White,3 Month,N,N
+67,S00016266,Control,N,Letrozole,White,3 Month,N,N
+68,S00016288,Control,N,Letrozole,White,3 Month,N,N
+69,S00016240,Control,N,Letrozole,White,3 Month,Y,N
+70,S00016252,Control,N,Letrozole,White,3 Month,Y,N
+71,S00016254,Control,N,Letrozole,White,3 Month,Y,N
+72,S00016241,Control,N,Letrozole,White,Baseline,N,N
+73,S00016265,Control,N,Letrozole,White,Baseline,N,N
+74,S00016287,Control,N,Letrozole,White,Baseline,N,N
+75,S00016239,Control,N,Letrozole,White,Baseline,Y,N
+76,S00016251,Control,N,Letrozole,White,Baseline,Y,N
+77,S00016253,Control,N,Letrozole,White,Baseline,Y,N
+78,S00016258,Control,Y,Exemestane,White,3 Month,N,N
+79,S00016322,Control,Y,Exemestane,White,3 Month,N,N
+80,S00016264,Control,Y,Exemestane,White,3 Month,N,Y
+81,S00016290,Control,Y,Exemestane,White,3 Month,N,Y
+82,S00016306,Control,Y,Exemestane,White,3 Month,Y,N
+83,S00016314,Control,Y,Exemestane,White,3 Month,Y,N
+84,S00016324,Control,Y,Exemestane,White,3 Month,Y,N
+85,S00016246,Control,Y,Exemestane,White,3 Month,Y,Y
+86,S00016257,Control,Y,Exemestane,White,Baseline,N,N
+87,S00016321,Control,Y,Exemestane,White,Baseline,N,N
+88,S00016263,Control,Y,Exemestane,White,Baseline,N,Y
+89,S00016289,Control,Y,Exemestane,White,Baseline,N,Y
+90,S00016305,Control,Y,Exemestane,White,Baseline,Y,N
+91,S00016313,Control,Y,Exemestane,White,Baseline,Y,N
+92,S00016323,Control,Y,Exemestane,White,Baseline,Y,N
+93,S00016245,Control,Y,Exemestane,White,Baseline,Y,Y
+94,S00016256,Control,Y,Letrozole,White,3 Month,Y,N
+95,S00016276,Control,Y,Letrozole,White,3 Month,Y,Y
+96,S00016318,Control,Y,Letrozole,White,3 Month,Y,Y
+97,S00016255,Control,Y,Letrozole,White,Baseline,Y,N
+98,S00016275,Control,Y,Letrozole,White,Baseline,Y,Y
+99,S00016317,Control,Y,Letrozole,White,Baseline,Y,Y

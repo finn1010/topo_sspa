@@ -1,0 +1,11 @@
+2025-06-20 19:57:37,921 - INFO - Arguments: Namespace(dataset_name='ST000105', n_trials=10, k_cv=5, network_method='partial_corr', min_entity=5, dr_method='kpca', save_path='/Users/finnkane/Desktop/topo_sspa_finn/data/cv_num_modes', save_name='ST000105kpca_partial_corr', base_seed=42)
+2025-06-20 19:57:38,915 - INFO - Starting trial 1/10
+2025-06-20 19:59:14,998 - INFO - Starting trial 2/10
+2025-06-20 20:00:40,081 - INFO - Starting trial 3/10
+2025-06-20 20:02:11,246 - INFO - Starting trial 4/10
+2025-06-20 20:03:37,267 - INFO - Starting trial 5/10
+2025-06-20 20:05:11,158 - INFO - Starting trial 6/10
+2025-06-20 20:06:59,868 - INFO - Starting trial 7/10
+2025-06-20 20:08:44,855 - INFO - Starting trial 8/10
+2025-06-20 20:10:26,389 - INFO - Starting trial 9/10
+2025-06-20 20:12:09,060 - INFO - Starting trial 10/10

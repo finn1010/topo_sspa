@@ -1,0 +1,1 @@
+2025-06-20 14:52:05,414 - INFO - Arguments: Namespace(dataset_name='ST000105', n_trials=10, k_cv=5, network_method='partial_corr', min_entity=5, dr_method='kpca', save_path='/Users/finnkane/Desktop/topo_sspa_finn/data/cv_num_modes', save_name='ST000105_kpca_partial_corr', base_seed=42)

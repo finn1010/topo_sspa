@@ -1,0 +1,6 @@
+network_type,feature,n_studies,combined_p
+abundance,modularity,4,0.0023221929148880805
+structure,largest_laplacian_eigval,2,0.017478661367769956
+abundance,n_nodes,2,0.017478661367769956
+abundance,density,2,0.017478661367769956
+abundance,assortativity,2,0.017478661367769956

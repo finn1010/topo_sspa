@@ -1,0 +1,831 @@
+<?xml version='1.0' encoding='utf-8' standalone='no'?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" layout:required="false" level="3" version="1" xmlns:layout="http://www.sbml.org/sbml/level3/version1/layout/version1">
+  <notes>
+    <annotation>
+      <p xmlns="http://www.w3.org/1999/xhtml">SBML generated from Reactome version 92 on 3/25/25, 5:09 PM using JSBML version 1.5.</p>
+    </annotation>
+  </notes>
+  <model id="pathway_75944" metaid="metaid_0" name="Transcription from mitochondrial promoters">
+    <notes>
+      <p xmlns="http://www.w3.org/1999/xhtml">Thirteen of the ~80 different proteins present in the respiratory chain of human mitochondria are encoded by the mitochondrial genome (mtDNA). The circular mtDNA, which is present in 1000 to 10000 copies in the human cell, also encodes for 2 ribosomal RNAs, and 22 transfer RNAs. The double-stranded mitochondrial genome lacks introns and the longer non-coding region contains the control elements for transcription and replication of mtDNA (Shadel and Clayton, 1997). The two mtDNA strands are referred to as the heavy (H-strand) and the light (L-strand) due to their differing G+T content. In human cells, each strand contains one single promoter for transcriptional initiation, the light-strand promoter (LSP) or the heavy-strand promoter (HSP). Transcription from the mitochondrial promoters produce polycistronic precursor RNA encompassing all the genetic information encoded in each of the specific strands. The primary transcripts are processed to produce the individual tRNA and mRNA molecules (Clayton, 1991; Ojala et al., 1981). There is likely a second initiation site for heavy strand transcription, which produces RNAs spanning the rDNA region. The resulting transcript including the genes for the two mitochondrial rRNAs and ends at the boundary between the 16 S rRNA and the tRNALeu(UUR) genes (Montoya et al., 1982; Montoya et al.,1983; Christianson and Clayton 1986). The existence of such a separate transcription unit may explain why the steady-state levels of rRNAs are much higher than the steady state levels of mRNAs.</p>
+    </notes>
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+        <rdf:Description rdf:about="#metaid_0">
+          <dc:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Gustafsson</vCard:Family>
+                  <vCard:Given>Claes M</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>Karolinska Institute, Department of Laboratory Medicine</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Gustafsson</vCard:Family>
+                  <vCard:Given>Claes M</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>Karolinska Institute, Department of Laboratory Medicine</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Weiser</vCard:Family>
+                  <vCard:Given>Joel</vCard:Given>
+                </vCard:N>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>OICR</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dc:creator>
+          <dcterms:created rdf:parseType="Resource">
+            <dcterms:W3CDTF>2005-04-26T02:00:00Z</dcterms:W3CDTF>
+          </dcterms:created>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2025-03-06T10:52:06Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2005-04-26T02:00:00Z</dcterms:W3CDTF>
+          </dcterms:modified>
+          <bqbiol:is>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-75944" />
+              <rdf:li rdf:resource="https://identifiers.org/GO:0006390" />
+            </rdf:Bag>
+          </bqbiol:is>
+          <bqbiol:isDescribedBy>
+            <rdf:Bag>
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:6185947" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:3018722" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:9242913" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:1809353" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:6883508" />
+              <rdf:li rdf:resource="https://identifiers.org/pubmed:7219536" />
+            </rdf:Bag>
+          </bqbiol:isDescribedBy>
+        </rdf:Description>
+      </rdf:RDF>
+    </annotation>
+    <layout:listOfLayouts xmlns:layout="http://www.sbml.org/sbml/level3/version1/layout/version1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <layout:layout>
+        <layout:listOfCompartmentGlyphs>
+          <layout:compartmentGlyph layout:compartment="compartment_5460" layout:id="layout_134">
+            <layout:boundingBox>
+              <layout:position layout:x="24" layout:y="13" />
+              <layout:dimensions layout:height="650" layout:width="334" />
+            </layout:boundingBox>
+          </layout:compartmentGlyph>
+        </layout:listOfCompartmentGlyphs>
+        <layout:listOfSpeciesGlyphs>
+          <layout:speciesGlyph layout:id="layout_123" layout:species="species_163312">
+            <layout:boundingBox>
+              <layout:position layout:x="218" layout:y="43" />
+              <layout:dimensions layout:height="22" layout:width="92" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_124" layout:species="species_163305">
+            <layout:boundingBox>
+              <layout:position layout:x="110" layout:y="81" />
+              <layout:dimensions layout:height="36" layout:width="120" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_125" layout:species="species_163298">
+            <layout:boundingBox>
+              <layout:position layout:x="182" layout:y="176" />
+              <layout:dimensions layout:height="53" layout:width="173" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_127" layout:species="species_163306">
+            <layout:boundingBox>
+              <layout:position layout:x="80" layout:y="180" />
+              <layout:dimensions layout:height="36" layout:width="103" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_128" layout:species="species_163307">
+            <layout:boundingBox>
+              <layout:position layout:x="108" layout:y="290" />
+              <layout:dimensions layout:height="74" layout:width="173" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_130" layout:species="species_163275">
+            <layout:boundingBox>
+              <layout:position layout:x="227" layout:y="422" />
+              <layout:dimensions layout:height="22" layout:width="48" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_131" layout:species="species_164569">
+            <layout:boundingBox>
+              <layout:position layout:x="79" layout:y="386" />
+              <layout:dimensions layout:height="95" layout:width="127" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+          <layout:speciesGlyph layout:id="layout_132" layout:species="species_163321">
+            <layout:boundingBox>
+              <layout:position layout:x="154" layout:y="513" />
+              <layout:dimensions layout:height="116" layout:width="134" />
+            </layout:boundingBox>
+          </layout:speciesGlyph>
+        </layout:listOfSpeciesGlyphs>
+        <layout:listOfReactionGlyphs>
+          <layout:reactionGlyph layout:id="layout_122" layout:reaction="reaction_163310">
+            <layout:boundingBox>
+              <layout:position layout:x="256" layout:y="143" />
+              <layout:dimensions layout:height="12" layout:width="12" />
+            </layout:boundingBox>
+            <layout:curve>
+              <layout:listOfCurveSegments>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="263" layout:y="129" />
+                  <layout:end layout:x="262" layout:y="149" />
+                </layout:curveSegment>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="262" layout:y="149" />
+                  <layout:end layout:x="263" layout:y="161" />
+                </layout:curveSegment>
+              </layout:listOfCurveSegments>
+            </layout:curve>
+            <layout:listOfSpeciesReferenceGlyphs>
+              <layout:speciesReferenceGlyph layout:id="layout_122_substrate_0" layout:speciesGlyph="layout_123">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="263" layout:y="129" />
+                      <layout:end layout:x="263" layout:y="68" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_122_substrate_1" layout:speciesGlyph="layout_124">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="263" layout:y="129" />
+                      <layout:end layout:x="225" layout:y="120" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_122_product_0" layout:speciesGlyph="layout_125">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="263" layout:y="161" />
+                      <layout:end layout:x="265" layout:y="173" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+            </layout:listOfSpeciesReferenceGlyphs>
+          </layout:reactionGlyph>
+          <layout:reactionGlyph layout:id="layout_126" layout:reaction="reaction_163296">
+            <layout:boundingBox>
+              <layout:position layout:x="183" layout:y="263" />
+              <layout:dimensions layout:height="12" layout:width="12" />
+            </layout:boundingBox>
+            <layout:curve>
+              <layout:listOfCurveSegments>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="188" layout:y="239" />
+                  <layout:end layout:x="189" layout:y="269" />
+                </layout:curveSegment>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="189" layout:y="269" />
+                  <layout:end layout:x="189" layout:y="278" />
+                </layout:curveSegment>
+              </layout:listOfCurveSegments>
+            </layout:curve>
+            <layout:listOfSpeciesReferenceGlyphs>
+              <layout:speciesReferenceGlyph layout:id="layout_126_substrate_0" layout:speciesGlyph="layout_127">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="188" layout:y="239" />
+                      <layout:end layout:x="156" layout:y="219" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_126_substrate_1" layout:speciesGlyph="layout_125">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="188" layout:y="239" />
+                      <layout:end layout:x="210" layout:y="232" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_126_product_0" layout:speciesGlyph="layout_128">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="189" layout:y="278" />
+                      <layout:end layout:x="190" layout:y="287" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+            </layout:listOfSpeciesReferenceGlyphs>
+          </layout:reactionGlyph>
+          <layout:reactionGlyph layout:id="layout_129" layout:reaction="reaction_163320">
+            <layout:boundingBox>
+              <layout:position layout:x="215" layout:y="494" />
+              <layout:dimensions layout:height="12" layout:width="12" />
+            </layout:boundingBox>
+            <layout:curve>
+              <layout:listOfCurveSegments>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="221" layout:y="471" />
+                  <layout:end layout:x="221" layout:y="500" />
+                </layout:curveSegment>
+                <layout:curveSegment xsi:type="LineSegment">
+                  <layout:start layout:x="221" layout:y="500" />
+                  <layout:end layout:x="221" layout:y="505" />
+                </layout:curveSegment>
+              </layout:listOfCurveSegments>
+            </layout:curve>
+            <layout:listOfSpeciesReferenceGlyphs>
+              <layout:speciesReferenceGlyph layout:id="layout_129_substrate_0" layout:speciesGlyph="layout_130">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="221" layout:y="471" />
+                      <layout:end layout:x="242" layout:y="447" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_129_substrate_1" layout:speciesGlyph="layout_131">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="221" layout:y="471" />
+                      <layout:end layout:x="209" layout:y="463" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+              <layout:speciesReferenceGlyph layout:id="layout_129_product_0" layout:speciesGlyph="layout_132">
+                <layout:curve>
+                  <layout:listOfCurveSegments>
+                    <layout:curveSegment xsi:type="LineSegment">
+                      <layout:start layout:x="221" layout:y="505" />
+                      <layout:end layout:x="221" layout:y="510" />
+                    </layout:curveSegment>
+                  </layout:listOfCurveSegments>
+                </layout:curve>
+              </layout:speciesReferenceGlyph>
+            </layout:listOfSpeciesReferenceGlyphs>
+          </layout:reactionGlyph>
+        </layout:listOfReactionGlyphs>
+        <layout:listOfTextGlyphs>
+          <layout:textGlyph layout:graphicalObject="layout_134" layout:id="text_layout_134" layout:text="mitochondrial matrix">
+            <layout:boundingBox>
+              <layout:position layout:x="41" layout:y="607" />
+              <layout:dimensions layout:height="33" layout:width="147" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_123" layout:id="text_layout_123" layout:text="TFAM">
+            <layout:boundingBox>
+              <layout:position layout:x="244" layout:y="43" />
+              <layout:dimensions layout:height="21" layout:width="40" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_124" layout:id="text_layout_124" layout:text="mitochondrial DNA promoter">
+            <layout:boundingBox>
+              <layout:position layout:x="121" layout:y="81" />
+              <layout:dimensions layout:height="35" layout:width="97" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_125" layout:id="text_layout_125" layout:text="TFAM:mitochondrial promoter complex">
+            <layout:boundingBox>
+              <layout:position layout:x="202" layout:y="194" />
+              <layout:dimensions layout:height="35" layout:width="133" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_127" layout:id="text_layout_127" layout:text="POLRMT:TFB2M complex">
+            <layout:boundingBox>
+              <layout:position layout:x="80" layout:y="181" />
+              <layout:dimensions layout:height="35" layout:width="104" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_128" layout:id="text_layout_128" layout:text="POLRMT:TFB2M:TFAM:mitochondrial promoter complex">
+            <layout:boundingBox>
+              <layout:position layout:x="115" layout:y="315" />
+              <layout:dimensions layout:height="49" layout:width="159" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_130" layout:id="text_layout_130" layout:text="MTERF">
+            <layout:boundingBox>
+              <layout:position layout:x="227" layout:y="422" />
+              <layout:dimensions layout:height="21" layout:width="48" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_131" layout:id="text_layout_131" layout:text="mitochondrial transcription termination sequence">
+            <layout:boundingBox>
+              <layout:position layout:x="94" layout:y="402" />
+              <layout:dimensions layout:height="63" layout:width="97" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+          <layout:textGlyph layout:graphicalObject="layout_132" layout:id="text_layout_132" layout:text="mTERF:mitochondrial transcription termination sequence">
+            <layout:boundingBox>
+              <layout:position layout:x="172" layout:y="552" />
+              <layout:dimensions layout:height="77" layout:width="97" />
+            </layout:boundingBox>
+          </layout:textGlyph>
+        </layout:listOfTextGlyphs>
+      </layout:layout>
+    </layout:listOfLayouts>
+    <listOfCompartments>
+      <compartment constant="true" id="compartment_5460" metaid="metaid_2" name="mitochondrial matrix" sboTerm="SBO:0000290">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_2">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/GO:0005759" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </compartment>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species boundaryCondition="false" compartment="compartment_5460" constant="false" hasOnlySubstanceUnits="false" id="species_163321" metaid="metaid_1" name="mTERF:mitochondrial transcription termination sequence [mitochondrial matrix]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q99551). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_1">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163321" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q99551" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-163321" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-163321" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-163321" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-163321" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-163321" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-163321" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_5460" constant="false" hasOnlySubstanceUnits="false" id="species_163305" metaid="metaid_3" name="mitochondrial DNA promoter [mitochondrial matrix]" sboTerm="SBO:0000285">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome OtherEntity. Entities that we are unable or unwilling to describe in chemical detail and cannot be put in any other class. Can be used to represent complex structures in the cell that take part in a reaction but which we cannot or do not want to define molecularly, e.g. cell membrane, Holliday structure</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_3">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-163305" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_5460" constant="false" hasOnlySubstanceUnits="false" id="species_163306" metaid="metaid_4" name="POLRMT:TFB2M complex [mitochondrial matrix]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (O00411, Q9H5Q4). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_4">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163306" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O00411" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9H5Q4" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163306" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-163306" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_5460" constant="false" hasOnlySubstanceUnits="false" id="species_163275" metaid="metaid_5" name="MTERF [mitochondrial matrix]" sboTerm="SBO:0000252">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_5">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q99551" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163275" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-163275" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-163275" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-163275" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-163275" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-163275" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-163275" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_5460" constant="false" hasOnlySubstanceUnits="false" id="species_163298" metaid="metaid_6" name="TFAM:mitochondrial promoter complex [mitochondrial matrix]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (Q00059). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_6">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163298" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q00059" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163298" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-163298" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_5460" constant="false" hasOnlySubstanceUnits="false" id="species_163312" metaid="metaid_7" name="TFAM [mitochondrial matrix]" sboTerm="SBO:0000252">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome EntityWithAccessionedSequence. This is a protein</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_7">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q00059" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163312" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DRE-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CEL-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-163312-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-163312-3" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-163312-4" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163312" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163312-2" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163312-3" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163312-4" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163312-5" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163312-6" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-163312" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_5460" constant="false" hasOnlySubstanceUnits="false" id="species_164569" metaid="metaid_8" name="mitochondrial transcription termination sequence [mitochondrial matrix]" sboTerm="SBO:0000285">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome OtherEntity. Entities that we are unable or unwilling to describe in chemical detail and cannot be put in any other class. Can be used to represent complex structures in the cell that take part in a reaction but which we cannot or do not want to define molecularly, e.g. cell membrane, Holliday structure</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_8">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-ALL-164569" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+      <species boundaryCondition="false" compartment="compartment_5460" constant="false" hasOnlySubstanceUnits="false" id="species_163307" metaid="metaid_9" name="POLRMT:TFB2M:TFAM:mitochondrial promoter complex [mitochondrial matrix]" sboTerm="SBO:0000297">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Derived from a Reactome Complex. Here is Reactomes nested structure for this complex: (O00411, Q9H5Q4, Q00059). Reactome uses a nested structure for complexes, which cannot be fully represented in SBML Level 3 Version 1 core</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_9">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163307" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:hasPart>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:O00411" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q9H5Q4" />
+                  <rdf:li rdf:resource="https://identifiers.org/uniprot:Q00059" />
+                </rdf:Bag>
+              </bqbiol:hasPart>
+              <bqbiol:isHomologTo>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-MMU-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-RNO-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-CFA-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-BTA-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SSC-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-XTR-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-GGA-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DME-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-DDI-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SPO-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-SCE-163307" />
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-PFA-163307" />
+                </rdf:Bag>
+              </bqbiol:isHomologTo>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+      </species>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction compartment="compartment_5460" fast="false" id="reaction_163310" metaid="metaid_10" name="TFAM binds to mitochondrial promoters" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">Studies of human LSP have revealed that a minimal DNA fragment corresponding to position -28 to +16 relative to the transcription initiation site is able to support transcription initiation in a mitochondrial extract (Chang and Clayton, 1984). TFAM interacts directly with nucleotides between positions -35 and -17 (Fisher et al., 1987), and the exact distance between the TFAM-binding site and the transcription start site is essential for promoter activity (Dairaghi et al., 1995).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_10">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gustafsson</vCard:Family>
+                      <vCard:Given>Claes M</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Karolinska Institute, Department of Laboratory Medicine</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2005-04-27T00:46:39Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T10:52:06Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2005-04-26T02:00:00Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163310" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:3594571" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163310" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7599198" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:6697390" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_163310_input_163305" sboTerm="SBO:0000010" species="species_163305" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_163310_input_163312" sboTerm="SBO:0000010" species="species_163312" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_163310_output_163298" sboTerm="SBO:0000011" species="species_163298" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_5460" fast="false" id="reaction_163296" metaid="metaid_11" name="Association of TFAM:mt promoter complex with POLRMT:TFB2M" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">At the beginning of this reaction, 1 molecule of 'POLRMT:TFB2M complex', and 1 molecule of 'TFAM:mitochondrial promoter complex' are present. At the end of this reaction, 1 molecule of 'POLRMT:TFB2M:TFAM:mitochondrial promoter complex' is present. This reaction takes place in the 'mitochondrial matrix'.</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_11">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gustafsson</vCard:Family>
+                      <vCard:Given>Claes M</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Karolinska Institute, Department of Laboratory Medicine</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2005-04-26T02:00:00Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T10:52:06Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163296" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:12068295" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:15526033" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163296" />
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_163296_input_163306" sboTerm="SBO:0000010" species="species_163306" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_163296_input_163298" sboTerm="SBO:0000010" species="species_163298" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_163296_output_163307" sboTerm="SBO:0000011" species="species_163307" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+      <reaction compartment="compartment_5460" fast="false" id="reaction_163320" metaid="metaid_12" name="Association of mTERF with the termination sequence" reversible="false">
+        <notes>
+          <p xmlns="http://www.w3.org/1999/xhtml">The 39-kDa mitochondrial transcription termination factor (mTERF), binds to a 28-base pair region of mtDNA (3237-3249) located within the tRNALeu(UUR) gene, at a position immediately downstream of the rRNA 16S gene (Fernandez-Silva et al., 1997; Kruse et al., 1989; Daga et al., 1993). mTERF binding to the termination sequence block transcription bidirectionally in a partially purified human mitochondrial system (Shang and Clayton, 1994). A polar termination activity has been also observed for the sea urchin homologue of mTERF, referred to as mtDBP with respect of phage RNA polymerases (Fernandez Silva et al. 2001).</p>
+        </notes>
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/">
+            <rdf:Description rdf:about="#metaid_12">
+              <dc:creator>
+                <rdf:Bag>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Matthews</vCard:Family>
+                      <vCard:Given>Lisa</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>NYU School of Medicine, Department of Biochemistry</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Gustafsson</vCard:Family>
+                      <vCard:Given>Claes M</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>Karolinska Institute, Department of Laboratory Medicine</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                  <rdf:li rdf:parseType="Resource">
+                    <vCard:N rdf:parseType="Resource">
+                      <vCard:Family>Weiser</vCard:Family>
+                      <vCard:Given>Joel</vCard:Given>
+                    </vCard:N>
+                    <vCard:ORG rdf:parseType="Resource">
+                      <vCard:Orgname>OICR</vCard:Orgname>
+                    </vCard:ORG>
+                  </rdf:li>
+                </rdf:Bag>
+              </dc:creator>
+              <dcterms:created rdf:parseType="Resource">
+                <dcterms:W3CDTF>2005-04-27T00:50:28Z</dcterms:W3CDTF>
+              </dcterms:created>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2025-03-06T06:25:38Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <dcterms:modified rdf:parseType="Resource">
+                <dcterms:W3CDTF>2005-04-26T02:00:00Z</dcterms:W3CDTF>
+              </dcterms:modified>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163320" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/reactome:R-HSA-163320" />
+                </rdf:Bag>
+              </bqbiol:is>
+              <bqbiol:isDescribedBy>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:11713324" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7681833" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:7525579" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:2752429" />
+                  <rdf:li rdf:resource="https://identifiers.org/pubmed:9118945" />
+                </rdf:Bag>
+              </bqbiol:isDescribedBy>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference constant="true" id="speciesreference_163320_input_163275" sboTerm="SBO:0000010" species="species_163275" stoichiometry="1" />
+          <speciesReference constant="true" id="speciesreference_163320_input_164569" sboTerm="SBO:0000010" species="species_164569" stoichiometry="1" />
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference constant="true" id="speciesreference_163320_output_163321" sboTerm="SBO:0000011" species="species_163321" stoichiometry="1" />
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

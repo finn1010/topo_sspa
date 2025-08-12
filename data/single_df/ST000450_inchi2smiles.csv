@@ -1,0 +1,170 @@
+,0
+Histamine,NCCc1cnc[nH]1
+Imidazole,c1c[nH]cn1
+N-Acetylputrescine,CC(O)=NCCCCN
+4-Pyridoxic acid,Cc1ncc(CO)c(C(=O)O)c1O
+Cotinine,CN1C(=O)CC[C@H]1c1cccnc1
+Niacinamide,N=C(O)c1cccnc1
+Nicotinamide N-oxide,N=C(O)c1ccc[n+]([O-])c1
+Quinolinic acid,O=C(O)c1cccnc1C(=O)O
+Indoleacrylic acid,O=C(O)/C=C/c1cc2ccccc2[nH]1
+Dopamine,NCCc1ccc(O)c(O)c1
+Norepinephrine,NC[C@H](O)c1ccc(O)c(O)c1
+Hippuric acid,O=C(O)CN=C(O)c1ccccc1
+2-Pyrocatechuic acid,O=C(O)c1cccc(O)c1O
+3-Phosphoshikimic acid,O=C(O)C1=C[C@@H](OP(=O)(O)O)[C@@H](O)[C@H](O)C1
+Homogentisic acid,O=C(O)Cc1cc(O)ccc1O
+Homovanillic acid,COc1cc(CC(=O)O)ccc1O
+Phenylpropiolic acid,O=C(O)C#Cc1ccccc1
+Glucosamine,N[C@@H]1[C@@H](O)[C@H](O)[C@@H](CO)O[C@H]1O
+Glucosamine 6-phosphate,N[C@@H]1[C@@H](O)[C@H](O)[C@@H](COP(=O)(O)O)O[C@@H]1O
+2-Deoxy-D-glucose 6-phosphate,O=P(O)(O)OC[C@H]1OC(O)C[C@@H](O)[C@@H]1O
+Gluconolactone,O=C1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O
+Ribose 5-phosphate,O=P(O)(O)OC[C@H]1OC(O)[C@H](O)[C@@H]1O
+2-Keto-L-gulonic acid,O=C(O)C(=O)[C@@H](O)[C@H](O)[C@@H](O)CO
+Glyceric acid,O=C(O)[C@H](O)CO
+Glyceraldehyde,O=C[C@H](O)CO
+11-HETE,CCCCC/C=C\C=C\C(O)C/C=C\C/C=C\CCCC(=O)O
+12-HETE,CCCCC/C=C\CC(O)/C=C/C=C\C/C=C\CCCC(=O)O
+15-HETE,CCCCCC(O)/C=C/C=C\C/C=C\C/C=C\CCCC(=O)O
+20-HETE,O=C(O)CCC/C=C\C/C=C\C/C=C\C/C=C\CCCCCO
+Tetranor-PGEM,O=C(O)CCCCC(=O)CC[C@H]1[C@H](O)CC(=O)[C@@H]1CCC(=O)O
+Tetranor-PGFM,O=C(O)CCCCC(=O)CC[C@@H]1[C@@H](CCC(=O)O)[C@@H](O)C[C@H]1O
+2-Hydroxyglutaric acid,O=C(O)CCC(O)C(=O)O
+Citraconic acid,C/C(=C/C(=O)O)C(=O)O
+Glutaconic acid,O=C(O)/C=C/CC(=O)O
+Methylmalonic acid,CC(C(=O)O)C(=O)O
+2-Hydroxy-3-methylbutyric acid,CC(C)[C@H](O)C(=O)O
+2-Isopropylmalic acid,CC(C)[C@@](O)(CC(=O)O)C(=O)O
+2-Ketocaproic acid,CCCCC(=O)C(=O)O
+3-Methyl pyruvic acid,CCC(=O)C(=O)O
+Behenic acid,CCCCCCCCCCCCCCCCCCCCCC(=O)O
+Lignoceric acid,CCCCCCCCCCCCCCCCCCCCCCCC(=O)O
+Lipoic acid,O=C(O)CCCC[C@@H]1CCSS1
+Arachidonic acid,CCCCC/C=C\C/C=C\C/C=C\C/C=C\CCCC(=O)O
+Linoleic acid,CCCCC/C=C\C/C=C\CCCCCCCC(=O)O
+Oleic acid,CCCCCCCC/C=C\CCCCCCCC(=O)O
+Arachidonoyl-EA,CCCCC/C=C\C/C=C\C/C=C\C/C=C\CCCC(O)=NCCO
+Oleoyl-EA,CCCCCCCC/C=C\CCCCCCCC(O)=NCCO
+Palmitoyl-EA,CCCCCCCCCCCCCCCC(O)=NCCO
+CAR 10:0,CCCCCCCCCC(=O)O[C@H](CC(=O)[O-])C[N+](C)(C)C
+CAR 10:1(9),C=CCCCCCCCC(=O)OC(CC(=O)[O-])C[N+](C)(C)C
+CAR 12:0,CCCCCCCCCCCC(=O)O[C@H](CC(=O)[O-])C[N+](C)(C)C
+CAR 14:0,CCCCCCCCCCCCCC(=O)O[C@H](CC(=O)[O-])C[N+](C)(C)C
+CAR 16:0,CCCCCCCCCCCCCCCC(=O)O[C@H](CC(=O)[O-])C[N+](C)(C)C
+CAR 16:0;3OH,CCCCCCCCCCCCCC(O)CC(=O)O[C@H](CC(=O)[O-])C[N+](C)(C)C
+CAR 18:0,CCCCCCCCCCCCCCCCCC(=O)O[C@H](CC(=O)[O-])C[N+](C)(C)C
+CAR 18:1(9Z),CCCCCCCC/C=C\CCCCCCCC(=O)OC(CC(=O)[O-])C[N+](C)(C)C
+CAR 18:1(9Z);3OH,CCCCCCCC/C=C\CCCCCC(O)CC(=O)O[C@H](CC(=O)[O-])C[N+](C)(C)C
+CAR 2:0,CC(=O)O[C@@H](CC(=O)[O-])C[N+](C)(C)C
+CAR 3:0,CCC(=O)O[C@H](CC(=O)[O-])C[N+](C)(C)C
+CAR 4:0,CCCC(=O)O[C@H](CC(=O)[O-])C[N+](C)(C)C
+CAR 4:0;3Me,CC(C)CC(=O)O[C@H](CC(=O)[O-])C[N+](C)(C)C
+CAR 4:1;2Me,C/C=C(\C)C(=O)OC(CC(=O)[O-])C[N+](C)(C)C
+CAR 6:0,CCCCCC(=O)O[C@H](CC(=O)[O-])C[N+](C)(C)C
+CAR 8:0,CCCCCCCC(=O)O[C@H](CC(=O)[O-])C[N+](C)(C)C
+CAR 8:1(2),CCCCC/C=C/C(=O)O[C@@H](CC(=O)[O-])C[N+](C)(C)C
+CAR DC4:0,C[N+](C)(C)CC(CC(=O)[O-])OC(=O)CCC(=O)O
+CAR DC6:0,C[N+](C)(C)CC(CC(=O)[O-])OC(=O)CCCCC(=O)O
+CAR DC7:0,C[N+](C)(C)C[C@@H](CC(=O)[O-])OC(=O)CCCCCC(=O)O
+CAR DC8:0,C[N+](C)(C)C[C@@H](CC(=O)[O-])OC(=O)CCCCCCC(=O)O
+13S-HODE,CCCCC[C@H](O)/C=C/C=C\CCCCCCCC(=O)O
+PA 16:0/16:0,CCCCCCCCCCCCCCCC(=O)OC[C@H](COP(=O)(O)O)OC(=O)CCCCCCCCCCCCCCC
+PC 16:0/16:0,CCCCCCCCCCCCCCCC(=O)OC[C@H](COP(=O)([O-])OCC[N+](C)(C)C)OC(=O)CCCCCCCCCCCCCCC
+FAD,Cc1cc2nc3c(O)nc(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)c2cc1C
+AICAR,N=C(O)c1ncn([C@@H]2O[C@H](CO)[C@@H](O)[C@H]2O)c1N
+Adenine,Nc1nc[nH]c2ncnc1-2
+Purine,c1ncc2nc[nH]c2n1
+dAMP,Nc1ncnc2c1ncn2[C@H]1C[C@H](O)[C@@H](COP(=O)(O)O)O1
+1-Methyladenosine,Cn1cnc2c(ncn2[C@@H]2O[C@H](CO)[C@@H](O)[C@H]2O)c1=N
+5'-Methylthioadenosine,CSC[C@H]1O[C@@H](n2cnc3c(N)ncnc32)[C@H](O)[C@@H]1O
+7-Methylguanosine,C[n+]1cn([C@@H]2O[C@H](CO)[C@@H](O)[C@H]2O)c2[nH]c(=N)nc([O-])c21
+Adenosine,Nc1ncnc2c1ncn2[C@@H]1O[C@H](CO)[C@@H](O)[C@H]1O
+AMP,Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)O)[C@@H](O)[C@H]1O
+ATP,Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)(O)OP(=O)(O)O)[C@@H](O)[C@H]1O
+Deoxyuridine,O=c1nc(O)ccn1[C@H]1C[C@H](O)[C@@H](CO)O1
+Uridine,O=c1nc(O)ccn1[C@@H]1O[C@H](CO)[C@@H](O)[C@H]1O
+Thiamine,Cc1ncc(C[n+]2csc(CCO)c2C)c(=N)[nH]1
+Allantoic acid,N=C(O)NC(NC(=N)O)C(=O)O
+Dimethylarginine,CN(C)C(=N)NCCC[C@H](N)C(=O)O
+Homocysteic acid,N[C@@H](CCS(=O)(=O)O)C(=O)O
+N-Acetylaspartic acid,CC(O)=N[C@@H](CC(=O)O)C(=O)O
+N-Acetylserine,CC(O)=N[C@@H](CO)C(=O)O
+N-Carbamoylaspartic acid,N=C(O)NC(CC(=O)O)C(=O)O
+Pantothenic acid,CC(C)(CO)[C@@H](O)C(O)=NCCC(=O)O
+Pyroglutamic acid,O=C(O)[C@@H]1CCC(O)=N1
+Saccharopine,N[C@@H](CCCCN[C@@H](CCC(=O)O)C(=O)O)C(=O)O
+gamma-Glutamylalanine,C[C@H](N=C(O)CC[C@H](N)C(=O)O)C(=O)O
+N-Acetyl-Asp-Glu,CC(O)=N[C@H](CC(=O)O)C(O)=N[C@@H](CCC(=O)O)C(=O)O
+Glyoxylic acid,O=CC(=O)O
+2-Methylcitric acid,C[C@H](C(=O)O)[C@](O)(CC(=O)O)C(=O)O
+Citramalic acid,C[C@](O)(CC(=O)O)C(=O)O
+Ketoleucine,CC(C)CC(=O)C(=O)O
+sn-Glycero-3-phosphate,O=P(O)(O)OC[C@H](O)CO
+sn-Glycero-3-phosphocholine,C[N+](C)(C)CCOP(=O)([O-])OC[C@H](O)CO
+3-Methylphenylacetic acid,Cc1cccc(CC(=O)O)c1
+4-Hydroxyphenylacetic acid,O=C(O)Cc1ccc(O)cc1
+4-Hydroxyphenyllactic acid,O=C(O)C(O)Cc1ccc(O)cc1
+Phenyllactic acid,O=C(O)[C@@H](O)Cc1ccccc1
+"2,3-Diphosphoglyceric acid",O=C(O)[C@@H](COP(=O)(O)O)OP(=O)(O)O
+Glyceraldehyde 3-phosphate,O=C[C@H](O)COP(=O)(O)O
+Lactic acid,C[C@H](O)C(=O)O
+Pyruvic acid,CC(=O)C(=O)O
+cis-Aconitic acid,O=C(O)/C=C(/CC(=O)O)C(=O)O
+Oxaloacetic acid,O=C(O)CC(=O)C(=O)O
+Trimethylamine N-oxide,C[N+](C)(C)[O-]
+Ethanolamine,NCCO
+Carnitine,C[N+](C)(C)C[C@H](O)CC(=O)[O-]
+Choline,C[N+](C)(C)CCO
+Choline phosphate,C[N+](C)(C)CCOP(=O)([O-])O
+Urea,N=C(N)O
+Ureidopropionic acid,N=C(O)NCCC(=O)O
+Riboflavin,Cc1cc2nc3c(O)nc(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)CO)c2cc1C
+Biotin,O=C(O)CCCC[C@@H]1SC[C@@H]2N=C(O)N[C@@H]21
+Dehydroascorbic acid,O=C1O[C@H]([C@@H](O)CO)C(=O)C1=O
+1-Pyrroline-5-carboxylic acid,O=C(O)[C@@H]1CCC=N1
+Retinal,CC1=C(/C=C/C(C)=C/C=C/C(C)=C/C=O)C(C)(C)CCC1
+Coenzyme Q10,COC1=C(OC)C(=O)C(C/C=C(\C)CC/C=C(\C)CC/C=C(\C)CC/C=C(\C)CC/C=C(\C)CC/C=C(\C)CC/C=C(\C)CC/C=C(\C)CC/C=C(\C)CCC=C(C)C)=C(C)C1=O
+Coenzyme Q9,COC1=C(OC)C(=O)C(C/C=C(\C)CC/C=C(\C)CC/C=C(\C)CC/C=C(\C)CC/C=C(\C)CC/C=C(\C)CC/C=C(\C)CC/C=C(\C)CCC=C(C)C)=C(C)C1=O
+alpha-Tocopherol,Cc1c(C)c2c(c(C)c1O)CC[C@@](C)(CCC[C@H](C)CCC[C@H](C)CCCC(C)C)O2
+Vitamin K2,CC(C)=CCC/C(C)=C/CC/C(C)=C/CC/C(C)=C/CC/C(C)=C/CC/C(C)=C/CC1=C(C)C(=O)c2ccccc2C1=O
+Cer 18:1;O2/12:0,CCCCCCCCCCCCC/C=C/[C@@H](O)[C@H](CO)N=C(O)CCCCCCCCCCC
+Cer 18:1;O2/16:0,CCCCCCCCCCCCC/C=C/[C@@H](O)[C@H](CO)N=C(O)CCCCCCCCCCCCCCC
+Cer 18:1;O2/18:0,CCCCCCCCCCCCC/C=C/[C@@H](O)[C@H](CO)N=C(O)CCCCCCCCCCCCCCCCC
+Cer 18:1;O2/20:0,CCCCCCCCCCCCC/C=C/[C@@H](O)[C@H](CO)N=C(O)CCCCCCCCCCCCCCCCCCC
+Cer 18:1;O2/22:0,CCCCCCCCCCCCC/C=C/[C@@H](O)[C@H](CO)N=C(O)CCCCCCCCCCCCCCCCCCCCC
+Cer 18:1;O2/24:0,CCCCCCCCCCCCC/C=C/[C@@H](O)[C@H](CO)N=C(O)CCCCCCCCCCCCCCCCCCCCCCC
+Cer 18:1;O2/25:0,CCCCCCCCCCCCC/C=C/[C@@H](O)[C@H](CO)N=C(O)CCCCCCCCCCCCCCCCCCCCCCCC
+Cer 18:1;O2/26:0,CCCCCCCCCCCCC/C=C/[C@@H](O)[C@H](CO)N=C(O)CCCCCCCCCCCCCCCCCCCCCCCCC
+SM 18:1;O2/16:0,CCCCCCCCCCCCC/C=C/[C@@H](O)[C@H](COP(=O)([O-])OCC[N+](C)(C)C)N=C(O)CCCCCCCCCCCCCCC
+SM 18:1;O2/18:0,CCCCCCCCCCCCC/C=C/[C@@H](O)[C@H](COP(=O)([O-])OCC[N+](C)(C)C)N=C(O)CCCCCCCCCCCCCCCCC
+SM 18:1;O2/20:0,CCCCCCCCCCCCC/C=C/[C@@H](O)[C@H](COP(=O)([O-])OCC[N+](C)(C)C)N=C(O)CCCCCCCCCCCCCCCCCCC
+SM 18:1;O2/22:0,CCCCCCCCCCCCC/C=C/[C@@H](O)[C@H](COP(=O)([O-])OCC[N+](C)(C)C)N=C(O)CCCCCCCCCCCCCCCCCCCCC
+SM 18:1;O2/24:0,CCCCCCCCCCCCC/C=C/[C@@H](O)[C@H](COP(=O)([O-])OCC[N+](C)(C)C)N=C(O)CCCCCCCCCCCCCCCCCCCCCCC
+SM 18:1;O2/26:0,CCCCCCCCCCCCC/C=C/[C@@H](O)[C@H](COP(=O)([O-])OCC[N+](C)(C)C)N=C(O)CCCCCCCCCCCCCCCCCCCCCCCCC
+Chenodeoxycholic acid,C[C@H](CCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C
+Deoxycholic acid,C[C@H](CCC(=O)O)[C@H]1CC[C@H]2[C@@H]3CC[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3C[C@H](O)[C@]12C
+Glycochenodeoxycholic acid,C[C@H](CCC(O)=NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C
+Glycocholic acid,C[C@H](CCC(O)=NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3C[C@H](O)[C@]12C
+Taurochenodeoxycholic acid,C[C@H](CCC(O)=NCCS(=O)(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C
+Taurocholic acid,C[C@H](CCC(O)=NCCS(=O)(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3C[C@H](O)[C@]12C
+Taurodeoxycholic acid,C[C@H](CCC(O)=NCCS(=O)(=O)O)[C@H]1CC[C@H]2[C@@H]3CC[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3C[C@H](O)[C@]12C
+"1alpha,25-Dihydroxyvitamin D3",C=C1/C(=C\C=C2/CCC[C@]3(C)[C@@H]([C@H](C)CCCC(C)(C)O)CC[C@@H]23)C[C@@H](O)C[C@@H]1O
+"5,6-trans-25-Hydroxyvitamin D3",C=C1CC[C@H](O)C/C1=C\C=C1\CCC[C@]2(C)[C@@H]([C@H](C)CCCC(C)(C)O)CC[C@@H]12
+Vitamin D3,C=C1CC[C@H](O)C/C1=C/C=C1\CCC[C@]2(C)[C@@H]([C@H](C)CCCC(C)C)CC[C@@H]12
+5alpha-Androstane-3alpha-ol-17-one sulfate,C[C@]12CC[C@@H](OS(=O)(=O)O)C[C@@H]1CC[C@@H]1[C@@H]2CC[C@]2(C)C(=O)CC[C@@H]12
+Dehydroepiandrosterone sulfate,C[C@]12CC[C@H](OS(=O)(=O)O)CC1=CC[C@@H]1[C@@H]2CC[C@]2(C)C(=O)CC[C@@H]12
+Corticosterone,C[C@]12C[C@H](O)[C@H]3[C@@H](CCC4=CC(=O)CC[C@@]43C)[C@@H]1CC[C@@H]2C(=O)CO
+Cortisone,C[C@]12CCC(=O)C=C1CC[C@@H]1[C@@H]2C(=O)C[C@@]2(C)[C@H]1CC[C@]2(O)C(=O)CO
+"24,25-Dihydrolanosterol",CC(C)CCC[C@@H](C)[C@H]1CC[C@@]2(C)C3=C(CC[C@]12C)[C@@]1(C)CC[C@H](O)C(C)(C)[C@@H]1CC3
+7-Dehydrocholesterol,CC(C)CCC[C@@H](C)[C@H]1CC[C@H]2C3=CC=C4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]12C
+Cholestenone,CC(C)CCC[C@@H](C)[C@H]1CC[C@H]2[C@@H]3CCC4=CC(=O)CC[C@]4(C)[C@H]3CC[C@]12C
+Cholesterol,CC(C)CCC[C@@H](C)[C@H]1CC[C@H]2[C@@H]3CC=C4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]12C
+Cholesterol sulfate,CC(C)CCC[C@@H](C)[C@H]1CC[C@H]2[C@@H]3CC=C4C[C@@H](OS(=O)(=O)O)CC[C@]4(C)[C@H]3CC[C@]12C
+Desmosterol,CC(C)=CCC[C@@H](C)[C@H]1CC[C@H]2[C@@H]3CC=C4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]12C
+Lanosterol,CC(C)=CCC[C@@H](C)[C@H]1CC[C@@]2(C)C3=C(CC[C@]12C)[C@@]1(C)CC[C@H](O)C(C)(C)[C@@H]1CC3
+Lathosterol,CC(C)CCC[C@@H](C)[C@H]1CC[C@H]2C3=CC[C@H]4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]12C
+Zymosterol,CC(C)=CCC[C@@H](C)[C@H]1CC[C@H]2C3=C(CC[C@]12C)[C@@]1(C)CC[C@H](O)C[C@@H]1CC3
+Ergosterol,CC(C)[C@@H](C)/C=C/[C@@H](C)[C@H]1CC[C@H]2C3=CC=C4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]12C
+"24,25-Epoxycholesterol",C[C@H](CC[C@@H]1OC1(C)C)[C@H]1CC[C@H]2[C@@H]3CC=C4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]12C
+7-Oxo-cholesterol,CC(C)CCC[C@@H](C)[C@H]1CC[C@H]2[C@@H]3C(=O)C=C4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]12C

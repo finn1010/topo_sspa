@@ -1,0 +1,11 @@
+2025-05-02 23:02:25,608 - INFO - Arguments: Namespace(dataset_name='ST000608', n_trials=10, k_cv=5, network_method='structure', min_entity=5, dr_method='pca', save_path='/Users/finnkane/Desktop/topo_sspa_finn/data/cv_num_modes', save_name='ST000608_pca_structure', base_seed=42)
+2025-05-02 23:02:26,502 - INFO - Starting trial 1/10
+2025-05-02 23:03:06,794 - INFO - Starting trial 2/10
+2025-05-02 23:03:48,421 - INFO - Starting trial 3/10
+2025-05-02 23:04:32,067 - INFO - Starting trial 4/10
+2025-05-02 23:05:15,366 - INFO - Starting trial 5/10
+2025-05-02 23:05:55,603 - INFO - Starting trial 6/10
+2025-05-02 23:06:36,762 - INFO - Starting trial 7/10
+2025-05-02 23:07:11,526 - INFO - Starting trial 8/10
+2025-05-02 23:07:46,330 - INFO - Starting trial 9/10
+2025-05-02 23:16:01,044 - INFO - Starting trial 10/10
